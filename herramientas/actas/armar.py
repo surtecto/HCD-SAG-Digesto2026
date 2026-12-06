@@ -164,8 +164,21 @@ for l in LIBROS:
     if not al:
         idx = ''
         cuerpo = f'<p class="vac">Todavía sin transcribir: {len(fl)} fojas fotografiadas en espera.</p>'
+    fig = ''
+    if l.get('portada'):
+        fig = f'<figure class="lf"><img loading="lazy" src="{l["portada"]}" alt="{html.escape(l["titulo"])}: {html.escape(l.get("pie", ""))}"><figcaption>{html.escape(l.get("pie", ""))}</figcaption></figure>'
+    tem = ''
+    if l.get('temas'):
+        if l.get('temas_fuente') == 'cotejada':
+            av = 'Según las actas ya transcriptas frente a la fotografía.'
+        elif l.get('temas_fuente') == 'mixta':
+            av = 'En parte según las actas ya transcriptas y en parte según la transcripción anterior, todavía sin cotejar: puede cambiar.'
+        else:
+            av = 'Según la transcripción anterior, todavía sin cotejar con las fotos: nombres, fechas y cifras pueden cambiar.'
+        tem = f'<div class="lt"><h3>Lo más importante que trata</h3><ul>{"".join("<li>" + html.escape(t) + "</li>" for t in l["temas"])}</ul><p class="lfu {l.get("temas_fuente", "anterior")}">{av}</p></div>'
     secciones += f'''<section class="libro" id="l-{l['id']}"><header class="lh"><h2>{html.escape(l['titulo'])}</h2>
-<p>{html.escape(l['detalle'])} <b>{len(hl)} de {len(fl)} fojas transcriptas · {len(al)} actas publicadas.</b></p></header>
+<p>{html.escape(l['detalle'])} <b>{len(hl)} de {len(fl)} fojas transcriptas · {len(al)} actas publicadas.</b></p>
+<div class="lg">{fig}{tem}</div></header>
 {('<ol class="idx">' + idx + '</ol>') if idx else ''}{cuerpo}</section>'''
 
 CSS = open('herramientas/actas/pagina.css', encoding='utf-8').read()

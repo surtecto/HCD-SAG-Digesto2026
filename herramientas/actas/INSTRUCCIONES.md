@@ -34,8 +34,12 @@ No se toca `index.html`, `decretos.html`, `autoridades.html` ni nada fuera de `a
    agregándole tramos.
 7. Verificar las marcas de las fojas donde empieza o termina un acta: `python herramientas/actas/recortes.py <id> --marcas`
    y mirar la imagen. La línea verde va justo encima del encabezado (y de la lista del margen); la roja, justo debajo de la firma.
-8. `python herramientas/actas/armar.py`. Si informa errores, corregirlos. No publicar con errores.
-9. Publicar:
+8. Actualizar en `actas/manifest.json` el resumen del libro en curso (`temas`, cinco a siete renglones con lo más importante
+   que trata): corregir o reemplazar lo que la transcripción nueva confirme, desmienta o agregue. `temas_fuente` pasa de
+   `anterior` a `mixta` mientras el libro está en curso y a `cotejada` cuando todas sus fojas están transcriptas.
+   La imagen de portada de cada libro (`portada`, `pie`) ya está hecha y no se toca.
+9. `python herramientas/actas/armar.py`. Si informa errores, corregirlos. No publicar con errores.
+10. Publicar:
    ```
    git add actas/datos.json actas/manifest.json actas-historicas.html digesto-actas.js
    git commit -m "Actas históricas: fojas N a M del <libro> (k actas)"

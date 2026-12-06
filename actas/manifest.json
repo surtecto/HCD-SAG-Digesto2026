@@ -4,25 +4,68 @@
 "id": "libro1870",
 "titulo": "Libro de Sesiones 1870-1881",
 "detalle": "Rótulo de tapa: «Libro de Sesiones. Desde el 16 de Agosto de 1870 hasta el 31 de Octubre de 1881». Fotografiadas sólo las fojas 3 a 14 (agosto de 1870 a marzo de 1871).",
-"orden": 1
+"orden": 1,
+"portada": "actas/portadas/libro1870.jpg",
+"pie": "Rótulo de la tapa.",
+"temas_fuente": "cotejada",
+"temas": [
+"La renta del pueblo en ocho rendiciones de fondos: guías, señales y transferencias, multas, patentes de rodados, pesas y medidas, abasto y alumbrado.",
+"La terna para Juez de Paz de 1871 y el nombramiento de alcaldes y tenientes de cuartel.",
+"Las tierras «del Santo»: una propuesta de venta que se aplaza y la mensura que el Ministerio autoriza sin ayudar con los gastos.",
+"La escuela pública de varones: vacante, preceptores, útiles y subvención.",
+"El ferrocarril: apoyo al pedido de San Nicolás de los Arroyos al Senado.",
+"Policía urbana: veda de galope en torno de la plaza, corte de árboles, matanza de perros y prohibición de llevar los cadáveres al templo.",
+"Deudas con vecinos y la fiesta del Patrono, que llevaba dos años sin celebrarse."
+]
 },
 {
 "id": "libro1881",
 "titulo": "Libro de Sesiones 1881-1885",
-"detalle": "Tapa: «1881. Municipalidad de San Andrés de Giles». Fotografiado desde la foja 1.",
-"orden": 2
+"detalle": "Tapa: «1881. Municipalidad de San Andrés de Giles». Fotografiado desde la foja 1, que abre con la sesión extraordinaria del 8 de noviembre de 1881.",
+"orden": 2,
+"portada": "actas/portadas/libro1881.jpg",
+"pie": "Tapa y lomo: «Actas Sesiones. Tomo 4º».",
+"temas_fuente": "anterior",
+"temas": [
+"El ferrocarril: el ramal del Oeste desde la Estación Azcuénaga, con donación y expropiación de terrenos (1883-1884), y las gestiones por el Ferrocarril al Pacífico (1885).",
+"Cercos y caminos: permisos de alambrado, tranqueras, caminos cerrados por los propietarios y un largo conflicto con Pedro Kenny.",
+"El ejido: deslinde, nuevo trazado y venta de sobrantes de terreno municipal.",
+"Las calles: nomenclatura oficial (1884), tablillas y plano del pueblo.",
+"Elecciones: mesas empadronadoras, mesas receptoras de votos y juntas de reclamaciones.",
+"Recursos: remate del abasto y de los peajes, y un crédito pedido al Banco de la Provincia.",
+"Iglesia y cementerio, escuelas, Hospital de Mercedes y fiestas de San Andrés."
+]
 },
 {
 "id": "copiador",
 "titulo": "Copiador de notas 1883-1885",
-"detalle": "Copias de la correspondencia oficial de la Municipalidad. Algunas hojas están escritas en cruz.",
-"orden": 3
+"detalle": "Copias de la correspondencia oficial de la Municipalidad, desde julio de 1883. Algunas hojas están escritas en cruz.",
+"orden": 3,
+"portada": "actas/portadas/copiador.jpg",
+"pie": "Primera hoja: nota del 26 de julio de 1883 al Directorio del Ferrocarril del Oeste.",
+"temas_fuente": "anterior",
+"temas": [
+"Notas al Directorio del Ferrocarril del Oeste sobre el ramal, el telégrafo y los terrenos.",
+"Oficios a los ministerios de Gobierno y de Hacienda: presupuesto, y la parte municipal de la Contribución Directa y las Patentes.",
+"Notas a la Dirección General de Escuelas y depósitos para el Consejo Escolar.",
+"Planos de campos cercados remitidos al Departamento de Ingenieros.",
+"Asuntos de menores ante el Defensor General.",
+"Órdenes a los alcaldes de cuartel y al inspector municipal; entre ellas, la prohibición de bailes en los velorios de párvulos."
+]
 },
 {
 "id": "libro-posterior",
-"titulo": "Libro posterior (ordenanzas y sesiones)",
-"detalle": "Ocho fotografías de un libro más tardío; su fecha se fijará al transcribirlo.",
-"orden": 4
+"titulo": "Libro del Concejo Deliberante, 1895",
+"detalle": "Ocho fotografías de un libro posterior a la creación del Concejo Deliberante: una sesión de febrero de 1895 y hojas con ordenanzas.",
+"orden": 4,
+"portada": "actas/portadas/libro-posterior.jpg",
+"pie": "Sesión ordinaria del Concejo Deliberante, 21 de febrero de 1895.",
+"temas_fuente": "anterior",
+"temas": [
+"Sesión del Concejo Deliberante del 21 de febrero de 1895: ordenanza impositiva y presupuesto del año.",
+"Ordenanzas sobre galope en las calles céntricas, letrinas, animales sueltos, patentes de perros, cercos y veredas.",
+"Ordenanzas de faltas: cerdos en el radio urbano, yuyos en los frentes y tarifa de multas."
+]
 }
 ],
 "fotos": [
