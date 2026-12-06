@@ -64,18 +64,15 @@ footer{overflow-x:clip}
 .pie-foto{position:relative;aspect-ratio:700/185;min-height:150px;overflow:hidden;background:url(pie-giles.jpg) center bottom/cover no-repeat;
   -webkit-mask-image:linear-gradient(to bottom,transparent 0,rgba(0,0,0,.55) 13%,#000 30%);mask-image:linear-gradient(to bottom,transparent 0,rgba(0,0,0,.55) 13%,#000 30%)}
 .pie-aves{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;pointer-events:none}
-.pie-aves .pa{fill:none;stroke:var(--ink,#17130f);stroke-width:1.15;stroke-linecap:round;stroke-linejoin:round;opacity:.85;vector-effect:non-scaling-stroke;transform-box:fill-box;transform-origin:50% 100%}
-.pie-aves .pa.a{animation:pa-ala .9s ease-in-out infinite alternate}
-.pie-aves .pa.b{animation:pa-ala 1.05s ease-in-out infinite alternate -.4s}
-.pie-aves .pa.c{animation:pa-ala .8s ease-in-out infinite alternate -.2s}
-.pie-aves .b1{animation:pa-cruza 74s linear infinite -20s}
-.pie-aves .b2{animation:pa-cruza2 96s linear infinite -61s}
-.pie-aves .b3{animation:pa-cruza3 120s linear infinite -35s}
-@keyframes pa-ala{from{transform:scaleY(1)}to{transform:scaleY(.25)}}
-@keyframes pa-cruza{from{transform:translate(-40px,62px)}50%{transform:translate(500px,50px)}to{transform:translate(1040px,66px)}}
-@keyframes pa-cruza2{from{transform:translate(1040px,78px)}50%{transform:translate(500px,64px)}to{transform:translate(-40px,74px)}}
-@keyframes pa-cruza3{from{transform:translate(-30px,56px)}to{transform:translate(1040px,44px)}}
-@media (prefers-reduced-motion:reduce){.pie-aves *{animation:none!important}.pie-aves .b1{transform:translate(310px,58px)}.pie-aves .b2{transform:translate(640px,70px)}.pie-aves .b3{transform:translate(820px,48px)}}
+.pie-aves .pa{fill:none;stroke:var(--ink,#17130f);stroke-width:1.25;stroke-linecap:round;stroke-linejoin:round;opacity:.82;vector-effect:non-scaling-stroke}
+.pie-aves .pa.cu{stroke-width:2.1;opacity:.9}
+.pie-aves .pa-bob{animation:pa-bob 3.6s ease-in-out infinite alternate}
+.pie-aves .b1{animation:pa-cruza 58s linear infinite -14s}
+.pie-aves .b2{animation:pa-cruza2 92s linear infinite -50s}
+@keyframes pa-bob{from{transform:translateY(-1.6px)}to{transform:translateY(1.8px)}}
+@keyframes pa-cruza{0%{transform:translate(-70px,74px)}30%{transform:translate(270px,58px)}62%{transform:translate(640px,66px)}100%{transform:translate(1080px,46px)}}
+@keyframes pa-cruza2{0%{transform:translate(1050px,40px)}45%{transform:translate(520px,52px)}100%{transform:translate(-60px,44px)}}
+@media (prefers-reduced-motion:reduce){.pie-aves *{animation:none!important}.pie-aves .b1{transform:translate(330px,60px)}.pie-aves .b2{transform:translate(700px,46px)}}
 .pampa{display:block;width:100%;height:auto;max-height:210px;color:var(--ink-3);overflow:visible}
 .pampa .pp-trazo,.pampa .pp-medio{fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
 .pampa .pp-medio{opacity:.55;stroke-width:1.1}
