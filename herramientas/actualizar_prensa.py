@@ -3,8 +3,8 @@
 
 Lee los canales RSS de InfoCiudad y Noticias Gilenses, suma los titulares nuevos a
 prensa/notas.json (sin repetir) y escribe digesto-prensa.js, que es lo que carga la web.
-De La Libertad, que sale cada quince días en PDF, intenta leer la edición vigente y
-guarda sus títulos en mayúsculas (lectura aproximada).
+La Libertad sale cada quince días en PDF, con notas y avisos mezclados: no se lee de
+manera automática (leer_libertad queda como ensayo, sin uso).
 
 Sólo se guardan fecha, titular y enlace: nunca el cuerpo de las notas.
 Uso:  python herramientas/actualizar_prensa.py [--sin-red]
@@ -106,8 +106,9 @@ def main():
                             if i == 0:
                                 raise
                 else:
-                    nuevas = leer_libertad()
-                    ok = bool(nuevas)
+                    # La Libertad sale en PDF con avisos y notas mezclados: la lectura automática
+                    # no separa titulares de publicidad, así que por ahora no se incorpora.
+                    continue
             except Exception as e:
                 err = f'{type(e).__name__}: {e}'[:160]
                 print(f'[prensa] {cfg["nombre"]}: sin lectura ({err})')
@@ -122,6 +123,8 @@ def main():
                 estado[medio]['error'] = err
             print(f'[prensa] {cfg["nombre"]}: {sumadas} titulares nuevos')
     corte = (ahora.date() - datetime.timedelta(days=DIAS_GUARDADOS)).isoformat()
+    notas = [n for n in notas if not n.get('aprox')]
+    estado.pop('ll', None)
     notas = sorted((n for n in notas if n['f'] >= corte), key=lambda n: (n['f'], n['m'], n['t']), reverse=True)
     BASE.parent.mkdir(exist_ok=True)
     BASE.write_text(json.dumps({'estado': estado, 'notas': notas}, ensure_ascii=False, indent=0), encoding='utf-8')
