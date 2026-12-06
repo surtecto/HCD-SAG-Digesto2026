@@ -93,7 +93,7 @@ def acta_html(a, n, total):
                    f'<span>{"desde el inicio del acta" if y0 > 0 else "continuación"}{" hasta el fin del acta" if y1 < 1 else ""}</span></h4>{mg}<ol class="lin">{lis}</ol></section>')
     d = ndud(a)
     return f'''
-<article class="acta" id="a-{a['id']}">
+<article class="acta" id="a-{a['id']}" data-libro="{a['libro']}" data-anio="{a['anio']}" data-clase="{html.escape(a['clase'].split(' (')[0])}" data-dud="{d}" data-inc="{0 if a.get('completa', True) else 1}" data-fojas="{fojas_txt(a)}">
   <header class="ah">
     <p class="num">Acta {n} de {total} publicadas</p>
     <h3 class="at">{html.escape(a['titulo'])}</h3>
@@ -198,6 +198,31 @@ doc = f'''<!DOCTYPE html>
   <p class="sub">Los libros de sesiones más antiguos que se conservan, transcriptos letra por letra y puestos al lado de la fotografía de cada foja.</p>
   <ul class="cifras"><li><b>{len(DATOS)}</b>actas publicadas</li><li><b>{len(hechas)} de {len(fojas)}</b>fojas transcriptas ({pct} %)</li><li><b>{len(reemp) + len(extra)} de {len(VIEJAS)}</b>piezas anteriores reemplazadas</li><li><b>{sum(ndud(a) for a in DATOS)}</b>lecturas dudosas señaladas</li></ul>
 </header>
+
+<section class="sec bq" id="buscar"><h2>Buscar en las actas</h2>
+<p class="act">Busca en el texto transcripto, las anotaciones al margen, los asistentes, los resúmenes y las lecturas críticas de las {len(DATOS)} actas publicadas. No distingue mayúsculas ni acentos y tolera la ortografía de época: «aprobada» también encuentra «aprovada», y «juez», «jues». Varias palabras deben estar todas en el acta (los artículos y preposiciones se ignoran); entre comillas se busca la frase exacta.</p>
+<form class="bq-f" id="bq-f" role="search" onsubmit="return false">
+  <div class="bq-in"><label for="bq-q">Palabras, nombres o frase</label>
+    <input type="search" id="bq-q" autocomplete="off" placeholder="Ej.: ferrocarril · Juez de Paz · patentes · Tapia"><button type="button" id="bq-x">Limpiar</button></div>
+  <div class="bq-s" id="bq-s" aria-label="Búsquedas sugeridas"></div>
+  <div class="bq-fl">
+    <label>Libro<select id="bq-libro"><option value="">Todos</option>{"".join(f'<option value="{l["id"]}">{html.escape(l["titulo"])}</option>' for l in LIBROS)}</select></label>
+    <label>Año<select id="bq-anio"><option value="">Todos</option></select></label>
+    <label>Tipo de acta<select id="bq-clase"><option value="">Todos</option></select></label>
+    <label>Buscar en<select id="bq-donde"><option value="todo">Todo</option><option value="texto">Sólo la transcripción</option><option value="margen">Márgenes y asistentes</option><option value="edicion">Resumen y lectura crítica</option></select></label>
+    <label>Orden<select id="bq-orden"><option value="asc">Más antiguas primero</option><option value="desc">Más recientes primero</option><option value="rel">Más coincidencias primero</option></select></label>
+  </div>
+  <div class="bq-ck">
+    <label><input type="checkbox" id="bq-dud"> Sólo con lecturas dudosas</label>
+    <label><input type="checkbox" id="bq-comp"> Sólo actas completas</label>
+    <label><input type="checkbox" id="bq-vj"> Incluir las piezas anteriores sin cotejar (por título)</label>
+  </div>
+</form>
+<p class="bq-n" id="bq-n" aria-live="polite"></p>
+<ol class="bq-r" id="bq-r"></ol>
+<script id="bq-vjd" type="application/json">{json.dumps([dict(tk=v["tk"], t=v["titulo"], y=v["anio"]) for v in pend_viejas], ensure_ascii=False)}</script>
+<script id="bq-lib" type="application/json">{json.dumps({l["id"]: l["titulo"] for l in LIBROS}, ensure_ascii=False)}</script>
+</section>
 
 <section class="sec" id="intro"><h2>Qué es esta sección</h2>
 <div class="dos"><div>

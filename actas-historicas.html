@@ -125,6 +125,37 @@ details.vj{margin-top:10px}details.vj summary{cursor:pointer;font:500 15px "Chiv
 .lh p.lfu{font:13.5px/1.45 "Chivo",system-ui,sans-serif;margin:12px 0 0;padding:8px 10px;border-left:4px solid;max-width:74ch}
 .lh p.lfu.cotejada{border-color:var(--verde);color:var(--tinta2)}
 .lh p.lfu.anterior,.lh p.lfu.mixta{border-color:var(--rojo);color:var(--tinta2)}
+
+/* ---------- buscador de la sección ---------- */
+.bq .act{max-width:86ch}
+.bq-f{background:var(--hoja);border:1px solid var(--regla);padding:16px 18px;margin:14px 0 10px;font-family:"Chivo",system-ui,sans-serif}
+.bq-in label,.bq-fl label{display:block;font:600 11px "Chivo",system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--tinta2)}
+.bq-in{display:grid;grid-template-columns:1fr auto;gap:6px 8px}.bq-in label{grid-column:1/-1}
+.bq-in input{font:400 19px "Piazzolla",Georgia,serif;padding:11px 13px;border:2px solid var(--tinta);background:var(--papel);color:var(--tinta);min-width:0;border-radius:0}
+.bq-in button,.bq-n button{font:600 13px "Chivo",system-ui,sans-serif;padding:0 14px;border:1px solid var(--regla);background:transparent;color:var(--tinta);cursor:pointer}
+.bq-n button{padding:5px 10px;margin-left:6px}
+.bq-s{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0 2px;font-size:13px;color:var(--tinta2)}
+.bq-s button{font:500 13px "Chivo",system-ui,sans-serif;padding:4px 10px;border:1px solid var(--regla);border-radius:99px;background:var(--papel);color:var(--tinta);cursor:pointer}
+.bq-s button:hover,.bq-in button:hover,.bq-n button:hover{border-color:var(--tinta)}
+.bq-fl{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:14px}
+.bq-fl select{display:block;width:100%;margin-top:4px;font:500 14px "Chivo",system-ui,sans-serif;padding:7px 8px;border:1px solid var(--regla);background:var(--papel);color:var(--tinta);text-transform:none;letter-spacing:0;border-radius:0}
+.bq-ck{display:flex;flex-wrap:wrap;gap:6px 22px;margin-top:12px;font-size:14px}.bq-ck label{display:inline-flex;gap:7px;align-items:center;cursor:pointer}.bq-ck input{accent-color:var(--sello);width:16px;height:16px}
+.bq-f :focus-visible,.bq-r :focus-visible,.bq-n :focus-visible{outline:2px solid var(--sello);outline-offset:2px}
+.bq-n{font:500 14px "Chivo",system-ui,sans-serif;color:var(--tinta2);margin:12px 0 4px;max-width:none}.bq-n b{color:var(--tinta)}
+.bq-r{list-style:none;margin:0;padding:0}.bq-r>li{padding:14px 0 12px;border-top:1px solid var(--regla);max-width:none}
+.bq-t{font:600 20px "Besley",Georgia,serif;color:var(--tinta);text-decoration:none}a.bq-t:hover{text-decoration:underline;text-decoration-color:var(--sello)}
+.bq-m{font:400 13.5px "Chivo",system-ui,sans-serif;color:var(--tinta2);margin:3px 0 0;max-width:none}.bq-m b{color:var(--sello)}
+.bq-i{font:600 11px "Chivo",system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--rojo);border:1px solid currentColor;padding:1px 6px}
+.bq-rg{font-size:15.5px;color:var(--tinta2);margin:6px 0 0;max-width:90ch}
+.bq-sn{list-style:none;margin:8px 0 0;padding:0}.bq-sn li{max-width:none}
+.bq-sn button{display:grid;grid-template-columns:11.5em 1fr;gap:12px;width:100%;text-align:left;background:transparent;border:0;border-left:3px solid var(--regla);padding:5px 10px;margin:2px 0;font:400 16px/1.45 "Piazzolla",Georgia,serif;color:var(--tinta);cursor:pointer}
+.bq-sn button:hover{border-left-color:var(--sello);background:var(--hoja)}
+.bq-sn button .rt{font:500 12px/1.9 "Chivo Mono",monospace;color:var(--tinta2)}
+.bq-sn mark,.bq-hit{background:var(--dud);color:inherit}.bq-sn mark{padding:0 2px;box-shadow:0 0 0 1px var(--dudb)}
+.bq-mas{font:400 13px "Chivo",system-ui,sans-serif;color:var(--tinta2);margin:4px 0 0 13px}
+.bq-v .bq-t{font-weight:400;color:var(--tinta2)}
+ol.lin>li.bq-hit{box-shadow:-4px 0 0 var(--dudb)}.bq-foco{outline:2px solid var(--sello);outline-offset:3px}
+@media(max-width:820px){.bq-fl{grid-template-columns:1fr 1fr}.bq-sn button{grid-template-columns:1fr;gap:0}}
 </style></head><body>
 <div class="wrap">
 <header class="top">
@@ -133,6 +164,31 @@ details.vj{margin-top:10px}details.vj summary{cursor:pointer;font:500 15px "Chiv
   <p class="sub">Los libros de sesiones más antiguos que se conservan, transcriptos letra por letra y puestos al lado de la fotografía de cada foja.</p>
   <ul class="cifras"><li><b>8</b>actas publicadas</li><li><b>12 de 259</b>fojas transcriptas (5 %)</li><li><b>6 de 72</b>piezas anteriores reemplazadas</li><li><b>34</b>lecturas dudosas señaladas</li></ul>
 </header>
+
+<section class="sec bq" id="buscar"><h2>Buscar en las actas</h2>
+<p class="act">Busca en el texto transcripto, las anotaciones al margen, los asistentes, los resúmenes y las lecturas críticas de las 8 actas publicadas. No distingue mayúsculas ni acentos y tolera la ortografía de época: «aprobada» también encuentra «aprovada», y «juez», «jues». Varias palabras deben estar todas en el acta (los artículos y preposiciones se ignoran); entre comillas se busca la frase exacta.</p>
+<form class="bq-f" id="bq-f" role="search" onsubmit="return false">
+  <div class="bq-in"><label for="bq-q">Palabras, nombres o frase</label>
+    <input type="search" id="bq-q" autocomplete="off" placeholder="Ej.: ferrocarril · Juez de Paz · patentes · Tapia"><button type="button" id="bq-x">Limpiar</button></div>
+  <div class="bq-s" id="bq-s" aria-label="Búsquedas sugeridas"></div>
+  <div class="bq-fl">
+    <label>Libro<select id="bq-libro"><option value="">Todos</option><option value="libro1870">Libro de Sesiones 1870-1881</option><option value="libro1881">Libro de Sesiones 1881-1885</option><option value="copiador">Copiador de notas 1883-1885</option><option value="libro-posterior">Libro del Concejo Deliberante, 1895</option></select></label>
+    <label>Año<select id="bq-anio"><option value="">Todos</option></select></label>
+    <label>Tipo de acta<select id="bq-clase"><option value="">Todos</option></select></label>
+    <label>Buscar en<select id="bq-donde"><option value="todo">Todo</option><option value="texto">Sólo la transcripción</option><option value="margen">Márgenes y asistentes</option><option value="edicion">Resumen y lectura crítica</option></select></label>
+    <label>Orden<select id="bq-orden"><option value="asc">Más antiguas primero</option><option value="desc">Más recientes primero</option><option value="rel">Más coincidencias primero</option></select></label>
+  </div>
+  <div class="bq-ck">
+    <label><input type="checkbox" id="bq-dud"> Sólo con lecturas dudosas</label>
+    <label><input type="checkbox" id="bq-comp"> Sólo actas completas</label>
+    <label><input type="checkbox" id="bq-vj"> Incluir las piezas anteriores sin cotejar (por título)</label>
+  </div>
+</form>
+<p class="bq-n" id="bq-n" aria-live="polite"></p>
+<ol class="bq-r" id="bq-r"></ol>
+<script id="bq-vjd" type="application/json">[{"tk": "ACTA-001", "t": "Ordenanzas Municipales (Recopilación / Época posterior)", "y": 0}, {"tk": "ACTA-008", "t": "21 de Agosto de 1882 - Sesión Ordinaria (Continuación)", "y": 1882}, {"tk": "ACTA-009", "t": "30 de Agosto de 1882 - Sesión Extraordinaria", "y": 1882}, {"tk": "ACTA-010", "t": "1 de Octubre de 1882 - Sesión Ordinaria", "y": 1882}, {"tk": "ACTA-011", "t": "2 de Octubre de 1882 - Sesión Extraordinaria", "y": 1882}, {"tk": "ACTA-012", "t": "5 de Octubre de 1882 - Sesión Extraordinaria y Adicional", "y": 1882}, {"tk": "ACTA-013", "t": "18 de Diciembre de 1882 - Sesión Ordinaria", "y": 1882}, {"tk": "ACTA-014", "t": "24 de Diciembre de 1882 - Sesión Extraordinaria", "y": 1882}, {"tk": "ACTA-015", "t": "Fines de 1883 (Continuación)", "y": 1883}, {"tk": "ACTA-016", "t": "Fines de Abril de 1883 (Continuación)", "y": 1883}, {"tk": "ACTA-017", "t": "Sesion Extra Ordinaria En San Andres de Giles a los ocho dias del mes de Enero de mil ochocientos ochenta y tres…", "y": 1883}, {"tk": "ACTA-018", "t": "7 de Enero de 1883 - Sesión Ordinaria", "y": 1883}, {"tk": "ACTA-019", "t": "8 de Enero de 1883 - Sesión Extraordinaria (Fragmento)", "y": 1883}, {"tk": "ACTA-020", "t": "1 de Abril de 1883 - Sesión Ordinaria", "y": 1883}, {"tk": "ACTA-021", "t": "15 de Abril de 1883 - Sesión Ordinaria", "y": 1883}, {"tk": "ACTA-022", "t": "24 de Abril de 1883 - Sesión Ordinaria", "y": 1883}, {"tk": "ACTA-023", "t": "21 de Junio de 1883 - Sesión Ordinaria", "y": 1883}, {"tk": "ACTA-024", "t": "26 de Julio de 1883 - Nota del Directorio del Ferrocarril del Oeste y Respuesta Municipal", "y": 1883}, {"tk": "ACTA-025", "t": "18 de Agosto de 1883 - Correspondencia del Presidente Municipal", "y": 1883}, {"tk": "ACTA-026", "t": "18 de Agosto de 1883 - Sesión Extraordinaria", "y": 1883}, {"tk": "ACTA-027", "t": "21 de Agosto de 1883 - Comunicaciones de la Defensoría de Menores", "y": 1883}, {"tk": "ACTA-028", "t": "11 de Octubre de 1883 - Sesión Extraordinaria", "y": 1883}, {"tk": "ACTA-029", "t": "22 de Octubre de 1883 - Correspondencia del Ferrocarril del Oeste y del Ministerio de Hacienda", "y": 1883}, {"tk": "ACTA-030", "t": "31 de Octubre de 1883 y 15 de Noviembre de 1883 - Correspondencia de la Dirección General de Escuelas", "y": 1883}, {"tk": "ACTA-031", "t": "18 de Noviembre de 1883 - Sesión Ordinaria", "y": 1883}, {"tk": "ACTA-032", "t": "7 de Diciembre de 1883 al 4 de Enero de 1884 - Correspondencia Oficial", "y": 1883}, {"tk": "ACTA-033", "t": "22 de Noviembre a 11 de Diciembre de 1883 - Correspondencia Oficial", "y": 1883}, {"tk": "ACTA-034", "t": "30 de Diciembre de 1883 - Sesión Extraordinaria", "y": 1883}, {"tk": "ACTA-035", "t": "Fines de 1884 (Continuación)", "y": 1884}, {"tk": "ACTA-036", "t": "4 de Enero de 1884 - Correspondencia Oficial", "y": 1884}, {"tk": "ACTA-037", "t": "7 de Enero de 1884 - Sesión Extraordinaria", "y": 1884}, {"tk": "ACTA-038", "t": "10 a 13 de Febrero de 1884 - Correspondencia Oficial", "y": 1884}, {"tk": "ACTA-039", "t": "15 de Febrero de 1884 - Sesión Ordinaria", "y": 1884}, {"tk": "ACTA-040", "t": "28 de Febrero al 6 de Marzo de 1884 - Correspondencia Oficial", "y": 1884}, {"tk": "ACTA-041", "t": "1 y 25 de Marzo de 1884 - Sesión Ordinaria y Extraordinaria", "y": 1884}, {"tk": "ACTA-042", "t": "1 de Abril de 1884 - Sesión Ordinaria", "y": 1884}, {"tk": "ACTA-043", "t": "17 de Marzo al 18 de Abril de 1884 - Correspondencia Oficial", "y": 1884}, {"tk": "ACTA-044", "t": "1 de Junio de 1884 - Sesión Ordinaria", "y": 1884}, {"tk": "ACTA-045", "t": "23 de Mayo al 6 de Junio de 1884 - Correspondencia Oficial", "y": 1884}, {"tk": "ACTA-046", "t": "1 de Julio de 1884 - Sesión Ordinaria", "y": 1884}, {"tk": "ACTA-047", "t": "20 de Junio al 11 de Julio de 1884 - Correspondencia Oficial", "y": 1884}, {"tk": "ACTA-048", "t": "27 de Agosto de 1884 - Sesión Extraordinaria (Continuación)", "y": 1884}, {"tk": "ACTA-049", "t": "30 de Julio al 3 de Septiembre de 1884 - Correspondencia Oficial", "y": 1884}, {"tk": "ACTA-050", "t": "15 de Octubre de 1884 - Sesión Ordinaria", "y": 1884}, {"tk": "ACTA-051", "t": "3 de Septiembre al 22 de Octubre de 1884 - Correspondencia Oficial", "y": 1884}, {"tk": "ACTA-052", "t": "13 de Noviembre de 1884 - Sesión Extraordinaria (Continuación)", "y": 1884}, {"tk": "ACTA-053", "t": "13 de Noviembre de 1884 - Sesión Extraordinaria", "y": 1884}, {"tk": "ACTA-054", "t": "25 de Noviembre de 1884 - Sesión Extraordinaria (Fragmento)", "y": 1884}, {"tk": "ACTA-055", "t": "18 de Enero de 1885 - Sesión Extraordinaria", "y": 1885}, {"tk": "ACTA-056", "t": "24 de Febrero de 1885 - Sesión Extraordinaria", "y": 1885}, {"tk": "ACTA-057", "t": "28 de Abril de 1885 - Sesión Extraordinaria", "y": 1885}, {"tk": "ACTA-058", "t": "18 de Mayo de 1885 - Sesión Extraordinaria", "y": 1885}, {"tk": "ACTA-059", "t": "1 de Junio de 1885 - Sesión Ordinaria (Continuación)", "y": 1885}, {"tk": "ACTA-060", "t": "1 de Junio de 1885 - Sesión Ordinaria", "y": 1885}, {"tk": "ACTA-061", "t": "22 de Junio de 1885 - Sesión Extraordinaria", "y": 1885}, {"tk": "ACTA-062", "t": "11 de Julio de 1885 - Sesión Ordinaria", "y": 1885}, {"tk": "ACTA-063", "t": "3 de Agosto de 1885 - Sesión Extraordinaria", "y": 1885}, {"tk": "ACTA-064", "t": "7 de Septiembre de 1885 - Sesión Extraordinaria", "y": 1885}, {"tk": "ACTA-065", "t": "8 de Septiembre de 1885 - Sesión Extraordinaria", "y": 1885}, {"tk": "ACTA-066", "t": "15 de Septiembre de 1885 - Sesión Ordinaria", "y": 1885}, {"tk": "ACTA-067", "t": "15 de Septiembre a 21 de Septiembre de 1885 - Correspondencia Oficial", "y": 1885}, {"tk": "ACTA-068", "t": "15 de Noviembre de 1885 - Sesión Ordinaria", "y": 1885}, {"tk": "ACTA-069", "t": "23 de Noviembre de 1885 - Sesión Extraordinaria", "y": 1885}, {"tk": "ACTA-070", "t": "5 de Enero de 1886 - Sesión Extraordinaria", "y": 1886}, {"tk": "ACTA-071", "t": "Ordenanzas de Infracciones y Faltas Municipales (1895)", "y": 1895}, {"tk": "ACTA-072", "t": "21 de Febrero de 1895 - Sesión Ordinaria del Concejo Deliberante", "y": 1895}]</script>
+<script id="bq-lib" type="application/json">{"libro1870": "Libro de Sesiones 1870-1881", "libro1881": "Libro de Sesiones 1881-1885", "copiador": "Copiador de notas 1883-1885", "libro-posterior": "Libro del Concejo Deliberante, 1895"}</script>
+</section>
 
 <section class="sec" id="intro"><h2>Qué es esta sección</h2>
 <div class="dos"><div>
@@ -184,7 +240,7 @@ details.vj{margin-top:10px}details.vj summary{cursor:pointer;font:500 15px "Chiv
 <p>Rótulo de tapa: «Libro de Sesiones. Desde el 16 de Agosto de 1870 hasta el 31 de Octubre de 1881». Fotografiadas sólo las fojas 3 a 14 (agosto de 1870 a marzo de 1871). <b>12 de 12 fojas transcriptas · 8 actas publicadas.</b></p>
 <div class="lg"><figure class="lf"><img loading="lazy" src="actas/portadas/libro1870.jpg" alt="Libro de Sesiones 1870-1881: Rótulo de la tapa."><figcaption>Rótulo de la tapa.</figcaption></figure><div class="lt"><h3>Lo más importante que trata</h3><ul><li>La renta del pueblo en ocho rendiciones de fondos: guías, señales y transferencias, multas, patentes de rodados, pesas y medidas, abasto y alumbrado.</li><li>La terna para Juez de Paz de 1871 y el nombramiento de alcaldes y tenientes de cuartel.</li><li>Las tierras «del Santo»: una propuesta de venta que se aplaza y la mensura que el Ministerio autoriza sin ayudar con los gastos.</li><li>La escuela pública de varones: vacante, preceptores, útiles y subvención.</li><li>El ferrocarril: apoyo al pedido de San Nicolás de los Arroyos al Senado.</li><li>Policía urbana: veda de galope en torno de la plaza, corte de árboles, matanza de perros y prohibición de llevar los cadáveres al templo.</li><li>Deudas con vecinos y la fiesta del Patrono, que llevaba dos años sin celebrarse.</li></ul><p class="lfu cotejada">Según las actas ya transcriptas frente a la fotografía.</p></div></div></header>
 <ol class="idx"><li><a href="#a-1870-08-16"><b>Sesión del 16 de agosto de 1870</b><span>fojas 3 a 4</span></a></li><li><a href="#a-1870-08-29"><b>Sesión del 29 de agosto de 1870</b><span>fojas 4 a 5</span></a></li><li><a href="#a-1870-10-02"><b>Sala de Sesiones y sesión del 2 de octubre de 1870</b><span>fojas 5 a 8</span></a></li><li><a href="#a-1870-10-30"><b>Sesión del 30 de octubre de 1870</b><span>fojas 8 a 9</span></a></li><li><a href="#a-1870-12-14"><b>Sesión del 14 de diciembre de 1870</b><span>fojas 10 a 11</span></a></li><li><a href="#a-1871-01-19"><b>Sesión del 19 de enero de 1871</b><span>fojas 11 a 12</span></a></li><li><a href="#a-1871-02-16"><b>Sesión del 16 de febrero de 1871</b><span>fojas 12 a 14</span></a></li><li><a href="#a-1871-03-15"><b>Sesión del 15 de marzo de 1871</b><span>foja 14</span></a></li></ol>
-<article class="acta" id="a-1870-08-16">
+<article class="acta" id="a-1870-08-16" data-libro="libro1870" data-anio="1870" data-clase="Sesión" data-dud="5" data-inc="0" data-fojas="fojas 3 a 4">
   <header class="ah">
     <p class="num">Acta 1 de 8 publicadas</p>
     <h3 class="at">Sesión del 16 de agosto de 1870</h3>
@@ -208,7 +264,7 @@ details.vj{margin-top:10px}details.vj summary{cursor:pointer;font:500 15px "Chiv
     </div>
   </div>
 </article>
-<article class="acta" id="a-1870-08-29">
+<article class="acta" id="a-1870-08-29" data-libro="libro1870" data-anio="1870" data-clase="Sesión" data-dud="2" data-inc="0" data-fojas="fojas 4 a 5">
   <header class="ah">
     <p class="num">Acta 2 de 8 publicadas</p>
     <h3 class="at">Sesión del 29 de agosto de 1870</h3>
@@ -232,7 +288,7 @@ details.vj{margin-top:10px}details.vj summary{cursor:pointer;font:500 15px "Chiv
     </div>
   </div>
 </article>
-<article class="acta" id="a-1870-10-02">
+<article class="acta" id="a-1870-10-02" data-libro="libro1870" data-anio="1870" data-clase="Acto de juramento y sesión" data-dud="10" data-inc="0" data-fojas="fojas 5 a 8">
   <header class="ah">
     <p class="num">Acta 3 de 8 publicadas</p>
     <h3 class="at">Sala de Sesiones y sesión del 2 de octubre de 1870</h3>
@@ -256,7 +312,7 @@ details.vj{margin-top:10px}details.vj summary{cursor:pointer;font:500 15px "Chiv
     </div>
   </div>
 </article>
-<article class="acta" id="a-1870-10-30">
+<article class="acta" id="a-1870-10-30" data-libro="libro1870" data-anio="1870" data-clase="Sesión" data-dud="2" data-inc="0" data-fojas="fojas 8 a 9">
   <header class="ah">
     <p class="num">Acta 4 de 8 publicadas</p>
     <h3 class="at">Sesión del 30 de octubre de 1870</h3>
@@ -280,7 +336,7 @@ details.vj{margin-top:10px}details.vj summary{cursor:pointer;font:500 15px "Chiv
     </div>
   </div>
 </article>
-<article class="acta" id="a-1870-12-14">
+<article class="acta" id="a-1870-12-14" data-libro="libro1870" data-anio="1870" data-clase="Sesión" data-dud="3" data-inc="0" data-fojas="fojas 10 a 11">
   <header class="ah">
     <p class="num">Acta 5 de 8 publicadas</p>
     <h3 class="at">Sesión del 14 de diciembre de 1870</h3>
@@ -304,7 +360,7 @@ details.vj{margin-top:10px}details.vj summary{cursor:pointer;font:500 15px "Chiv
     </div>
   </div>
 </article>
-<article class="acta" id="a-1871-01-19">
+<article class="acta" id="a-1871-01-19" data-libro="libro1870" data-anio="1871" data-clase="Sesión" data-dud="4" data-inc="0" data-fojas="fojas 11 a 12">
   <header class="ah">
     <p class="num">Acta 6 de 8 publicadas</p>
     <h3 class="at">Sesión del 19 de enero de 1871</h3>
@@ -328,7 +384,7 @@ details.vj{margin-top:10px}details.vj summary{cursor:pointer;font:500 15px "Chiv
     </div>
   </div>
 </article>
-<article class="acta" id="a-1871-02-16">
+<article class="acta" id="a-1871-02-16" data-libro="libro1870" data-anio="1871" data-clase="Sesión" data-dud="5" data-inc="0" data-fojas="fojas 12 a 14">
   <header class="ah">
     <p class="num">Acta 7 de 8 publicadas</p>
     <h3 class="at">Sesión del 16 de febrero de 1871</h3>
@@ -352,7 +408,7 @@ details.vj{margin-top:10px}details.vj summary{cursor:pointer;font:500 15px "Chiv
     </div>
   </div>
 </article>
-<article class="acta" id="a-1871-03-15">
+<article class="acta" id="a-1871-03-15" data-libro="libro1870" data-anio="1871" data-clase="Sesión" data-dud="3" data-inc="1" data-fojas="foja 14">
   <header class="ah">
     <p class="num">Acta 8 de 8 publicadas</p>
     <h3 class="at">Sesión del 15 de marzo de 1871</h3>
@@ -409,4 +465,80 @@ document.querySelectorAll('.acta').forEach(function(a){
     if(b.dataset.k=='marcas')view.classList.toggle('sinmarcas',!b.classList.contains('on'));
     else view.classList.toggle('realce',b.classList.contains('on'))}});
 });
+
+/* ---------- buscador de la sección ---------- */
+(function(){
+  var $=function(i){return document.getElementById(i)}, q=$('bq-q'); if(!q) return;
+  var LIB=JSON.parse($('bq-lib').textContent), VJ=JSON.parse($('bq-vjd').textContent);
+  var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+  /* plegado que conserva el largo: sin acentos, b=v, z=s, c/g ante e,i = s/j, y=i */
+  function pl(s){ var o='',i,c,n; s=String(s).toLowerCase();
+    for(i=0;i<s.length;i++){ c=s[i].normalize('NFD')[0]; n=(s[i+1]||'').normalize('NFD')[0];
+      if(c==='b')c='v'; else if(c==='z')c='s'; else if(c==='y')c='i'; else if(c==='c'&&(n==='e'||n==='i'))c='s'; else if(c==='g'&&(n==='e'||n==='i'))c='j';
+      o+=c; } return o; }
+  function limpio(el){ var c=el.cloneNode(true); c.querySelectorAll('.alt,.lab').forEach(function(x){x.remove()}); return c.textContent.replace(/\s+/g,' ').trim(); }
+  var A=[].map.call(document.querySelectorAll('article.acta'),function(a){
+    var L=[]; a.querySelectorAll('.tramo').forEach(function(t,ti){ var foja=t.querySelector('.irfoja').textContent;
+      t.querySelectorAll('.margen').forEach(function(m){ L.push({k:'margen',el:m,ti:ti,rot:foja+', al margen',t:limpio(m)}) });
+      t.querySelectorAll('ol.lin>li').forEach(function(li,n){ var x=limpio(li); if(x) L.push({k:'texto',el:li,ti:ti,rot:foja+', renglón '+(n+1),t:x}) }); });
+    var as=a.querySelector('.asist'); if(as) L.push({k:'margen',el:as,rot:'Asistentes',t:limpio(as)});
+    var rg=a.querySelector('.reg p'); if(rg) L.push({k:'edicion',el:rg,rot:'Resumen',t:limpio(rg),reg:1});
+    a.querySelectorAll('.crit p').forEach(function(p){ L.push({k:'edicion',el:p,rot:'Lectura crítica',t:limpio(p)}) });
+    L.forEach(function(l){ l.p=pl(l.t) });
+    return {el:a,id:a.id,t:a.querySelector('.at').textContent,libro:a.dataset.libro,anio:a.dataset.anio,clase:a.dataset.clase,dud:+a.dataset.dud,inc:a.dataset.inc==='1',fojas:a.dataset.fojas,L:L,
+      reg:(rg?limpio(rg):''),pt:pl(a.querySelector('.at').textContent)}; });
+  function opciones(sel,vals){ vals.forEach(function(v){ var o=document.createElement('option'); o.value=v; o.textContent=v; sel.appendChild(o) }) }
+  function anios(){ var s={}; A.forEach(function(a){s[a.anio]=1}); if($('bq-vj').checked) VJ.forEach(function(v){ if(v.y) s[v.y]=1 });
+    var sel=$('bq-anio'), v=sel.value; sel.length=1; opciones(sel,Object.keys(s).sort()); sel.value=s[v]?v:''; }
+  anios(); var cs={}; A.forEach(function(a){cs[a.clase]=1}); opciones($('bq-clase'),Object.keys(cs).sort());
+  var SUG=['ferrocarril','escuela','Juez de Paz','patentes','cementerio','iglesia','calles','hospital','maestro','juramento','presupuesto','alumbrado','corrales','plaza','policía']
+    .filter(function(w){ var p=pl(w); return A.some(function(a){ return a.L.some(function(l){ return l.k!=='edicion'&&l.p.indexOf(p)>=0 }) }) }).slice(0,9);
+  $('bq-s').innerHTML=SUG.length?'<span>Probá con:</span>'+SUG.map(function(w){return '<button type="button" data-s="'+esc(w)+'">'+esc(w)+'</button>'}).join(''):'';
+  var VAC={}; 'del los las una uno por con que para sus don sin'.split(' ').forEach(function(w){VAC[w]=1});
+  function terminos(s){ var o=[],m,re=/"([^"]+)"|(\S+)/g; while((m=re.exec(s))){ var w=pl(m[1]||m[2]).trim(); if(m[1]?w:(w.length>2&&!VAC[w])) o.push(w) } return o; }
+  function marcar(l,T){ var r=[],i,t; T.forEach(function(w){ i=-1; while((i=l.p.indexOf(w,i+1))>=0) r.push([i,i+w.length]) }); if(!r.length) return null;
+    r.sort(function(a,b){return a[0]-b[0]}); var a0=Math.max(0,r[0][0]-70), b0=Math.min(l.t.length,r[0][0]+150), o='', c=a0;
+    r.forEach(function(x){ if(x[0]<c||x[0]>=b0) return; o+=esc(l.t.slice(c,x[0]))+'<mark>'+esc(l.t.slice(x[0],Math.min(x[1],b0)))+'</mark>'; c=Math.min(x[1],b0) });
+    return {n:r.length,h:(a0?'…':'')+o+esc(l.t.slice(c,b0))+(b0<l.t.length?'…':'')}; }
+  var HITS=[];
+  function buscar(){
+    var T=terminos(q.value), f={libro:$('bq-libro').value,anio:$('bq-anio').value,clase:$('bq-clase').value,donde:$('bq-donde').value,dud:$('bq-dud').checked,comp:$('bq-comp').checked,vj:$('bq-vj').checked};
+    var activo=T.length||f.libro||f.anio||f.clase||f.dud||f.comp||f.vj||f.donde!=='todo', R=[];
+    HITS.forEach(function(e){e.classList.remove('bq-hit')}); HITS=[];
+    if(!activo){ $('bq-r').innerHTML=''; $('bq-n').innerHTML='Escribí una palabra o elegí un filtro. <button type="button" id="bq-todas">Ver las '+A.length+' actas publicadas</button>'; estado(f); return; }
+    A.forEach(function(a){ if(f.libro&&a.libro!==f.libro||f.anio&&a.anio!==f.anio||f.clase&&a.clase!==f.clase||f.dud&&!a.dud||f.comp&&a.inc) return;
+      var Ls=a.L.filter(function(l){return f.donde==='todo'||l.k===f.donde}), n=0, S=[];
+      if(T.length){ if(!T.every(function(w){ return Ls.some(function(l){return l.p.indexOf(w)>=0})||(f.donde==='todo'&&a.pt.indexOf(w)>=0) })) return;
+        Ls.forEach(function(l,i){ var m=marcar(l,T); if(m){ n+=m.n; S.push({l:l,h:m.h}); HITS.push(l.el) } }); }
+      R.push({a:a,n:n,S:S}); });
+    var V=[]; if(f.vj&&!f.clase&&!f.dud&&!f.comp&&!f.libro) V=VJ.filter(function(v){ if(f.anio&&String(v.y)!==f.anio) return false; var p=pl(v.t); return T.every(function(w){return p.indexOf(w)>=0}) });
+    var ord=$('bq-orden').value; R.sort(function(x,y){ return ord==='rel'?(y.n-x.n||x.a.id.localeCompare(y.a.id)):ord==='desc'?y.a.id.localeCompare(x.a.id):x.a.id.localeCompare(y.a.id) });
+    var tot=R.reduce(function(s,r){return s+r.n},0);
+    $('bq-n').innerHTML=(R.length||V.length)?('<b>'+R.length+'</b> '+(R.length===1?'acta':'actas')+(T.length?' · <b>'+tot+'</b> '+(tot===1?'coincidencia':'coincidencias'):'')+(V.length?' · <b>'+V.length+'</b> '+(V.length===1?'pieza anterior':'piezas anteriores')+' sin cotejar':''))
+      :'Sin resultados.'+(f.libro&&!A.some(function(a){return a.libro===f.libro})?' Ese libro todavía no tiene actas transcriptas: <a href="#l-'+f.libro+'">ver su estado</a>.':' La búsqueda cubre sólo las actas ya transcriptas; el resto puede buscarse en el <a href="index.html">Digesto</a>, con la etiqueta «sin cotejar».');
+    HITS.forEach(function(e){e.classList.add('bq-hit')});
+    $('bq-r').innerHTML=R.map(function(r,ri){ var a=r.a, mas=r.S.length-4;
+      return '<li><a class="bq-t" href="#'+a.id+'">'+esc(a.t)+'</a><p class="bq-m">'+esc(a.clase)+' · '+esc(LIB[a.libro]||'')+', '+esc(a.fojas)+
+        (r.n?' · <b>'+r.n+(r.n===1?' coincidencia':' coincidencias')+'</b>':'')+(a.dud?' · '+a.dud+(a.dud===1?' lectura dudosa':' lecturas dudosas'):'')+(a.inc?' · <span class="bq-i">incompleta</span>':'')+'</p>'+
+        (r.S.length?'<ul class="bq-sn">'+r.S.slice(0,4).map(function(s,si){ return '<li><button type="button" data-ir="'+ri+'|'+si+'"><span class="rt">'+esc(s.l.rot)+'</span><span>'+s.h+'</span></button></li>' }).join('')+'</ul>'+(mas>0?'<p class="bq-mas">y '+mas+' más en esta acta, resaltadas en su texto.</p>':'')
+          :'<p class="bq-rg">'+esc(a.reg.slice(0,230))+(a.reg.length>230?'…':'')+'</p>')+'</li>'; }).join('')+
+      V.map(function(v){ return '<li class="bq-v"><span class="bq-t">'+esc(v.t)+'</span><p class="bq-m"><span class="bq-i">Transcripción anterior · sin cotejar</span> · '+esc(v.tk)+(v.y?' · '+v.y:'')+' · su texto se consulta en el <a href="index.html">buscador del Digesto</a></p></li>' }).join('');
+    buscar.R=R; estado(f);
+  }
+  function estado(f){ try{ var p=new URLSearchParams(); if(q.value.trim()) p.set('q',q.value.trim()); ['libro','anio','clase'].forEach(function(k){ if(f[k]) p.set(k,f[k]) });
+    var s=p.toString(); history.replaceState(null,'',location.pathname+(s?'?'+s:'')+location.hash); }catch(e){} }
+  function ir(l,a){ if(l.reg){ var d=a.el.querySelector('details.reg'); if(d) d.open=true; }
+    if(l.ti!=null){ var b=a.el.querySelectorAll('.tab')[l.ti]; if(b) b.click(); }
+    l.el.scrollIntoView({block:'center'}); l.el.classList.add('bq-foco'); setTimeout(function(){l.el.classList.remove('bq-foco')},2600); }
+  var tm; q.addEventListener('input',function(){ clearTimeout(tm); tm=setTimeout(buscar,160) });
+  ['bq-libro','bq-anio','bq-clase','bq-donde','bq-orden','bq-dud','bq-comp'].forEach(function(i){ $(i).addEventListener('change',buscar) });
+  $('bq-vj').addEventListener('change',function(){ anios(); buscar() });
+  $('bq-x').addEventListener('click',function(){ q.value=''; ['bq-libro','bq-anio','bq-clase'].forEach(function(i){$(i).value=''}); $('bq-donde').value='todo'; $('bq-orden').value='asc';
+    ['bq-dud','bq-comp','bq-vj'].forEach(function(i){$(i).checked=false}); anios(); buscar(); q.focus() });
+  $('bq-s').addEventListener('click',function(e){ var b=e.target.closest('[data-s]'); if(b){ q.value=b.dataset.s; buscar() } });
+  $('bq-n').addEventListener('click',function(e){ if(e.target.id==='bq-todas'){ $('bq-orden').value='asc'; $('bq-donde').value='texto'; buscar() } });
+  $('bq-r').addEventListener('click',function(e){ var b=e.target.closest('[data-ir]'); if(!b) return; var x=b.dataset.ir.split('|'), r=buscar.R[+x[0]]; ir(r.S[+x[1]].l,r.a) });
+  try{ var P=new URLSearchParams(location.search); if(P.get('q')) q.value=P.get('q'); ['libro','anio','clase'].forEach(function(k){ if(P.get(k)) $('bq-'+k).value=P.get(k) }); }catch(e){}
+  buscar();
+})();
 </script></body></html>
