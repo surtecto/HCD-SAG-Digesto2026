@@ -85,6 +85,30 @@ def leer_libertad():
     return notas[:60]
 
 
+def resumen_decretos():
+    """Último Boletín Oficial incorporado al Digesto de Decretos: cuántos decretos trae y de qué temas."""
+    try:
+        s = (RAIZ / 'decretos.html').read_text(encoding='utf-8')
+        m = '<script id="data" type="application/json">'
+        i = s.index(m) + len(m)
+        D = json.loads(s[i:s.index('</script>', i)])
+        num = max(r[7] for r in D['R'])            # último boletín que aportó decretos
+        fecha = next((b[1] for b in D['bul'] if b[0] == num), '')
+        filas = [r for r in D['R'] if r[7] == num]
+        temas = {}
+        for r in filas:
+            temas[D['temas'][r[3]]] = temas.get(D['temas'][r[3]], 0) + 1
+        fs = sorted(r[2] for r in filas if r[2])
+        gen = [{'n': x['n'], 'y': x['y'], 'f': x.get('f', ''), 'cls': (x.get('cls') or [''])[0], 'res': (x.get('res') or '')[:230]}
+               for x in D['N'] if x.get('b') == num][:12]
+        return {'boletin': num, 'publicado': fecha, 'n': len(filas), 'desde': fs[0] if fs else None, 'hasta': fs[-1] if fs else None,
+                'temas': sorted(temas.items(), key=lambda kv: -kv[1]), 'generales': gen, 'n_generales': sum(1 for x in D['N'] if x.get('b') == num),
+                'consulta': (D.get('act') or {}).get('consulta')}
+    except Exception as e:
+        print(f'[prensa] decretos: sin resumen ({type(e).__name__}: {e})')
+        return None
+
+
 def main():
     datos = json.loads(BASE.read_text(encoding='utf-8')) if BASE.exists() else {'notas': []}
     notas = datos.get('notas', [])
@@ -134,7 +158,7 @@ def main():
         medios[k] = {'nombre': cfg['nombre'], 'sitio': cfg['sitio'], 'n': len(fs),
                      'desde': min(fs) if fs else None, 'hasta': max(fs) if fs else None,
                      'consulta': estado.get(k)}
-    carga = {'v': 1, 'generado': ahora.strftime('%Y-%m-%dT%H:%M'), 'medios': medios, 'notas': notas}
+    carga = {'v': 1, 'generado': ahora.strftime('%Y-%m-%dT%H:%M'), 'medios': medios, 'decretos': resumen_decretos(), 'notas': notas}
     SALIDA.write_text(
         '/* Digesto Gilense — titulares de los diarios locales (fecha, titular y enlace).\n'
         '   Lo genera herramientas/actualizar_prensa.py (GitHub Actions). No editar a mano. */\n'

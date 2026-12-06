@@ -112,6 +112,16 @@ function medioTag(m){ var x=(PR.medios||{})[m]; return x?x.nombre:m; }
 function liNorma(e){ return '<li><button type="button" data-ab="'+e.t+'|'+e.n+'|'+e.y+'"><b>'+TA[e.t]+' '+e.n+'/'+String(e.y).slice(2)+'</b> '+esc(e.a)+'</button></li>'; }
 function liNota(n){ return '<li>'+(n.u?'<a href="'+esc(n.u)+'" target="_blank" rel="noopener">'+esc(n.t)+'</a>':esc(n.t))+' <small>'+esc(medioTag(n.m))+' · '+fc(n.f)+'</small></li>'; }
 
+function decretos(){ var d=PR.decretos; if(!d||!d.n) return '';
+  var mx=d.temas[0][1], fi=function(x){ var p=x.split('-'); return (+p[2])+'/'+(+p[1])+'/'+p[0]; };
+  return '<div class="pano-d"><h4>Mientras tanto, el Departamento Ejecutivo</h4>'+
+    '<p>El último Boletín Oficial Municipal incorporado es el '+d.boletin+'º, publicado el '+esc(d.publicado)+'. Trae '+d.n+' decretos'+(d.desde?' firmados entre el '+fi(d.desde)+' y el '+fi(d.hasta):'')+
+    (d.n_generales?'; '+d.n_generales+' son de alcance general (promulgaciones, reglamentos, régimen fiscal)':'')+'. '+
+    'Los decretos se publican con varios meses de demora, por eso no entran en la comparación con los diarios del período. <a href="decretos.html">Ver el Digesto de Decretos →</a></p>'+
+    '<div class="pano-dt">'+d.temas.slice(0,8).map(function(t){ return '<div><span>'+esc(t[0])+'</span><i style="width:'+(t[1]/mx*100).toFixed(1)+'%"></i><em>'+t[1]+'</em></div>'; }).join('')+'</div></div>'; }
+function sello(){ var h=N.hcd&&N.hcd.consulta, f=function(x){ var p=x.slice(0,10).split('-'); return (+p[2])+'/'+(+p[1])+'/'+p[0]; };
+  return '<p class="pano-act">Se actualiza solo, todos los días, junto con las novedades. Normas: última incorporación desde el sitio del H.C.D., el '+(h&&h.fecha?f(h.fecha):'—')+
+    ' · Diarios: leídos el '+(PR.generado?f(PR.generado):'—')+(PR.decretos&&PR.decretos.consulta&&PR.decretos.consulta.fecha?' · Boletín Oficial: consultado el '+f(PR.decretos.consulta.fecha):'')+'</p>'; }
 function pintar(){
   var c=calcular(SEL), nn=c.normas.length, np=c.notas.length;
   var mx=Math.max.apply(null,c.filas.map(function(f){ return Math.max(f.sh,f.sp); }).concat([1]));
@@ -144,6 +154,7 @@ function pintar(){
    '<header class="pano-h"><div><div class="k">Panorama del período</div><h3>A qué se dedicó el Concejo, y de qué hablaron los diarios</h3></div>'+
      '<div class="pano-per" role="group" aria-label="Período">'+PER.map(function(p){ return '<button type="button" data-per="'+p[0]+'" aria-pressed="'+(SEL===p[0])+'">'+p[1]+'</button>'; }).join('')+'</div></header>'+
    '<p class="pano-res">'+resumen+'</p>'+
+   sello()+
    '<div class="pano-st">'+[[c.ses.length,c.ses.length===1?'Sesión con normas publicadas':'Sesiones con normas publicadas'],[c.cu.ord,'Ordenanzas'],[c.cu.res,'Resoluciones'],[c.cu.com,'Comunicaciones'],[np,'Titulares de los diarios'],[c.sobre.length,'Titulares que nombran al Concejo']]
       .map(function(x,i){ return '<div class="'+(i>3?'p':'h')+'"><b>'+x[0]+'</b><span>'+x[1]+'</span></div>'; }).join('')+'</div>'+
    '<div class="pano-g"><div class="pano-gh"><span class="lh"><i></i>Concejo: peso de lo aprobado</span><span class="lt">Tema</span><span class="lp">Diarios: titulares<i></i></span></div>'+
@@ -156,6 +167,7 @@ function pintar(){
      '<div><h4>Pesa en el recinto, casi no en los diarios</h4><div>'+chips(soloH,'h')+'</div></div>'+
      '<div><h4>Pesa en los diarios, casi no en el recinto</h4><div>'+chips(soloP,'p')+'</div></div></div>'+
    (c.sobre.length?'<div class="pano-s"><h4>El Concejo en los titulares</h4><ul>'+c.sobre.slice(0,7).map(liNota).join('')+'</ul></div>':'')+
+   decretos()+
    '<div class="pano-m"><p><b>Qué no dice este gráfico.</b> Un titular no mide la importancia de un asunto, y el Concejo aparece acá sólo por lo que aprobó y publicó, '+
      'no por lo que debatió, giró a comisión o dejó sin tratar. La distancia entre las dos columnas admite más de una lectura: temas que la conversación pública instala '+
      'y que todavía no se volvieron norma, y normas que ordenan la vida del partido sin llegar a ser noticia.</p>'+
@@ -216,11 +228,16 @@ var css=document.createElement('style'); css.id='pano-css'; css.textContent=
 '.pano-ch{all:unset;cursor:pointer;display:inline-block;font:600 12px var(--sans);padding:5px 9px;margin:0 6px 6px 0;border:1px solid var(--rule);border-left:3px solid var(--ink-3);color:var(--ink)}'+
 '.pano-ch.h{border-left-color:var(--h)}.pano-ch.p{border-left-color:var(--p)}.pano-ch:hover{background:var(--surface-2)}'+
 '.pano-s{margin-top:20px;padding-top:16px;border-top:1px solid var(--rule)}'+
+'.pano-act{font:500 11px/1.5 var(--mono);color:var(--ink-3);margin:-8px 0 16px}'+
+'.pano-d{margin-top:20px;padding-top:16px;border-top:1px solid var(--rule)}.pano-d h4{font:700 10.5px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);margin:0 0 7px}'+
+'.pano-d p{font:400 13.5px/1.6 var(--serif);color:var(--ink-2);margin:0 0 10px;max-width:96ch}.pano-d a{color:var(--ink);white-space:nowrap}'+
+'.pano-dt{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 26px}.pano-dt div{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 3em;gap:8px;align-items:center}'+
+'.pano-dt span{font:500 12px/1.3 var(--sans);color:var(--ink)}.pano-dt i{display:block;height:9px;background:var(--ink-3);border-radius:0 2px 2px 0;min-width:2px}.pano-dt em{font:600 11px var(--mono);font-style:normal;color:var(--ink-2)}'+
 '.pano-m{margin-top:20px;padding-top:14px;border-top:1px solid var(--rule)}.pano-m p{font:400 13px/1.6 var(--serif);color:var(--ink-2);margin:0 0 8px;max-width:96ch}'+
 '.pano-m b{color:var(--ink);font-weight:600}.pano-m a{color:inherit}'+
 '@media(max-width:760px){.pano{padding:16px 14px;margin-left:-4px;margin-right:-4px}.pano-st{grid-template-columns:repeat(3,minmax(0,1fr))}.pano-st div:nth-child(3){border-right:0}.pano-st div:nth-child(-n+3){border-bottom:1px solid var(--rule-2)}'+
 '.pano-gh,.pano-fr{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 8px}.pano-gh .lt{display:none}.pano-fr .tn{grid-column:1/-1;grid-row:1;text-align:left;font-size:12.5px}'+
-'.pano-fd,.pano-n,.pano-c{grid-template-columns:1fr;gap:16px}}';
+'.pano-fd,.pano-n,.pano-c{grid-template-columns:1fr;gap:16px}.pano-dt{grid-template-columns:1fr}}';
 document.head.appendChild(css);
 
 /* ---------- inserción: después del encabezado de Novedades, y de nuevo cada vez que la pestaña se repinta ---------- */

@@ -5,6 +5,7 @@ name: Actualizar novedades del Digesto
 on:
   schedule:
     - cron: '17 10 * * *'   # 07:17 hora de Buenos Aires
+    - cron: '43 22 * * *'   # 19:43 hora de Buenos Aires: segunda pasada, para las noticias del día
   push:
     branches: [main]
     paths:
