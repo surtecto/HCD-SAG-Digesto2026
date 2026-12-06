@@ -3,7 +3,10 @@
 import pathlib, sys
 IDX = pathlib.Path(__file__).resolve().parent.parent / 'index.html'
 s = IDX.read_text(encoding='utf-8')
-if 'periodos-de-facto.html' in s:
+TAG = '<script src="digesto-facto.js"></script>'
+if TAG not in s:
+    k = s.rfind('</body>'); s = s[:k] + TAG + '\n' + s[k:]; IDX.write_text(s, encoding='utf-8'); print('etiquetas de normas de facto conectadas')
+if 'periodos-de-facto.html"' in s:
     print('index.html ya enlaza la sección'); sys.exit(0)
 ancla = '<a class="tab-enlace" href="actas-historicas.html"'
 i = s.find(ancla)

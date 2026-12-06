@@ -301,3 +301,15 @@ doc = f'''<!DOCTYPE html>
 </div><script>{JS}</script></body></html>'''
 (RAIZ / 'periodos-de-facto.html').write_text(doc, encoding='utf-8')
 print(f'periodos-de-facto.html {len(doc)//1024} KB · {len(PER)} períodos · {npers} personas · {len(N)} normas ({ntexto} con texto) · {ndes/365.25:.1f} años con designados')
+
+# ---------- capa para index.html: etiqueta las ordenanzas de facto que el Digesto tiene con texto ----------
+import re
+AN = {'1 jul':0}
+claves = []
+for (p, tipo, num, fe, desc, e, rastro, fu) in N:
+    if fu == 'texto' and tipo == 'Ordenanza':
+        claves.append([int(num), int(re.search(r'(19\d\d)', fe).group(1)), [x['t'] for x in PER if x['id'] == p][0], [x['aut'][-1][0] for x in PER if x['id'] == p][0]])
+capa = (RAIZ / 'herramientas/facto/capa_index.js').read_text(encoding='utf-8')
+(RAIZ / 'digesto-facto.js').write_text('/* Digesto Gilense — etiqueta de las normas dictadas en períodos de facto. Lo genera herramientas/facto/armar.py */\n'
+    'window.__DIGESTO_FACTO=' + json.dumps({'url': 'periodos-de-facto.html', 'ord': claves}, ensure_ascii=False) + ';\n' + capa, encoding='utf-8')
+print('digesto-facto.js ·', len(claves), 'ordenanzas etiquetadas')
