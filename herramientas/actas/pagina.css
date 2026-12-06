@@ -1,0 +1,109 @@
+
+:root{--papel:#f4efe4;--hoja:#fbf8f1;--tinta:#231f1a;--tinta2:#5b5145;--regla:#d8cdb8;--sello:#8a2f22;--verde:#1f6b3a;--rojo:#a3271c;--dud:#fff0b8;--dudb:#b98a00;--acento:#4a3f6b}
+@media (prefers-color-scheme:dark){:root{--papel:#1b1916;--hoja:#24211d;--tinta:#ece5d8;--tinta2:#b3a892;--regla:#443d33;--sello:#e08a7c;--verde:#6fcf8f;--rojo:#f08a7e;--dud:#4a3d10;--dudb:#e0b84a;--acento:#b9aee6}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--papel);color:var(--tinta);font:17px/1.6 "Piazzolla",Georgia,"Times New Roman",serif}
+a{color:var(--acento)}
+.wrap{max-width:1500px;margin:0 auto;padding:0 22px}
+header.top{border-bottom:3px double var(--regla);padding:34px 0 26px}
+header.top .volver{font:500 14px "Chivo",system-ui,sans-serif;text-decoration:none}
+header.top h1{font:600 clamp(30px,4.6vw,54px)/1.08 "Besley","Piazzolla",Georgia,serif;margin:14px 0 8px;letter-spacing:-.01em;text-wrap:balance}
+header.top .sub{font-size:19px;color:var(--tinta2);max-width:60ch;margin:0}
+.cifras{display:flex;flex-wrap:wrap;gap:10px 34px;margin:22px 0 0;padding:0;list-style:none;font:500 14px "Chivo",system-ui,sans-serif;color:var(--tinta2)}
+.cifras b{display:block;font:600 26px "Besley",Georgia,serif;color:var(--tinta)}
+h2,h3,h4{font-family:"Besley","Piazzolla",Georgia,serif}
+.sec{padding:30px 0;border-bottom:1px solid var(--regla)}
+.sec h2{font-size:26px;margin:0 0 12px}
+.sec p,.sec li{max-width:74ch}
+.sec ul{padding-left:20px}
+.dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:10px 44px}
+.conv{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;font-size:16px;max-width:80ch}
+.conv dt{font-family:"Chivo Mono",ui-monospace,monospace;font-size:14px;white-space:nowrap}
+.conv dd{margin:0}
+ol.idx{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:8px}
+ol.idx a{display:flex;justify-content:space-between;gap:12px;align-items:baseline;padding:11px 14px;background:var(--hoja);border:1px solid var(--regla);border-left:4px solid var(--sello);text-decoration:none;color:var(--tinta);border-radius:2px}
+ol.idx a:hover{border-color:var(--sello)}
+ol.idx b{font-weight:500}ol.idx span{font:13px "Chivo Mono",ui-monospace,monospace;color:var(--tinta2);white-space:nowrap}
+.acta{padding:44px 0 36px;border-bottom:3px double var(--regla)}
+.ah .num{font:500 13px "Chivo Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--sello);margin:0}
+.ah h2{font-size:clamp(25px,3vw,36px);margin:4px 0 6px;line-height:1.15}
+.ah .meta{font:14px "Chivo",system-ui,sans-serif;color:var(--tinta2);margin:0}
+.ah .asist{margin:8px 0 0;font-size:16px;max-width:90ch}
+.cols{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:30px;margin-top:22px;align-items:start}
+@media (max-width:980px){.cols{grid-template-columns:1fr}}
+.facs{position:sticky;top:10px}
+@media (max-width:980px){.facs{position:static}}
+.bar{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;margin-bottom:8px}
+.tabs,.tools{display:flex;flex-wrap:wrap;gap:6px}
+button{font:500 14px "Chivo",system-ui,sans-serif;color:var(--tinta);background:var(--hoja);border:1px solid var(--regla);border-radius:3px;padding:7px 12px;min-height:36px;cursor:pointer}
+button:hover{border-color:var(--tinta2)}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--acento);outline-offset:2px}
+button.on{background:var(--tinta);color:var(--papel);border-color:var(--tinta)}
+.view{background:#15130f;border:1px solid var(--regla);height:min(84vh,1000px);overflow:auto;border-radius:2px}
+.pane{display:none}.pane.on{display:block}
+.ph{position:relative;width:calc(var(--z,1)*100%);line-height:0}
+.ph img{width:100%;height:auto;display:block}
+.view.realce .ph img{filter:grayscale(1) contrast(1.75) brightness(1.08)}
+.shade{position:absolute;left:0;right:0;background:rgba(18,16,12,.58);pointer-events:none}
+.mk{position:absolute;left:0;right:0;height:0;border-top:3px solid;pointer-events:none}
+.mk span{position:absolute;right:8px;font:600 clamp(10px,1.1vw,13px)/1 "Chivo",system-ui,sans-serif;letter-spacing:.06em;color:#fff;padding:5px 8px;border-radius:2px;white-space:nowrap}
+.mk.ini{border-color:#35c26a}.mk.ini span{background:#17753a;top:3px}
+.mk.fin{border-color:#ff5a48}.mk.fin span{background:#a3271c;bottom:6px}
+.cont{position:absolute;right:8px;font:500 12px/1 "Chivo",system-ui,sans-serif;color:#fff;background:rgba(40,36,30,.82);padding:5px 8px;border-radius:2px}
+.cont.top{top:8px}.cont.bot{bottom:8px}
+.view.sinmarcas .shade,.view.sinmarcas .mk,.view.sinmarcas .cont{display:none}
+.cred{font:13px/1.4 "Chivo",system-ui,sans-serif;color:#cfc6b4;margin:0;padding:8px 10px;background:#15130f;position:sticky;left:0}
+.cred code{font-family:"Chivo Mono",ui-monospace,monospace}
+.texto h3{font-size:19px;margin:0 0 10px;padding-bottom:6px;border-bottom:1px solid var(--regla)}
+.tramo{background:var(--hoja);border:1px solid var(--regla);border-left:4px solid #b9482f;padding:14px 16px 12px;margin:0 0 14px;border-radius:2px}
+.tramo h4{margin:0 0 8px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;font:400 13px "Chivo",system-ui,sans-serif;color:var(--tinta2)}
+.irfoja{font-weight:600}
+.margen{font-size:15px;line-height:1.45;color:var(--tinta2);border:1px dashed var(--regla);padding:8px 10px;margin:0 0 10px;max-width:22em}
+.margen .lab{display:block;font:600 11px "Chivo",system-ui,sans-serif;letter-spacing:.09em;text-transform:uppercase;margin-bottom:3px}
+ol.lin{margin:0;padding:0 0 0 2.6em;font-size:17px;line-height:1.62}
+ol.lin li{white-space:pre-wrap;padding-left:4px}
+ol.lin li::marker{font:11px "Chivo Mono",ui-monospace,monospace;color:var(--tinta2)}
+ol.lin li:not(:nth-child(5n)):not(:first-child)::marker{color:transparent}
+.dud{background:var(--dud);border-bottom:2px dotted var(--dudb);padding:0 2px}
+.alt{font-style:italic;font-size:.86em;color:var(--tinta2)}
+.ned{font-style:italic;font-size:.9em;color:var(--sello)}
+.mat{font:12.5px "Chivo Mono",ui-monospace,monospace;color:var(--tinta2)}
+details.reg{margin:4px 0 20px;font-size:16px}
+details.reg summary{cursor:pointer;font:500 14px "Chivo",system-ui,sans-serif;color:var(--tinta2);padding:6px 0}
+.crit{border-top:3px double var(--regla);padding-top:14px}
+.crit p{margin:0 0 12px}
+.crit .contra{border-left:3px solid var(--acento);padding-left:12px;color:var(--tinta2)}
+.nota p{max-width:100ch}
+footer{padding:26px 0 50px;font:14px "Chivo",system-ui,sans-serif;color:var(--tinta2)}
+@media print{.facs{position:static}.view{height:auto;overflow:visible}.pane{display:block!important;break-inside:avoid;margin-bottom:8px}.bar,details.reg summary{display:none}.cols{grid-template-columns:1fr}body{background:#fff;font-size:11pt}.acta{break-before:page}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.at{font:600 clamp(24px,2.8vw,34px)/1.15 "Besley","Piazzolla",Georgia,serif;margin:4px 0 6px}
+.st{font:600 19px "Besley","Piazzolla",Georgia,serif;margin:0 0 10px;padding-bottom:6px;border-bottom:1px solid var(--regla)}
+.crit .st{border-bottom:0;padding-bottom:0}
+.sec h3{font-size:20px;margin:26px 0 8px}
+.act{font:14px "Chivo",system-ui,sans-serif;color:var(--tinta2)}
+.avg{display:grid;gap:6px;margin:14px 0 18px;max-width:900px}
+.avg p{margin:0;font:15px "Chivo",system-ui,sans-serif}
+.bar-av{height:12px;background:var(--regla);border-radius:6px;overflow:hidden;min-width:120px}
+.bar-av i{display:block;height:100%;background:var(--verde);border-radius:6px}
+.avg .bar-av{height:18px;border-radius:9px}
+.tw{overflow-x:auto}
+table.av{border-collapse:collapse;width:100%;max-width:1100px;font:15px/1.4 "Chivo",system-ui,sans-serif;background:var(--hoja)}
+table.av th,table.av td{text-align:left;padding:10px 12px;border:1px solid var(--regla);vertical-align:top}
+table.av thead th{font-weight:600;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--tinta2)}
+table.av tbody th{font-weight:600}
+table.av tbody th small{display:block;font-weight:400;color:var(--tinta2);margin-top:3px;max-width:60ch}
+table.av td.n{font-family:"Chivo Mono",ui-monospace,monospace;white-space:nowrap}
+table.av .mono{font-family:"Chivo Mono",ui-monospace,monospace;white-space:nowrap}
+.est{display:inline-block;font-weight:600;font-size:12.5px;padding:3px 9px;border-radius:999px;white-space:nowrap;border:1px solid}
+.est.completo{color:var(--verde);border-color:var(--verde)}
+.est.en-curso{color:var(--dudb);border-color:var(--dudb)}
+.est.pendiente{color:var(--rojo);border-color:var(--rojo)}
+details.vj{margin-top:10px}details.vj summary{cursor:pointer;font:500 15px "Chivo",system-ui,sans-serif;padding:8px 0}
+.libro{padding-top:34px}
+.lh{border-top:6px solid var(--tinta);padding-top:14px}
+.lh h2{font-size:clamp(26px,3.2vw,38px);margin:0 0 6px}
+.lh p{margin:0 0 16px;max-width:90ch;color:var(--tinta2)}
+.vac{background:var(--hoja);border:1px dashed var(--regla);padding:16px;max-width:70ch;color:var(--tinta2)}
+.cred a{color:#cfc6b4}

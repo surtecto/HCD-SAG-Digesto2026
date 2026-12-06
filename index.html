@@ -1036,6 +1036,7 @@ footer{background:none!important;padding-bottom:0!important}
   <button class="tab" id="tab-indice" role="tab" aria-selected="false" aria-controls="pane-indice">Índice</button>
   <button class="tab" id="tab-dig" role="tab" aria-selected="false" aria-controls="pane-dig">Digesto oficial</button>
   <button class="tab" id="tab-estad" role="tab" aria-selected="false" aria-controls="pane-estad">Estadística</button>
+  <a class="tab-enlace" href="actas-historicas.html" title="Actas de la Municipalidad, 1870-1895: transcripción paleográfica con la foto de cada foja">Actas históricas 1870-1895 <span aria-hidden="true">→</span></a>
   <a class="tab-enlace" href="autoridades.html" title="Presidentes municipales, intendentes, interinos y comisionados de San Andrés de Giles, 1870-2026">Historia de nuestras autoridades <span aria-hidden="true">→</span></a>
   <a class="tab-enlace" href="decretos.html" title="Digesto normativo y registro completo de los decretos del Departamento Ejecutivo publicados en el SIBOM, 2017-2026">Decretos del Ejecutivo <span aria-hidden="true">→</span></a>
   <button class="tab" id="tab-ed" role="tab" aria-selected="false" aria-controls="pane-ed"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="1.5"/><path d="M8 11V7.5a4 4 0 0 1 8 0V11"/></svg>Edición</button>
@@ -1373,6 +1374,7 @@ window.__edAplicar=function(P){
 window.__edTextos=function(T){ ED.list.forEach(function(e){ if(e.texto) T['ED-'+e.id]=e.texto; }); };
 })();
 </script>
+<script src="digesto-actas.js"></script>
 <script>
 (function(){
 const P = JSON.parse(document.getElementById('payload').textContent);

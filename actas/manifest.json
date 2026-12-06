@@ -1,0 +1,2651 @@
+{
+"libros": [
+{
+"id": "libro1870",
+"titulo": "Libro de Sesiones 1870-1881",
+"detalle": "Rótulo de tapa: «Libro de Sesiones. Desde el 16 de Agosto de 1870 hasta el 31 de Octubre de 1881». Fotografiadas sólo las fojas 3 a 14 (agosto de 1870 a marzo de 1871).",
+"orden": 1
+},
+{
+"id": "libro1881",
+"titulo": "Libro de Sesiones 1881-1885",
+"detalle": "Tapa: «1881. Municipalidad de San Andrés de Giles». Fotografiado desde la foja 1.",
+"orden": 2
+},
+{
+"id": "copiador",
+"titulo": "Copiador de notas 1883-1885",
+"detalle": "Copias de la correspondencia oficial de la Municipalidad. Algunas hojas están escritas en cruz.",
+"orden": 3
+},
+{
+"id": "libro-posterior",
+"titulo": "Libro posterior (ordenanzas y sesiones)",
+"detalle": "Ocho fotografías de un libro más tardío; su fecha se fijará al transcribirlo.",
+"orden": 4
+}
+],
+"fotos": [
+{
+"id": "090434",
+"original": "2012-10-16 09.04.34.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": 64,
+"estado": "pendiente",
+"nota": "Es la foja 64 del libro de 1881, fotografiada fuera de orden. Transcribirla inmediatamente después de la foja 63 y antes de la 65."
+},
+{
+"id": "090608",
+"original": "2012-10-16 09.06.08.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "090622",
+"original": "2012-10-16 09.06.22.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "090653",
+"original": "2012-10-16 09.06.53.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "090701",
+"original": "2012-10-16 09.07.01.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "090711",
+"original": "2012-10-16 09.07.11.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "090719",
+"original": "2012-10-16 09.07.19.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "090730",
+"original": "2012-10-16 09.07.30.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "090739",
+"original": "2012-10-16 09.07.39.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "090749",
+"original": "2012-10-16 09.07.49.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "090758",
+"original": "2012-10-16 09.07.58.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "090805",
+"original": "2012-10-16 09.08.05.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "090812",
+"original": "2012-10-16 09.08.12.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "090819",
+"original": "2012-10-16 09.08.19.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "090827",
+"original": "2012-10-16 09.08.27.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "090835",
+"original": "2012-10-16 09.08.35.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "090843",
+"original": "2012-10-16 09.08.43.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "090851",
+"original": "2012-10-16 09.08.51.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "090858",
+"original": "2012-10-16 09.08.58.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "090905",
+"original": "2012-10-16 09.09.05.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "090912",
+"original": "2012-10-16 09.09.12.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "090921",
+"original": "2012-10-16 09.09.21.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "090928",
+"original": "2012-10-16 09.09.28.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "090936",
+"original": "2012-10-16 09.09.36.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "090943",
+"original": "2012-10-16 09.09.43.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "090950",
+"original": "2012-10-16 09.09.50.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "090957",
+"original": "2012-10-16 09.09.57.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091005",
+"original": "2012-10-16 09.10.05.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091012",
+"original": "2012-10-16 09.10.12.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091036",
+"original": "2012-10-16 09.10.36.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091043",
+"original": "2012-10-16 09.10.43.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091051",
+"original": "2012-10-16 09.10.51.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091058",
+"original": "2012-10-16 09.10.58.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091106",
+"original": "2012-10-16 09.11.06.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091113",
+"original": "2012-10-16 09.11.13.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091121",
+"original": "2012-10-16 09.11.21.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091128",
+"original": "2012-10-16 09.11.28.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091137",
+"original": "2012-10-16 09.11.37.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091144",
+"original": "2012-10-16 09.11.44.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091153",
+"original": "2012-10-16 09.11.53.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091200",
+"original": "2012-10-16 09.12.00.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091208",
+"original": "2012-10-16 09.12.08.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091215",
+"original": "2012-10-16 09.12.15.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091224",
+"original": "2012-10-16 09.12.24.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091232",
+"original": "2012-10-16 09.12.32.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091248",
+"original": "2012-10-16 09.12.48.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091255",
+"original": "2012-10-16 09.12.55.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091308",
+"original": "2012-10-16 09.13.08.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091317",
+"original": "2012-10-16 09.13.17.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091330",
+"original": "2012-10-16 09.13.30.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091342",
+"original": "2012-10-16 09.13.42.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091356",
+"original": "2012-10-16 09.13.56.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091417",
+"original": "2012-10-16 09.14.17.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091430",
+"original": "2012-10-16 09.14.30.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091437",
+"original": "2012-10-16 09.14.37.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091447",
+"original": "2012-10-16 09.14.47.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091501",
+"original": "2012-10-16 09.15.01.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091512",
+"original": "2012-10-16 09.15.12.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091521",
+"original": "2012-10-16 09.15.21.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091532",
+"original": "2012-10-16 09.15.32.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091540",
+"original": "2012-10-16 09.15.40.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091547",
+"original": "2012-10-16 09.15.47.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091555",
+"original": "2012-10-16 09.15.55.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091603",
+"original": "2012-10-16 09.16.03.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091610",
+"original": "2012-10-16 09.16.10.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091618",
+"original": "2012-10-16 09.16.18.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091626",
+"original": "2012-10-16 09.16.26.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091633",
+"original": "2012-10-16 09.16.33.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091639",
+"original": "2012-10-16 09.16.39.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091648",
+"original": "2012-10-16 09.16.48.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091655",
+"original": "2012-10-16 09.16.55.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091704",
+"original": "2012-10-16 09.17.04.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091712",
+"original": "2012-10-16 09.17.12.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091749",
+"original": "2012-10-16 09.17.49.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091756",
+"original": "2012-10-16 09.17.56.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091804",
+"original": "2012-10-16 09.18.04.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091817",
+"original": "2012-10-16 09.18.17.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091825",
+"original": "2012-10-16 09.18.25.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091833",
+"original": "2012-10-16 09.18.33.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091840",
+"original": "2012-10-16 09.18.40.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091847",
+"original": "2012-10-16 09.18.47.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091856",
+"original": "2012-10-16 09.18.56.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091903",
+"original": "2012-10-16 09.19.03.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091911",
+"original": "2012-10-16 09.19.11.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091918",
+"original": "2012-10-16 09.19.18.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091927",
+"original": "2012-10-16 09.19.27.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091934",
+"original": "2012-10-16 09.19.34.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091942",
+"original": "2012-10-16 09.19.42.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091948",
+"original": "2012-10-16 09.19.48.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "091956",
+"original": "2012-10-16 09.19.56.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092003",
+"original": "2012-10-16 09.20.03.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092011",
+"original": "2012-10-16 09.20.11.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092019",
+"original": "2012-10-16 09.20.19.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092029",
+"original": "2012-10-16 09.20.29.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092036",
+"original": "2012-10-16 09.20.36.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092043",
+"original": "2012-10-16 09.20.43.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092049",
+"original": "2012-10-16 09.20.49.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092056",
+"original": "2012-10-16 09.20.56.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092103",
+"original": "2012-10-16 09.21.03.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092111",
+"original": "2012-10-16 09.21.11.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092118",
+"original": "2012-10-16 09.21.18.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092127",
+"original": "2012-10-16 09.21.27.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092136",
+"original": "2012-10-16 09.21.36.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092144",
+"original": "2012-10-16 09.21.44.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092151",
+"original": "2012-10-16 09.21.51.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092205",
+"original": "2012-10-16 09.22.05.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092213",
+"original": "2012-10-16 09.22.13.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092220",
+"original": "2012-10-16 09.22.20.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092227",
+"original": "2012-10-16 09.22.27.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092236",
+"original": "2012-10-16 09.22.36.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092243",
+"original": "2012-10-16 09.22.43.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092252",
+"original": "2012-10-16 09.22.52.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092258",
+"original": "2012-10-16 09.22.58.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092307",
+"original": "2012-10-16 09.23.07.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092313",
+"original": "2012-10-16 09.23.13.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092322",
+"original": "2012-10-16 09.23.22.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092329",
+"original": "2012-10-16 09.23.29.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092337",
+"original": "2012-10-16 09.23.37.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092344",
+"original": "2012-10-16 09.23.44.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092350",
+"original": "2012-10-16 09.23.50.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092357",
+"original": "2012-10-16 09.23.57.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092414",
+"original": "2012-10-16 09.24.14.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092421",
+"original": "2012-10-16 09.24.21.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092429",
+"original": "2012-10-16 09.24.29.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092436",
+"original": "2012-10-16 09.24.36.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092444",
+"original": "2012-10-16 09.24.44.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092451",
+"original": "2012-10-16 09.24.51.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092459",
+"original": "2012-10-16 09.24.59.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092506",
+"original": "2012-10-16 09.25.06.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092513",
+"original": "2012-10-16 09.25.13.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092520",
+"original": "2012-10-16 09.25.20.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092526",
+"original": "2012-10-16 09.25.26.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092533",
+"original": "2012-10-16 09.25.33.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092540",
+"original": "2012-10-16 09.25.40.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092546",
+"original": "2012-10-16 09.25.46.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092553",
+"original": "2012-10-16 09.25.53.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092601",
+"original": "2012-10-16 09.26.01.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092609",
+"original": "2012-10-16 09.26.09.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092616",
+"original": "2012-10-16 09.26.16.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092622",
+"original": "2012-10-16 09.26.22.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092631",
+"original": "2012-10-16 09.26.31.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092704",
+"original": "2012-10-16 09.27.04.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092710",
+"original": "2012-10-16 09.27.10.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092720",
+"original": "2012-10-16 09.27.20.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092727",
+"original": "2012-10-16 09.27.27.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092734",
+"original": "2012-10-16 09.27.34.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092740",
+"original": "2012-10-16 09.27.40.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092749",
+"original": "2012-10-16 09.27.49.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092755",
+"original": "2012-10-16 09.27.55.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092802",
+"original": "2012-10-16 09.28.02.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092809",
+"original": "2012-10-16 09.28.09.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092816",
+"original": "2012-10-16 09.28.16.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092823",
+"original": "2012-10-16 09.28.23.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092830",
+"original": "2012-10-16 09.28.30.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092837",
+"original": "2012-10-16 09.28.37.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092846",
+"original": "2012-10-16 09.28.46.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092852",
+"original": "2012-10-16 09.28.52.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092900",
+"original": "2012-10-16 09.29.00.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092907",
+"original": "2012-10-16 09.29.07.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092913",
+"original": "2012-10-16 09.29.13.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092920",
+"original": "2012-10-16 09.29.20.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092927",
+"original": "2012-10-16 09.29.27.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092933",
+"original": "2012-10-16 09.29.33.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092941",
+"original": "2012-10-16 09.29.41.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092947",
+"original": "2012-10-16 09.29.47.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "092956",
+"original": "2012-10-16 09.29.56.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093002",
+"original": "2012-10-16 09.30.02.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093009",
+"original": "2012-10-16 09.30.09.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093015",
+"original": "2012-10-16 09.30.15.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093023",
+"original": "2012-10-16 09.30.23.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093029",
+"original": "2012-10-16 09.30.29.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093036",
+"original": "2012-10-16 09.30.36.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093043",
+"original": "2012-10-16 09.30.43.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093050",
+"original": "2012-10-16 09.30.50.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093056",
+"original": "2012-10-16 09.30.56.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093105",
+"original": "2012-10-16 09.31.05.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093112",
+"original": "2012-10-16 09.31.12.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093120",
+"original": "2012-10-16 09.31.20.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093126",
+"original": "2012-10-16 09.31.26.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093134",
+"original": "2012-10-16 09.31.34.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093140",
+"original": "2012-10-16 09.31.40.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093148",
+"original": "2012-10-16 09.31.48.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093154",
+"original": "2012-10-16 09.31.54.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093203",
+"original": "2012-10-16 09.32.03.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093216",
+"original": "2012-10-16 09.32.16.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1881",
+"tipo": "tapa",
+"foja": null,
+"estado": "sin texto"
+},
+{
+"id": "093230",
+"original": "2012-10-16 09.32.30.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1870",
+"tipo": "portada",
+"foja": null,
+"estado": "transcripta"
+},
+{
+"id": "093239",
+"original": "2012-10-16 09.32.39.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1870",
+"tipo": "foja",
+"foja": 3,
+"estado": "transcripta"
+},
+{
+"id": "093247",
+"original": "2012-10-16 09.32.47.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1870",
+"tipo": "foja",
+"foja": 4,
+"estado": "transcripta"
+},
+{
+"id": "093254",
+"original": "2012-10-16 09.32.54.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1870",
+"tipo": "foja",
+"foja": 5,
+"estado": "transcripta"
+},
+{
+"id": "093302",
+"original": "2012-10-16 09.33.02.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1870",
+"tipo": "foja",
+"foja": 6,
+"estado": "transcripta"
+},
+{
+"id": "093310",
+"original": "2012-10-16 09.33.10.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1870",
+"tipo": "foja",
+"foja": 7,
+"estado": "transcripta"
+},
+{
+"id": "093319",
+"original": "2012-10-16 09.33.19.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1870",
+"tipo": "foja",
+"foja": 8,
+"estado": "transcripta"
+},
+{
+"id": "093325",
+"original": "2012-10-16 09.33.25.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1870",
+"tipo": "foja",
+"foja": 9,
+"estado": "transcripta"
+},
+{
+"id": "093333",
+"original": "2012-10-16 09.33.33.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1870",
+"tipo": "foja",
+"foja": 10,
+"estado": "transcripta"
+},
+{
+"id": "093339",
+"original": "2012-10-16 09.33.39.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1870",
+"tipo": "foja",
+"foja": 11,
+"estado": "transcripta"
+},
+{
+"id": "093347",
+"original": "2012-10-16 09.33.47.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1870",
+"tipo": "foja",
+"foja": 12,
+"estado": "transcripta"
+},
+{
+"id": "093354",
+"original": "2012-10-16 09.33.54.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1870",
+"tipo": "foja",
+"foja": 13,
+"estado": "transcripta"
+},
+{
+"id": "093402",
+"original": "2012-10-16 09.34.02.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1870",
+"tipo": "foja",
+"foja": 14,
+"estado": "transcripta"
+},
+{
+"id": "093409",
+"original": "2012-10-16 09.34.09.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro1870",
+"tipo": "tapa",
+"foja": null,
+"estado": "transcripta"
+},
+{
+"id": "093452",
+"original": "2012-10-16 09.34.52.jpg",
+"ancho": 2000,
+"alto": 1500,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093519",
+"original": "2012-10-16 09.35.19.jpg",
+"ancho": 2000,
+"alto": 1500,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093526",
+"original": "2012-10-16 09.35.26.jpg",
+"ancho": 2000,
+"alto": 1500,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093552",
+"original": "2012-10-16 09.35.52.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093558",
+"original": "2012-10-16 09.35.58.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093605",
+"original": "2012-10-16 09.36.05.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093611",
+"original": "2012-10-16 09.36.11.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093618",
+"original": "2012-10-16 09.36.18.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093624",
+"original": "2012-10-16 09.36.24.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093632",
+"original": "2012-10-16 09.36.32.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093638",
+"original": "2012-10-16 09.36.38.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093644",
+"original": "2012-10-16 09.36.44.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093650",
+"original": "2012-10-16 09.36.50.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093657",
+"original": "2012-10-16 09.36.57.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093703",
+"original": "2012-10-16 09.37.03.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093710",
+"original": "2012-10-16 09.37.10.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093716",
+"original": "2012-10-16 09.37.16.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093724",
+"original": "2012-10-16 09.37.24.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093731",
+"original": "2012-10-16 09.37.31.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093737",
+"original": "2012-10-16 09.37.37.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093743",
+"original": "2012-10-16 09.37.43.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093750",
+"original": "2012-10-16 09.37.50.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093756",
+"original": "2012-10-16 09.37.56.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093803",
+"original": "2012-10-16 09.38.03.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093809",
+"original": "2012-10-16 09.38.09.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093818",
+"original": "2012-10-16 09.38.18.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093824",
+"original": "2012-10-16 09.38.24.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093831",
+"original": "2012-10-16 09.38.31.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093837",
+"original": "2012-10-16 09.38.37.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093843",
+"original": "2012-10-16 09.38.43.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093850",
+"original": "2012-10-16 09.38.50.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093856",
+"original": "2012-10-16 09.38.56.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093903",
+"original": "2012-10-16 09.39.03.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093910",
+"original": "2012-10-16 09.39.10.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093916",
+"original": "2012-10-16 09.39.16.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093925",
+"original": "2012-10-16 09.39.25.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093931",
+"original": "2012-10-16 09.39.31.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093937",
+"original": "2012-10-16 09.39.37.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093943",
+"original": "2012-10-16 09.39.43.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093950",
+"original": "2012-10-16 09.39.50.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "093956",
+"original": "2012-10-16 09.39.56.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "094002",
+"original": "2012-10-16 09.40.02.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "094008",
+"original": "2012-10-16 09.40.08.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "094014",
+"original": "2012-10-16 09.40.14.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "094020",
+"original": "2012-10-16 09.40.20.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "094027",
+"original": "2012-10-16 09.40.27.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "094033",
+"original": "2012-10-16 09.40.33.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "094039",
+"original": "2012-10-16 09.40.39.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "094045",
+"original": "2012-10-16 09.40.45.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "094051",
+"original": "2012-10-16 09.40.51.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "094057",
+"original": "2012-10-16 09.40.57.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "094103",
+"original": "2012-10-16 09.41.03.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "094109",
+"original": "2012-10-16 09.41.09.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "094115",
+"original": "2012-10-16 09.41.15.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "094122",
+"original": "2012-10-16 09.41.22.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "copiador",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "094423",
+"original": "2012-10-16 09.44.23.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro-posterior",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "094433",
+"original": "2012-10-16 09.44.33.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro-posterior",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "094442",
+"original": "2012-10-16 09.44.42.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro-posterior",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "094446",
+"original": "2012-10-16 09.44.46.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro-posterior",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "094502",
+"original": "2012-10-16 09.45.02.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro-posterior",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "094509",
+"original": "2012-10-16 09.45.09.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro-posterior",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "094519",
+"original": "2012-10-16 09.45.19.jpg",
+"ancho": 2000,
+"alto": 2667,
+"libro": "libro-posterior",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+},
+{
+"id": "094525",
+"original": "2012-10-16 09.45.25.jpg",
+"ancho": 2000,
+"alto": 1500,
+"libro": "libro-posterior",
+"tipo": "foja",
+"foja": null,
+"estado": "pendiente"
+}
+]
+}
