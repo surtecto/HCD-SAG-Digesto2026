@@ -149,7 +149,40 @@ nav.tabs a{transition:color .2s,background-color .2s,border-color .2s}
 .chip:active{transform:scale(.97)}
 @media (prefers-reduced-motion:reduce){.chart svg rect{animation:none}}
 </style>
-</head><body><header class="top"><div class="wrap">
+<style id="volver-dg">
+/* ---------- retorno al Digesto: mismo componente en cada página ---------- */
+.volver-dg{display:inline-flex;align-items:center;gap:8px;
+  font-family:var(--sans,"Chivo","Segoe UI",system-ui,sans-serif);font-size:13.5px;font-weight:600;
+  color:var(--ink-2,#585F6B);text-decoration:none;padding:8px 13px 8px 11px;border-radius:999px;
+  border:1px solid var(--rule,#E0DDD4);background:var(--surface,#fff);
+  transition:color .2s,border-color .2s,background .2s,transform .2s cubic-bezier(.16,1,.3,1)}
+.volver-dg svg{width:16px;height:16px;flex:none;transition:transform .25s cubic-bezier(.16,1,.3,1)}
+.volver-dg:hover{color:var(--ink,#191C22);border-color:color-mix(in srgb,var(--seal,#A23B22) 45%,var(--rule,#E0DDD4));
+  text-decoration:none}
+.volver-dg:hover svg{transform:translateX(-3px)}
+.volver-dg:focus-visible{outline:2px solid var(--seal,#A23B22);outline-offset:2px}
+.volver-dg b{font-weight:700;color:var(--ink,#191C22)}
+.volver-barra{display:flex;align-items:center;flex-wrap:wrap;gap:10px;padding:14px 0 0}
+@media (prefers-reduced-motion:reduce){.volver-dg,.volver-dg svg{transition:none}}
+
+.volver-dg.sec{font-weight:500;color:var(--ink-2,#585F6B);background:transparent}
+.volver-dg.sec b{font-weight:600}
+.volver-dg.sec:hover{color:var(--ink,#191C22)}
+.volver-dg.sec svg{opacity:.75}
+.volver-dg.sec:hover svg{transform:none}
+@media(max-width:700px){.volver-barra{gap:7px}.volver-dg{font-size:12.5px;padding:7px 11px 7px 9px}
+  .volver-dg.sec span{display:none}.volver-dg.sec{padding:7px 9px}}
+
+</style>
+</head><body><header class="top"><div class="wrap"><!--volver-ini-->
+<nav class="volver-barra" aria-label="Volver y páginas relacionadas">
+<a class="volver-dg" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4"/><path d="m10 6-6 6 6 6"/></svg><span>Volver al <b>Digesto Gilense</b></span></a>
+<a class="volver-dg sec" href="actas-historicas.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5h8.2L18 7.3V20.5H6Z"/><path d="M14.2 3.5v3.8H18"/><path d="M8.6 11.2c.9-.7 1.8-.7 2.7 0s1.8.7 2.7 0"/><path d="M8.6 14.2c.9-.7 1.8-.7 2.7 0s1.8.7 2.7 0"/><path d="M8.6 17.2h4"/></svg><span>Actas históricas 1870-1895</span></a>
+<a class="volver-dg sec" href="periodos-de-facto.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h11"/><path d="M8.2 3.5v6.1M15.8 3.5v6.1"/><path d="m8.2 9.6 7.6 1.7"/><path d="m8.2 13.6 7.6-1.7"/><path d="M8.2 13.6v6.9M15.8 11.9v8.6"/><path d="M5.5 20.5h13"/></svg><span>Períodos de facto 1930-1983</span></a>
+<a class="volver-dg sec" href="autoridades.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="15.8" r="4.4"/><path d="M8.6 12.6 6.2 3.6M15.4 12.6 17.8 3.6"/><path d="M10.1 15.8h3.8"/></svg><span>Historia de nuestras autoridades</span></a>
+</nav>
+<!--volver-fin-->
+
   <div class="eyebrow">Municipalidad de San Andrés de Giles · Departamento Ejecutivo</div>
   <h1>Digesto de Decretos <em>del Ejecutivo</em></h1>
   <p class="lede">Los decretos del Intendente publicados en el Boletín Oficial Municipal (SIBOM), ordenados en dos lecturas: el <b>digesto normativo</b>, con los decretos de alcance general, y el <b>registro completo</b>, con cada decreto clasificado por tema para analizar la acción administrativa.</p>
