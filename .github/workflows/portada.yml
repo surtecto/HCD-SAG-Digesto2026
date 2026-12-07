@@ -14,6 +14,10 @@ on:
       - 'herramientas/aplicar_visual_index.py'
       - 'herramientas/aplicar_portada_index.py'
       - 'herramientas/aplicar_retorno_paginas.py'
+      # si alguna de estas páginas se rearma con su propio script, vuelve a recibir la cabecera común
+      - 'actas-historicas.html'
+      - 'periodos-de-facto.html'
+      - 'autoridades.html'
   workflow_dispatch:
 
 permissions:
