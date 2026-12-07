@@ -1,17 +1,53 @@
 {
 "estado": {
 "ic": {
-"fecha": "2026-12-07T00:48",
+"fecha": "2026-12-07T20:48",
 "ok": true,
-"sumadas": 0
+"sumadas": 6
 },
 "ng": {
-"fecha": "2026-12-07T00:48",
+"fecha": "2026-12-07T20:48",
 "ok": true,
 "sumadas": 0
 }
 },
 "notas": [
+{
+"m": "ic",
+"f": "2026-12-07",
+"t": "Primera C: Frontón ganó y jugará la final del Reducido",
+"u": "https://infociudad.com.ar/deporte/primera-c-fronton-gano-y-jugara-la-final-del-reducido/"
+},
+{
+"m": "ic",
+"f": "2026-12-07",
+"t": "Liga Mercedina: Frontón bicampeón con la Primera División Femenina",
+"u": "https://infociudad.com.ar/deporte/liga-mercedina-fronton-bicampeon-con-la-primera-division-femenina/"
+},
+{
+"m": "ic",
+"f": "2026-12-07",
+"t": "Karting: Stupiello y Mehats se coronaron subcampeones",
+"u": "https://infociudad.com.ar/deporte/karting-stupiello-y-mehats-se-coronaron-subcampeones/"
+},
+{
+"m": "ic",
+"f": "2026-12-07",
+"t": "Finalizó la edición 2026 del Programa de Salud Escolar Bonaerense en Giles",
+"u": "https://infociudad.com.ar/actualidad/finalizo-la-edicion-2026-del-programa-de-salud-escolar-bonaerense-en-giles/"
+},
+{
+"m": "ic",
+"f": "2026-12-07",
+"t": "El padre Lucas García será el nuevo párroco de San Andrés Apóstol",
+"u": "https://infociudad.com.ar/actualidad/el-padre-lucas-garcia-sera-el-nuevo-parroco-de-san-andres-apostol/"
+},
+{
+"m": "ic",
+"f": "2026-12-07",
+"t": "El edificio del Tiro Federal de Giles cumple 124 años: la historia de uno de los edificios más emblemáticos de la ciudad",
+"u": "https://infociudad.com.ar/actualidad/el-tiro-federal-de-giles-cumple-124-anos-la-historia-de-uno-de-los-edificios-mas-emblematicos-de-la-ciudad/"
+},
 {
 "m": "ng",
 "f": "2026-12-05",
