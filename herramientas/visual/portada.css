@@ -1,0 +1,126 @@
+/* ============================================================
+   Digesto Gilense — portada y accesos (dic. 2026)
+   Cabecera compacta, barra de secciones homogénea y portal de
+   entrada con una tarjeta por destino.
+   ============================================================ */
+
+/* ---------- cabecera: más breve, con una línea viva ---------- */
+.dek{max-width:64ch}
+.dek .dek-m{display:none}
+.dek.abierta .dek-m{display:inline}
+.dek-tog{appearance:none;border:0;background:none;padding:0 0 0 .3em;margin:0;cursor:pointer;
+  font-family:var(--sans);font-size:12.5px;font-weight:600;color:var(--ink-3);white-space:nowrap;
+  transition:color .2s}
+.dek-tog:hover{color:var(--seal);text-decoration:underline;text-underline-offset:.2em}
+.dek-tog:focus-visible{outline:2px solid var(--seal);outline-offset:2px;border-radius:3px}
+
+.mast-vivo{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 0;margin:14px 0 0;
+  font-family:var(--sans);font-size:13px;color:var(--ink-2)}
+.mast-vivo b{font-family:var(--serif);font-size:19px;font-weight:700;color:var(--ink);
+  font-variant-numeric:tabular-nums;letter-spacing:-.01em;margin-right:.3em}
+.mast-vivo .mv{display:inline-flex;align-items:baseline}
+.mast-vivo .mv+.mv::before{content:"";display:inline-block;width:3px;height:3px;border-radius:50%;
+  background:var(--ink-3);margin:0 14px;transform:translateY(-4px)}
+/* en el teléfono cada dato va en su renglón: el punto separador quedaría
+   abriendo la línea, que es justo donde no significa nada */
+@media(max-width:620px){.mast-vivo{display:grid;gap:3px;margin-top:12px}
+  .mast-vivo .mv+.mv::before{display:none}
+  .mast-vivo b{font-size:18px}}
+
+/* ---------- barra de secciones: un solo lenguaje ---------- */
+.tabs-in{align-items:center}
+.tab,.tab-enlace{position:relative;font:600 14.5px var(--sans);color:var(--ink-2);text-decoration:none;
+  white-space:nowrap;display:inline-flex;gap:8px;align-items:center;min-height:48px;
+  padding:14px 12px 13px!important;border-radius:8px 8px 0 0;transition:color .2s,background .2s}
+.tab:hover,.tab-enlace:hover{color:var(--ink);background:color-mix(in srgb,var(--ink) 5%,transparent);
+  text-decoration:none}
+.tab[aria-selected="true"]{color:var(--ink)}
+.tab .ico,.tab-enlace .ico{width:17px;height:17px;flex:none;opacity:.72;
+  transition:opacity .2s,transform .3s var(--ease-out)}
+.tab:hover .ico,.tab-enlace:hover .ico,.tab[aria-selected="true"] .ico{opacity:1}
+.tab:hover .ico,.tab-enlace:hover .ico{transform:translateY(-1px)}
+/* la marca de «otra página» sustituye al color: el estilo queda homogéneo */
+.tab-enlace .ico-x{width:12px;height:12px;opacity:.5;margin-left:-2px;transform:none!important}
+.tab-enlace:hover .ico-x{opacity:.85;transform:translate(1px,-1px)!important}
+.tab-sep{flex:none;width:1px;height:22px;background:var(--rule);margin:0 7px;align-self:center}
+/* Edición ya no se empuja al extremo: así entran todos los accesos sin cortar */
+.tab#tab-ed{margin-left:0}
+/* el ícono acompaña siempre: es lo que distingue un acceso de otro */
+@media(max-width:1180px){.tab .ico,.tab-enlace .ico{display:inline-block}}
+@media(max-width:1500px){.tab,.tab-enlace{padding-left:9px!important;padding-right:9px!important;font-size:14px}
+  .tab-sep{margin:0 5px}}
+@media(max-width:860px){.tab-sep{margin:0 3px}}
+
+/* Cuando no entran todos, la barra se desplaza: un velo a cada lado lo avisa. */
+.tabs{position:sticky}
+.tabs::before,.tabs::after{content:"";position:absolute;top:0;bottom:1px;width:38px;pointer-events:none;
+  z-index:2;opacity:0;transition:opacity .25s}
+.tabs::before{left:0;background:linear-gradient(to left,transparent,var(--ground))}
+.tabs::after{right:0;background:linear-gradient(to right,transparent,var(--ground))}
+.tabs.des-der::after{opacity:.95}
+.tabs.des-izq::before{opacity:.95}
+
+/* ---------- portal de entrada ---------- */
+.pt-sec{margin:34px 0 0}
+.pt-g{display:grid;grid-template-columns:repeat(auto-fill,minmax(272px,1fr));gap:12px;margin-top:16px}
+@media(max-width:560px){.pt-g{grid-template-columns:1fr}}
+
+#pt-g .pt{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 14px;align-items:start;
+  padding:16px 16px 15px;border:1px solid var(--rule);border-radius:10px;background:var(--surface);
+  text-align:left;text-decoration:none;color:inherit;font:inherit;cursor:pointer;width:100%;
+  position:relative;overflow:hidden;
+  transition:border-color .25s var(--ease-out),transform .25s var(--ease-out),box-shadow .25s var(--ease-out)}
+#pt-g .pt::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--seal);
+  transform:scaleY(0);transform-origin:top;transition:transform .35s var(--ease-out)}
+#pt-g .pt:hover,#pt-g .pt:focus-visible{border-color:color-mix(in srgb,var(--seal) 45%,var(--rule));
+  transform:translateY(-2px);box-shadow:var(--shadow)}
+#pt-g .pt:hover::before,#pt-g .pt:focus-visible::before{transform:scaleY(1)}
+#pt-g .pt:focus-visible{outline:2px solid var(--seal);outline-offset:2px}
+#pt-g .pt:active{transform:translateY(0)}
+
+.pt-ic{grid-row:1/3;width:44px;height:44px;border-radius:50%;flex:none;display:grid;place-items:center;
+  border:1px solid var(--rule);background:var(--surface-2);color:var(--seal);
+  transition:border-color .3s var(--ease-out),background .3s var(--ease-out)}
+.pt-ic svg{width:23px;height:23px}
+#pt-g .pt:hover .pt-ic{border-color:color-mix(in srgb,var(--seal) 40%,var(--rule));background:var(--seal-soft)}
+#pt-g .pt:hover .pt-ic svg *{animation:pt-trazo .75s var(--ease-out) both}
+@keyframes pt-trazo{from{stroke-dasharray:46;stroke-dashoffset:46}to{stroke-dasharray:46;stroke-dashoffset:0}}
+
+.pt-t{grid-column:2;font-family:var(--sans);font-size:15px;font-weight:700;color:var(--ink);
+  line-height:1.3;display:flex;align-items:center;gap:7px}
+.pt-t .ico-x{width:12px;height:12px;flex:none;opacity:.45;color:var(--ink-2);
+  transition:opacity .25s,transform .25s var(--ease-out)}
+#pt-g .pt:hover .pt-t .ico-x{opacity:.9;transform:translate(2px,-2px)}
+.pt-d{grid-column:2;font-family:var(--serif);font-size:13.5px;line-height:1.5;color:var(--ink-2);margin-top:5px}
+.pt-n{grid-column:2;font-family:var(--mono);font-size:11px;letter-spacing:.02em;color:var(--ink-3);
+  margin-top:8px;font-variant-numeric:tabular-nums}
+.pt-n:empty{display:none}
+#pt-g .pt.llave .pt-ic{color:var(--ink-3)}
+#pt-g .pt.llave:hover .pt-ic{background:var(--surface-2);border-color:var(--rule)}
+
+.pt-gr{grid-column:1/-1;display:flex;align-items:center;gap:12px;margin:12px 0 2px;
+  font-family:var(--sans);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--ink-3)}
+.pt-gr::after{content:"";flex:1;height:1px;background:var(--rule)}
+.pt-gr:first-child{margin-top:0}
+
+@media (prefers-reduced-motion:reduce){
+  #pt-g .pt,#pt-g .pt::before,.pt-ic,.pt-t .ico-x{transition:none}
+  #pt-g .pt:hover{transform:none}
+  #pt-g .pt:hover .pt-ic svg *{animation:none}
+}
+
+/* ---------- retorno al Digesto: mismo componente en cada página ---------- */
+.volver-dg{display:inline-flex;align-items:center;gap:8px;
+  font-family:var(--sans,"Chivo","Segoe UI",system-ui,sans-serif);font-size:13.5px;font-weight:600;
+  color:var(--ink-2,#585F6B);text-decoration:none;padding:8px 13px 8px 11px;border-radius:999px;
+  border:1px solid var(--rule,#E0DDD4);background:var(--surface,#fff);
+  transition:color .2s,border-color .2s,background .2s,transform .2s cubic-bezier(.16,1,.3,1)}
+.volver-dg svg{width:16px;height:16px;flex:none;transition:transform .25s cubic-bezier(.16,1,.3,1)}
+.volver-dg:hover{color:var(--ink,#191C22);border-color:color-mix(in srgb,var(--seal,#A23B22) 45%,var(--rule,#E0DDD4));
+  text-decoration:none}
+.volver-dg:hover svg{transform:translateX(-3px)}
+.volver-dg:focus-visible{outline:2px solid var(--seal,#A23B22);outline-offset:2px}
+.volver-dg b{font-weight:700;color:var(--ink,#191C22)}
+.volver-barra{display:flex;align-items:center;flex-wrap:wrap;gap:10px;padding:14px 0 0}
+@media (prefers-reduced-motion:reduce){.volver-dg,.volver-dg svg{transition:none}}

@@ -25,7 +25,9 @@ function revelar(root){ if(!IO) return; root.querySelectorAll(SEL).forEach((n,i)
 function contar(n){ if(RED||n.dataset.cu) return; const t=n.textContent.trim(); if(!/^[\d.]+$/.test(t)) return;
   const fin=parseInt(t.replace(/\./g,''),10); if(!isFinite(fin)||fin<20) return; n.dataset.cu=1;
   const nf=new Intl.NumberFormat('es-AR'), t0=performance.now(), dur=900+Math.min(700,fin/10);
-  const paso=now=>{ const k=Math.min(1,(now-t0)/dur), e=1-Math.pow(1-k,3); n.textContent=nf.format(Math.round(fin*e)); if(k<1) requestAnimationFrame(paso); };
+  /* el reloj del cuadro puede venir antes que t0: sin el tope en 0, el primer
+     cuadro escribe un número negativo y se alcanza a ver */
+  const paso=now=>{ const k=Math.max(0,Math.min(1,(now-t0)/dur)), e=1-Math.pow(1-k,3); n.textContent=nf.format(Math.round(fin*e)); if(k<1) requestAnimationFrame(paso); };
   requestAnimationFrame(paso); }
 const IOc=('IntersectionObserver' in window)?new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ contar(e.target); IOc.unobserve(e.target); } })):null;
 function cifras(root){ if(!IOc) return; root.querySelectorAll('.tile .v,.vz-hero .big,.kpis b,.dg-kpi b,.nov-k b').forEach(n=>{ if(!n.dataset.cuo){ n.dataset.cuo=1; IOc.observe(n); } }); }

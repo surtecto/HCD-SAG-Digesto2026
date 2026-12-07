@@ -18,6 +18,11 @@ const I = {
   filtro:'<path d="M4 5h16l-6.2 7.2V19l-3.6-1.8v-5Z"/>',
   info:'<circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5"/><path d="M12 7.6v.1"/>',
   contraste:'<circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17a8.5 8.5 0 0 0 0-17Z" fill="currentColor"/>',
+  // destinos externos del Digesto
+  actas:'<path d="M6 3.5h8.2L18 7.3V20.5H6Z"/><path d="M14.2 3.5v3.8H18"/><path d="M8.6 11.2c.9-.7 1.8-.7 2.7 0s1.8.7 2.7 0"/><path d="M8.6 14.2c.9-.7 1.8-.7 2.7 0s1.8.7 2.7 0"/><path d="M8.6 17.2h4"/>',
+  facto:'<path d="M6.5 3.5h11"/><path d="M8.2 3.5v6.1M15.8 3.5v6.1"/><path d="m8.2 9.6 7.6 1.7"/><path d="m8.2 13.6 7.6-1.7"/><path d="M8.2 13.6v6.9M15.8 11.9v8.6"/><path d="M5.5 20.5h13"/>',
+  autoridades:'<circle cx="12" cy="15.8" r="4.4"/><path d="M8.6 12.6 6.2 3.6M15.4 12.6 17.8 3.6"/><path d="M10.1 15.8h3.8"/>',
+  decretos:'<path d="M5.5 3.5h8.2L17.5 7.3v4.6"/><path d="M13.7 3.5v3.8h3.8"/><path d="M5.5 3.5v17h5.2"/><path d="M8.6 9.4h5.6M8.6 12.4h3.4"/><circle cx="16.2" cy="16.8" r="3.7"/><path d="m16.2 14.6.8 1.6 1.7.2-1.3 1.2.3 1.7-1.5-.8-1.5.8.3-1.7-1.3-1.2 1.7-.2Z"/>',
   // las once raíces temáticas
   r1:'<path d="M3 9.5 12 4l9 5.5"/><path d="M3 9.5h18"/><path d="M5.5 9.5V18M9.8 9.5V18M14.2 9.5V18M18.5 9.5V18"/><path d="M3 20.5h18M4 18h16"/>',
   r2:'<path d="M12 4v15"/><path d="M7.5 20.5h9"/><path d="M4.5 7.5h15"/><path d="m4.5 7.5-2.5 6h5Z"/><path d="m19.5 7.5-2.5 6h5Z"/><circle cx="12" cy="4" r=".6"/>',
