@@ -25,15 +25,15 @@
 "orden": 2,
 "portada": "actas/portadas/libro1881.jpg",
 "pie": "Tapa y lomo: «Actas Sesiones. Tomo 4º».",
-"temas_fuente": "anterior",
+"temas_fuente": "mixta",
 "temas": [
+"Cercos y caminos: permisos de alambrado bajo la Ley de Cercas, con comisiones que examinan cada campo, y el desvío de un camino general (1881-1882); más adelante, tranqueras, caminos cerrados por los propietarios y un largo conflicto con Pedro Kenny.",
+"Salud y policía: la epidemia de viruela de diciembre de 1881 y su comisión de salubridad; la subvención que en enero de 1882 se quita al médico y se asigna al Sub Comisario.",
+"El cementerio: nichos municipales, rebaja de su precio y demolición de los que levantaba un particular. Iglesia, escuelas, Hospital de Mercedes y fiestas de San Andrés.",
 "El ferrocarril: el ramal del Oeste desde la Estación Azcuénaga, con donación y expropiación de terrenos (1883-1884), y las gestiones por el Ferrocarril al Pacífico (1885).",
-"Cercos y caminos: permisos de alambrado, tranqueras, caminos cerrados por los propietarios y un largo conflicto con Pedro Kenny.",
-"El ejido: deslinde, nuevo trazado y venta de sobrantes de terreno municipal.",
-"Las calles: nomenclatura oficial (1884), tablillas y plano del pueblo.",
-"Elecciones: mesas empadronadoras, mesas receptoras de votos y juntas de reclamaciones.",
-"Recursos: remate del abasto y de los peajes, y un crédito pedido al Banco de la Provincia.",
-"Iglesia y cementerio, escuelas, Hospital de Mercedes y fiestas de San Andrés."
+"El ejido y las calles: deslinde, nuevo trazado, venta de sobrantes de terreno municipal, nomenclatura oficial (1884) y plano del pueblo.",
+"Elecciones: sorteo de las mesas receptoras de votos, mesas empadronadoras y juntas de reclamaciones. La Comisión Municipal se renueva por decreto y la preside el Juez de Paz.",
+"Recursos: remate del abasto, de los peajes de puentes y del alumbrado, y un crédito pedido al Banco de la Provincia."
 ]
 },
 {
@@ -87,8 +87,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 1,
+"estado": "transcripta"
 },
 {
 "id": "090622",
@@ -97,8 +97,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 2,
+"estado": "transcripta"
 },
 {
 "id": "090653",
@@ -107,8 +107,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 3,
+"estado": "transcripta"
 },
 {
 "id": "090701",
@@ -117,8 +117,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 4,
+"estado": "transcripta"
 },
 {
 "id": "090711",
@@ -127,8 +127,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 5,
+"estado": "transcripta"
 },
 {
 "id": "090719",
@@ -137,8 +137,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 6,
+"estado": "transcripta"
 },
 {
 "id": "090730",
@@ -147,8 +147,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 7,
+"estado": "transcripta"
 },
 {
 "id": "090739",
@@ -157,8 +157,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 8,
+"estado": "transcripta"
 },
 {
 "id": "090749",
@@ -167,8 +167,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 9,
+"estado": "transcripta"
 },
 {
 "id": "090758",
@@ -177,8 +177,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 10,
+"estado": "transcripta"
 },
 {
 "id": "090805",
@@ -187,8 +187,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 11,
+"estado": "transcripta"
 },
 {
 "id": "090812",
@@ -197,8 +197,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 12,
+"estado": "transcripta"
 },
 {
 "id": "090819",
@@ -207,8 +207,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 13,
+"estado": "transcripta"
 },
 {
 "id": "090827",
@@ -217,8 +217,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 14,
+"estado": "transcripta"
 },
 {
 "id": "090835",
@@ -227,8 +227,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 15,
+"estado": "transcripta"
 },
 {
 "id": "090843",
@@ -237,8 +237,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 16,
+"estado": "parcial"
 },
 {
 "id": "090851",
