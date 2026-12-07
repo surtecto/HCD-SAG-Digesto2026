@@ -156,48 +156,164 @@ details.vj{margin-top:10px}details.vj summary{cursor:pointer;font:500 15px "Chiv
 .bq-v .bq-t{font-weight:400;color:var(--tinta2)}
 ol.lin>li.bq-hit{box-shadow:-4px 0 0 var(--dudb)}.bq-foco{outline:2px solid var(--sello);outline-offset:3px}
 @media(max-width:820px){.bq-fl{grid-template-columns:1fr 1fr}.bq-sn button{grid-template-columns:1fr;gap:0}}
-</style><style id="volver-dg">
-/* ---------- retorno al Digesto: mismo componente en cada página ---------- */
-.volver-dg{display:inline-flex;align-items:center;gap:8px;
-  font-family:var(--sans,"Chivo","Segoe UI",system-ui,sans-serif);font-size:13.5px;font-weight:600;
-  color:var(--ink-2,#585F6B);text-decoration:none;padding:8px 13px 8px 11px;border-radius:999px;
-  border:1px solid var(--rule,#E0DDD4);background:var(--surface,#fff);
-  transition:color .2s,border-color .2s,background .2s,transform .2s cubic-bezier(.16,1,.3,1)}
-.volver-dg svg{width:16px;height:16px;flex:none;transition:transform .25s cubic-bezier(.16,1,.3,1)}
-.volver-dg:hover{color:var(--ink,#191C22);border-color:color-mix(in srgb,var(--seal,#A23B22) 45%,var(--rule,#E0DDD4));
-  text-decoration:none}
-.volver-dg:hover svg{transform:translateX(-3px)}
-.volver-dg:focus-visible{outline:2px solid var(--seal,#A23B22);outline-offset:2px}
-.volver-dg b{font-weight:700;color:var(--ink,#191C22)}
-.volver-barra{display:flex;align-items:center;flex-wrap:wrap;gap:10px;padding:14px 0 0}
-@media (prefers-reduced-motion:reduce){.volver-dg,.volver-dg svg{transition:none}}
+</style><link id="cab-fuentes" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Piazzolla:ital,opsz,wght@0,8..30,400..800;1,8..30,400..700&family=Chivo:wght@400..800&family=Chivo+Mono:wght@400;500&display=swap">
+<style id="cab-pag">
+/* ============================================================
+   Digesto Gilense — cabecera común de las páginas del archivo
+   (actas históricas, períodos de facto, autoridades, decretos)
 
-.volver-dg.sec{font-weight:500;color:var(--ink-2,#585F6B);background:transparent}
-.volver-dg.sec b{font-weight:600}
-.volver-dg.sec:hover{color:var(--ink,#191C22)}
-.volver-dg.sec svg{opacity:.75}
-.volver-dg.sec:hover svg{transform:none}
-@media(max-width:700px){.volver-barra{gap:7px}.volver-dg{font-size:12.5px;padding:7px 11px 7px 9px}
-  .volver-dg.sec span{display:none}.volver-dg.sec{padding:7px 9px}}
+   Las cuatro abren igual que el Digesto: el mismo papel manuscrito
+   de fondo, la misma barra de accesos, el título en la misma letra
+   con su acento en itálica, la bajada, las cifras y una lámina.
+   La capa trae sus propios colores (--cb-…) porque cada página
+   nombra los suyos de otra manera; así se lee igual en las cuatro
+   y en claro y oscuro.
+   ============================================================ */
+.cb{
+  --cb-bg:#F2ECDF; --cb-surf:#FCF9F2; --cb-ink:#1C1A16; --cb-ink2:#4F4A3B; --cb-ink3:#6E6853;
+  --cb-rule:#D6CCB6; --cb-seal:#A23B22; --cb-seal-soft:#F3DDD3;
+  --cb-blend:multiply; --cb-filter:none; --cb-op:.42;
+  --cb-serif:"Piazzolla","Iowan Old Style","Palatino Linotype",Georgia,serif;
+  --cb-sans:"Chivo","Segoe UI",system-ui,sans-serif;
+  --cb-mono:"Chivo Mono","Cascadia Mono",Consolas,monospace;
+  --cb-w:1320px; --cb-pad:22px;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .cb{
+  --cb-bg:#15130F; --cb-surf:#1E1B16; --cb-ink:#EFE8D8; --cb-ink2:#C4BCA6; --cb-ink3:#958E78;
+  --cb-rule:#3A342A; --cb-seal:#E38466; --cb-seal-soft:#3A211A;
+  --cb-blend:screen; --cb-filter:invert(1); --cb-op:.26;
+}}
+:root[data-theme="dark"] .cb{
+  --cb-bg:#15130F; --cb-surf:#1E1B16; --cb-ink:#EFE8D8; --cb-ink2:#C4BCA6; --cb-ink3:#958E78;
+  --cb-rule:#3A342A; --cb-seal:#E38466; --cb-seal-soft:#3A211A;
+  --cb-blend:screen; --cb-filter:invert(1); --cb-op:.26;
+}
+
+.cb{position:relative;isolation:isolate;overflow:hidden;background:var(--cb-bg);color:var(--cb-ink);
+  border-bottom:1px solid var(--cb-rule);font-family:var(--cb-sans);line-height:1.5;text-align:left}
+.cb *{box-sizing:border-box}
+.cb::before{content:"";position:absolute;inset:-4% -2%;z-index:-2;
+  background:url(cabecera-fondo.jpg) 20% 30%/cover no-repeat;
+  mix-blend-mode:var(--cb-blend);filter:var(--cb-filter);opacity:var(--cb-op)}
+.cb::after{content:"";position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(100deg,var(--cb-bg) 0%,color-mix(in srgb,var(--cb-bg) 88%,transparent) 36%,
+             color-mix(in srgb,var(--cb-bg) 40%,transparent) 72%,color-mix(in srgb,var(--cb-bg) 60%,transparent) 100%),
+             linear-gradient(180deg,transparent 60%,var(--cb-bg) 100%)}
+.cb-in{max-width:var(--cb-w);margin:0 auto;padding:16px var(--cb-pad) 0}
+
+/* ---------- barra de accesos: la misma en las cuatro ---------- */
+.cb-nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:0 0 14px;border-bottom:1px solid var(--cb-rule)}
+.cb-a{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:8px 14px 8px 12px;border-radius:999px;
+  font:600 13.5px/1.2 var(--cb-sans);text-decoration:none;white-space:nowrap;
+  color:var(--cb-ink2);border:1px solid var(--cb-rule);
+  background:color-mix(in srgb,var(--cb-surf) 78%,transparent);backdrop-filter:blur(3px);
+  transition:color .2s,border-color .2s,background .2s,transform .2s cubic-bezier(.16,1,.3,1)}
+.cb-a svg{width:17px;height:17px;flex:none}
+.cb-a:hover{color:var(--cb-ink);border-color:var(--cb-ink);transform:translateY(-1px);text-decoration:none}
+.cb-a:focus-visible{outline:2px solid var(--cb-seal);outline-offset:2px}
+/* volver: la única rellena, para que sea lo primero que se encuentra */
+.cb-a.volver{background:var(--cb-ink);color:var(--cb-bg);border-color:var(--cb-ink);margin-right:6px}
+.cb-a.volver b{font-weight:800}
+.cb-a.volver:hover{color:var(--cb-bg);background:var(--cb-seal);border-color:var(--cb-seal)}
+.cb-a.volver:hover svg{transform:translateX(-3px)}
+.cb-a.volver svg{transition:transform .25s cubic-bezier(.16,1,.3,1)}
+/* la página en la que se está: marcada, sin enlace */
+.cb-a[aria-current="page"]{color:var(--cb-seal);border-color:var(--cb-seal);background:var(--cb-seal-soft);cursor:default}
+.cb-a[aria-current="page"]:hover{transform:none;color:var(--cb-seal);border-color:var(--cb-seal)}
+
+/* ---------- cuerpo: texto a la izquierda, lámina a la derecha ---------- */
+.cb-cuerpo{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,400px);gap:20px 56px;align-items:end;
+  padding:34px 0 30px}
+.cb-kick{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:0 0 14px;
+  font:600 11.5px/1.3 var(--cb-sans);letter-spacing:.16em;text-transform:uppercase;color:var(--cb-ink2)}
+.cb-kick i{flex:none;width:14px;height:1px;background:var(--cb-seal)}
+.cb h1.cb-t{font-family:var(--cb-serif);font-size:clamp(40px,6.4vw,84px);line-height:.92;font-weight:800;
+  letter-spacing:-.03em;margin:0 0 16px;color:var(--cb-ink);max-width:none;text-wrap:balance;
+  font-variation-settings:"opsz" 30}
+.cb h1.cb-t em{font-style:italic;font-weight:400;color:var(--cb-seal);letter-spacing:-.02em;padding-right:.06em}
+.cb-dek{font-family:var(--cb-serif);font-size:clamp(16px,1.4vw,19px);line-height:1.55;color:var(--cb-ink2);
+  max-width:58ch;margin:0}
+.cb-dek b{color:var(--cb-ink);font-weight:600}
+
+.cb-cifras{display:flex;flex-wrap:wrap;gap:0;list-style:none;margin:24px 0 0;padding:0;
+  border-top:1px solid var(--cb-rule)}
+.cb-cifras li{flex:0 1 auto;padding:12px 20px 0 0;margin:0 20px 0 0;border-right:1px solid var(--cb-rule);
+  font:500 12.5px/1.35 var(--cb-sans);color:var(--cb-ink2);max-width:19ch}
+.cb-cifras li:last-child{border-right:0;margin-right:0;padding-right:0}
+.cb-cifras b{display:block;font-family:var(--cb-serif);font-size:28px;line-height:1.1;font-weight:700;
+  letter-spacing:-.02em;color:var(--cb-ink);font-variant-numeric:tabular-nums;margin-bottom:2px}
+
+.cb-lam{margin:0;justify-self:end;width:100%;max-width:400px;transform:rotate(1.2deg);transform-origin:60% 100%}
+.cb-lam .cb-marco{background:var(--cb-surf);border:1px solid var(--cb-rule);padding:9px;
+  box-shadow:0 1px 0 rgba(0,0,0,.05),0 22px 44px -26px rgba(0,0,0,.6)}
+.cb-lam img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:50% 40%;
+  filter:sepia(.18) contrast(1.02)}
+.cb-lam figcaption{font:400 11.5px/1.45 var(--cb-mono);color:var(--cb-ink3);margin:9px 2px 0;transform:rotate(-1.2deg)}
+
+@media(max-width:900px){
+  .cb-cuerpo{grid-template-columns:1fr;padding:24px 0 22px}
+  .cb-lam{justify-self:start;max-width:320px;transform:rotate(.8deg)}
+  .cb-cifras li{padding-right:16px;margin-right:16px}
+}
+@media(max-width:640px){
+  .cb-in{padding:12px min(16px,var(--cb-pad)) 0}
+  .cb-nav{gap:6px;padding-bottom:10px}
+  .cb-a{font-size:12.5px;padding:7px 10px 7px 9px;min-height:36px}
+  .cb-a .cb-lg{display:none}            /* en el teléfono queda el nombre corto */
+  .cb-cifras b{font-size:23px}
+  .cb-cifras{display:grid;grid-template-columns:1fr 1fr;gap:0 18px}
+  .cb-cifras li{border-right:0;margin:0;padding:10px 0 0;max-width:none}
+}
+@media(min-width:641px){.cb-a .cb-ct{display:none}}
+@media (prefers-reduced-motion:reduce){.cb-a,.cb-a svg{transition:none}.cb-a:hover{transform:none}}
+@media print{.cb-nav,.cb-lam{display:none}.cb::before{display:none}}
+
+/* ============================================================
+   Lectura: actas históricas y períodos de facto
+   Cada sección se numera y se abre con su título en itálica
+   sobre una regla gruesa, como las del Digesto. La letra se
+   reparte por función: serif para leer, sans para la interfaz
+   y los rótulos, mono para los datos.
+   ============================================================ */
+.lec .wrap{counter-reset:sec}
+.lec .sec{counter-increment:sec;padding:44px 0 40px}
+.lec .sec>h2{display:flex;align-items:baseline;gap:14px;margin:0 0 22px;padding:0 0 10px;
+  border-bottom:2px solid var(--tinta);
+  font:italic 600 clamp(26px,2.6vw,33px)/1.15 "Piazzolla",Georgia,serif;letter-spacing:-.01em}
+.lec .sec>h2::before{content:counter(sec,decimal-leading-zero);flex:none;
+  font:500 12px/1 "Chivo Mono",ui-monospace,monospace;font-style:normal;letter-spacing:.08em;
+  color:var(--sello);transform:translateY(-.35em)}
+.lec .sec>h3,.lec .sec h3{font-family:"Chivo",system-ui,sans-serif;font-weight:700;letter-spacing:-.005em}
+.lec .sec p.act{font:400 14px/1.5 "Chivo",system-ui,sans-serif;max-width:78ch}
+.lec .dos{gap:14px 56px}
+.lec .sec.nota{border-bottom:0}
+@media(max-width:640px){.lec .sec{padding:30px 0 28px}}
 
 </style>
-</head><body>
-<div class="wrap">
-<header class="top"><!--volver-ini-->
-<nav class="volver-barra" aria-label="Volver y páginas relacionadas">
-<a class="volver-dg" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4"/><path d="m10 6-6 6 6 6"/></svg><span>Volver al <b>Digesto Gilense</b></span></a>
-<a class="volver-dg sec" href="periodos-de-facto.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h11"/><path d="M8.2 3.5v6.1M15.8 3.5v6.1"/><path d="m8.2 9.6 7.6 1.7"/><path d="m8.2 13.6 7.6-1.7"/><path d="M8.2 13.6v6.9M15.8 11.9v8.6"/><path d="M5.5 20.5h13"/></svg><span>Períodos de facto 1930-1983</span></a>
-<a class="volver-dg sec" href="autoridades.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="15.8" r="4.4"/><path d="M8.6 12.6 6.2 3.6M15.4 12.6 17.8 3.6"/><path d="M10.1 15.8h3.8"/></svg><span>Historia de nuestras autoridades</span></a>
-<a class="volver-dg sec" href="decretos.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 3.5h8.2L17.5 7.3v4.6"/><path d="M13.7 3.5v3.8h3.8"/><path d="M5.5 3.5v17h5.2"/><path d="M8.6 9.4h5.6M8.6 12.4h3.4"/><circle cx="16.2" cy="16.8" r="3.7"/><path d="m16.2 14.6.8 1.6 1.7.2-1.3 1.2.3 1.7-1.5-.8-1.5.8.3-1.7-1.3-1.2 1.7-.2Z"/></svg><span>Decretos del Ejecutivo</span></a>
+</head><body class="lec"><!--cab-ini-->
+<header class="cb" style="--cb-w:1500px;--cb-pad:22px">
+<div class="cb-in">
+<nav class="cb-nav" aria-label="Volver al Digesto y otras páginas del archivo">
+<a class="cb-a volver" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4"/><path d="m10 6-6 6 6 6"/></svg><span>Volver al <b>Digesto Gilense</b></span></a>
+<a class="cb-a" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5h8.2L18 7.3V20.5H6Z"/><path d="M14.2 3.5v3.8H18"/><path d="M8.6 11.2c.9-.7 1.8-.7 2.7 0s1.8.7 2.7 0"/><path d="M8.6 14.2c.9-.7 1.8-.7 2.7 0s1.8.7 2.7 0"/><path d="M8.6 17.2h4"/></svg><span class="cb-lg">Actas históricas</span><span class="cb-ct">Actas</span></a>
+<a class="cb-a" href="periodos-de-facto.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h11"/><path d="M8.2 3.5v6.1M15.8 3.5v6.1"/><path d="m8.2 9.6 7.6 1.7"/><path d="m8.2 13.6 7.6-1.7"/><path d="M8.2 13.6v6.9M15.8 11.9v8.6"/><path d="M5.5 20.5h13"/></svg><span class="cb-lg">Períodos de facto</span><span class="cb-ct">De facto</span></a>
+<a class="cb-a" href="autoridades.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="15.8" r="4.4"/><path d="M8.6 12.6 6.2 3.6M15.4 12.6 17.8 3.6"/><path d="M10.1 15.8h3.8"/></svg><span class="cb-lg">Autoridades</span><span class="cb-ct">Autoridades</span></a>
+<a class="cb-a" href="decretos.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5.5 3.5h8.2L17.5 7.3v4.6"/><path d="M13.7 3.5v3.8h3.8"/><path d="M5.5 3.5v17h5.2"/><path d="M8.6 9.4h5.6M8.6 12.4h3.4"/><circle cx="16.2" cy="16.8" r="3.7"/><path d="m16.2 14.6.8 1.6 1.7.2-1.3 1.2.3 1.7-1.5-.8-1.5.8.3-1.7-1.3-1.2 1.7-.2Z"/></svg><span class="cb-lg">Decretos del Ejecutivo</span><span class="cb-ct">Decretos</span></a>
 </nav>
-<!--volver-fin-->
-
-  
-  <h1>Actas históricas de la Municipalidad de San Andrés de Giles, 1870-1895</h1>
-  <p class="sub">Los libros de sesiones más antiguos que se conservan, transcriptos letra por letra y puestos al lado de la fotografía de cada foja.</p>
-  <ul class="cifras"><li><b>13</b>actas publicadas</li><li><b>27 de 259</b>fojas transcriptas (10 %)</li><li><b>6 de 72</b>piezas anteriores reemplazadas</li><li><b>88</b>lecturas dudosas señaladas</li></ul>
+<div class="cb-cuerpo">
+<div class="cb-tx">
+<p class="cb-kick"><span>Archivo histórico</span><i></i><span>Municipalidad de San Andrés de Giles</span><i></i><span>1870-1895</span></p>
+<h1 class="cb-t">Actas <em>históricas</em></h1>
+<p class="cb-dek"><!--cb:dek-->Los libros de sesiones más antiguos que se conservan, transcriptos letra por letra y puestos al lado de la fotografía de cada foja.<!--/cb:dek--></p>
+<ul class="cb-cifras"><!--cb:cif--><li><b>13</b>actas publicadas</li><li><b>27 de 259</b>fojas transcriptas (10 %)</li><li><b>6 de 72</b>piezas anteriores reemplazadas</li><li><b>88</b>lecturas dudosas señaladas</li><!--/cb:cif--></ul>
+</div>
+<figure class="cb-lam"><div class="cb-marco"><!--cb:img--><img src="actas/portadas/libro1870.jpg" alt="Tapa del Libro de Sesiones con su rótulo manuscrito" width="1200" height="1016"><!--/cb:img--></div><figcaption>Rótulo de la tapa del Libro de Sesiones, 1870-1881.</figcaption></figure>
+</div>
+</div>
 </header>
+<!--cab-fin-->
 
+<div class="wrap">
 <section class="sec bq" id="buscar"><h2>Buscar en las actas</h2>
 <p class="act">Busca en el texto transcripto, las anotaciones al margen, los asistentes, los resúmenes y las lecturas críticas de las 13 actas publicadas. No distingue mayúsculas ni acentos y tolera la ortografía de época: «aprobada» también encuentra «aprovada», y «juez», «jues». Varias palabras deben estar todas en el acta (los artículos y preposiciones se ignoran); entre comillas se busca la frase exacta.</p>
 <form class="bq-f" id="bq-f" role="search" onsubmit="return false">
