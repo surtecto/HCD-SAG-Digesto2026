@@ -27,13 +27,13 @@
 "pie": "Tapa y lomo: «Actas Sesiones. Tomo 4º».",
 "temas_fuente": "mixta",
 "temas": [
-"Cercos y caminos: permisos de alambrado bajo la Ley de Cercas, con comisiones que examinan cada campo, y el desvío de un camino general (1881-1882); más adelante, tranqueras, caminos cerrados por los propietarios y un largo conflicto con Pedro Kenny.",
-"Salud y policía: la epidemia de viruela de diciembre de 1881 y su comisión de salubridad; la subvención que en enero de 1882 se quita al médico y se asigna al Sub Comisario.",
+"Cercos y caminos: permisos de alambrado bajo la Ley de Cercas, con comisiones que examinan cada campo, y el desvío de un camino general por Saturnino Unzué, que el Carmen de Areco reclama y el Ministerio manda informar (1881-1882); más adelante, tranqueras, caminos cerrados por los propietarios y un largo conflicto con Pedro Kenny.",
+"Salud y policía: la epidemia de viruela de diciembre de 1881 y su comisión de salubridad; la subvención que en enero de 1882 se quita al médico y se asigna al Sub Comisario; el Intendente Municipal separado en febrero por un desorden.",
 "El cementerio: nichos municipales, rebaja de su precio y demolición de los que levantaba un particular. Iglesia, escuelas, Hospital de Mercedes y fiestas de San Andrés.",
 "El ferrocarril: el ramal del Oeste desde la Estación Azcuénaga, con donación y expropiación de terrenos (1883-1884), y las gestiones por el Ferrocarril al Pacífico (1885).",
-"El ejido y las calles: deslinde, nuevo trazado, venta de sobrantes de terreno municipal, nomenclatura oficial (1884) y plano del pueblo.",
+"El ejido y las calles: la promesa ministerial de ejido si la Municipalidad presenta los planos (febrero de 1882); deslinde, nuevo trazado, venta de sobrantes de terreno municipal, nomenclatura oficial (1884) y plano del pueblo.",
 "Elecciones: sorteo de las mesas receptoras de votos, mesas empadronadoras y juntas de reclamaciones. La Comisión Municipal se renueva por decreto y la preside el Juez de Paz.",
-"Recursos: remate del abasto, de los peajes de puentes y del alumbrado, y un crédito pedido al Banco de la Provincia."
+"Recursos: remate del abasto, de los peajes de puentes y del alumbrado; un agente pagado para cobrar al Gobierno el diez por ciento de Contribución Directa y Patentes (1882); un crédito pedido al Banco de la Provincia."
 ]
 },
 {
@@ -238,7 +238,7 @@
 "libro": "libro1881",
 "tipo": "foja",
 "foja": 16,
-"estado": "parcial"
+"estado": "transcripta"
 },
 {
 "id": "090851",
@@ -247,8 +247,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 17,
+"estado": "transcripta"
 },
 {
 "id": "090858",
@@ -257,8 +257,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 18,
+"estado": "transcripta"
 },
 {
 "id": "090905",
@@ -267,8 +267,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 19,
+"estado": "transcripta"
 },
 {
 "id": "090912",
@@ -277,8 +277,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 20,
+"estado": "transcripta"
 },
 {
 "id": "090921",
@@ -287,8 +287,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 21,
+"estado": "transcripta"
 },
 {
 "id": "090928",
@@ -297,8 +297,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 22,
+"estado": "transcripta"
 },
 {
 "id": "090936",
@@ -307,8 +307,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 23,
+"estado": "transcripta"
 },
 {
 "id": "090943",
@@ -317,8 +317,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 24,
+"estado": "transcripta"
 },
 {
 "id": "090950",
@@ -327,8 +327,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 25,
+"estado": "transcripta"
 },
 {
 "id": "090957",
@@ -337,8 +337,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 26,
+"estado": "transcripta"
 },
 {
 "id": "091005",
@@ -347,8 +347,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 27,
+"estado": "transcripta"
 },
 {
 "id": "091012",
@@ -357,8 +357,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 28,
+"estado": "transcripta"
 },
 {
 "id": "091036",
@@ -367,8 +367,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 29,
+"estado": "transcripta"
 },
 {
 "id": "091043",
@@ -377,8 +377,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 30,
+"estado": "transcripta"
 },
 {
 "id": "091051",
@@ -387,8 +387,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 31,
+"estado": "transcripta"
 },
 {
 "id": "091058",
