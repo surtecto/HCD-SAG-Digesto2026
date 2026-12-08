@@ -1,17 +1,47 @@
 {
 "estado": {
 "ic": {
-"fecha": "2026-12-08T04:53",
+"fecha": "2026-12-08T18:56",
 "ok": true,
-"sumadas": 0
+"sumadas": 5
 },
 "ng": {
-"fecha": "2026-12-08T04:53",
+"fecha": "2026-12-08T18:56",
 "ok": true,
 "sumadas": 0
 }
 },
 "notas": [
+{
+"m": "ic",
+"f": "2026-12-08",
+"t": "“Desde la arcilla”: se estrenó la película realizada por jóvenes de Cucullu",
+"u": "https://infociudad.com.ar/actualidad/desde-la-arcilla-se-estreno-la-pelicula-realizada-por-jovenes-de-cucullu/"
+},
+{
+"m": "ic",
+"f": "2026-12-08",
+"t": "El árbol de Navidad: una tradición que enciende recuerdos, ilusiones y emociones en cada hogar",
+"u": "https://infociudad.com.ar/actualidad/el-arbol-de-navidad-una-tradicion-que-enciende-recuerdos-ilusiones-y-emociones-en-cada-hogar/"
+},
+{
+"m": "ic",
+"f": "2026-12-08",
+"t": "Easy Point ganó el Torneo de Equipos de El Almacén",
+"u": "https://infociudad.com.ar/deporte/easy-point-gano-el-torneo-de-equipos-de-el-almacen/"
+},
+{
+"m": "ic",
+"f": "2026-12-08",
+"t": "Con talento local y grandes músicos, la Navidad Nuestra brilló en el atrio de la Parroquia",
+"u": "https://infociudad.com.ar/actualidad/con-talento-local-y-grandes-musicos-la-navidad-nuestra-brillo-en-el-atrio-de-la-parroquia/"
+},
+{
+"m": "ic",
+"f": "2026-12-08",
+"t": "8 de diciembre: la historia del Día de la Inmaculada Concepción y la fe que lleva a los vecinos de Giles hasta Luján",
+"u": "https://infociudad.com.ar/actualidad/8-de-diciembre-la-historia-del-dia-de-la-inmaculada-concepcion-y-la-fe-que-lleva-a-los-vecinos-de-giles-hasta-lujan/"
+},
 {
 "m": "ic",
 "f": "2026-12-07",
