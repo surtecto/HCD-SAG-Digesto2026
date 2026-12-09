@@ -27,13 +27,13 @@
 "pie": "Tapa y lomo: «Actas Sesiones. Tomo 4º».",
 "temas_fuente": "mixta",
 "temas": [
-"Cercos y caminos: permisos de alambrado bajo la Ley de Cercas, con comisiones que examinan cada campo, y el desvío de un camino general por Saturnino Unzué, que el Carmen de Areco reclama y el Ministerio manda informar (1881-1882); más adelante, tranqueras, caminos cerrados por los propietarios y un largo conflicto con Pedro Kenny.",
-"Salud y policía: la epidemia de viruela de diciembre de 1881 y su comisión de salubridad; la subvención que en enero de 1882 se quita al médico y se asigna al Sub Comisario; el Intendente Municipal separado en febrero por un desorden.",
+"Cercos y caminos: permisos de alambrado bajo la Ley de Cercas, con aberturas y reserva de nuevos caminos; el desvío de un camino general por Saturnino Unzué (1881-1882); la disputa de linderos entre Pedro Kenny y el municipal Duberty, resuelta con la mensura de 1861 (mayo de 1882); los caminos exigidos a Lorenzo Torres, que el Ministro manda informar; más adelante, tranqueras y caminos cerrados por los propietarios.",
+"Salud y policía: la epidemia de viruela de diciembre de 1881 y su comisión de salubridad; la subvención que en enero de 1882 se quita al médico y en abril se asigna al doctor Carreras por asistir a los pobres; el Intendente Municipal separado en febrero y el Inspector Municipal nombrado en abril.",
 "El cementerio: nichos municipales, rebaja de su precio y demolición de los que levantaba un particular. Iglesia, escuelas, Hospital de Mercedes y fiestas de San Andrés.",
 "El ferrocarril: el ramal del Oeste desde la Estación Azcuénaga, con donación y expropiación de terrenos (1883-1884), y las gestiones por el Ferrocarril al Pacífico (1885).",
-"El ejido y las calles: la promesa ministerial de ejido si la Municipalidad presenta los planos (febrero de 1882); deslinde, nuevo trazado, venta de sobrantes de terreno municipal, nomenclatura oficial (1884) y plano del pueblo.",
+"El ejido y las calles: la promesa ministerial de ejido si la Municipalidad presenta los planos (febrero de 1882); el proyecto de ordenanza de cercos de ladrillo y veredas, con subasta de los baldíos (mayo de 1882); deslinde, nuevo trazado, venta de sobrantes de terreno municipal, nomenclatura oficial (1884) y plano del pueblo.",
 "Elecciones: sorteo de las mesas receptoras de votos, mesas empadronadoras y juntas de reclamaciones. La Comisión Municipal se renueva por decreto y la preside el Juez de Paz.",
-"Recursos: remate del abasto, de los peajes de puentes y del alumbrado; un agente pagado para cobrar al Gobierno el diez por ciento de Contribución Directa y Patentes (1882); un crédito pedido al Banco de la Provincia."
+"Recursos: el diez por ciento de Contribución Directa, retenido por un encargado al que se demanda (1880) y aplicado por la Dirección de Escuelas al quince por ciento de Educación (1881); patentes municipales que no se sacan en término; remate del abasto, de los peajes de puentes y del alumbrado; un crédito pedido al Banco de la Provincia."
 ]
 },
 {
@@ -397,8 +397,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 32,
+"estado": "transcripta"
 },
 {
 "id": "091106",
@@ -407,8 +407,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 33,
+"estado": "transcripta"
 },
 {
 "id": "091113",
@@ -417,8 +417,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 34,
+"estado": "transcripta"
 },
 {
 "id": "091121",
@@ -427,8 +427,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 35,
+"estado": "transcripta"
 },
 {
 "id": "091128",
@@ -437,8 +437,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 36,
+"estado": "transcripta"
 },
 {
 "id": "091137",
@@ -447,8 +447,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 37,
+"estado": "transcripta"
 },
 {
 "id": "091144",
@@ -457,8 +457,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 38,
+"estado": "transcripta"
 },
 {
 "id": "091153",
@@ -467,8 +467,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 39,
+"estado": "transcripta"
 },
 {
 "id": "091200",
@@ -477,8 +477,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 40,
+"estado": "transcripta"
 },
 {
 "id": "091208",
@@ -487,8 +487,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 41,
+"estado": "transcripta"
 },
 {
 "id": "091215",
@@ -497,8 +497,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 42,
+"estado": "transcripta"
 },
 {
 "id": "091224",
@@ -507,8 +507,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 43,
+"estado": "transcripta"
 },
 {
 "id": "091232",
@@ -517,8 +517,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 44,
+"estado": "transcripta"
 },
 {
 "id": "091248",
@@ -527,8 +527,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 45,
+"estado": "transcripta"
 },
 {
 "id": "091255",
@@ -537,8 +537,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 46,
+"estado": "transcripta"
 },
 {
 "id": "091308",
@@ -547,8 +547,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 47,
+"estado": "transcripta"
 },
 {
 "id": "091317",
@@ -557,8 +557,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 48,
+"estado": "transcripta"
 },
 {
 "id": "091330",
@@ -567,8 +567,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 49,
+"estado": "transcripta"
 },
 {
 "id": "091342",
@@ -577,8 +577,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 50,
+"estado": "parcial"
 },
 {
 "id": "091356",
