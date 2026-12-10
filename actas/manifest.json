@@ -27,13 +27,13 @@
 "pie": "Tapa y lomo: «Actas Sesiones. Tomo 4º».",
 "temas_fuente": "mixta",
 "temas": [
-"Cercos y caminos: permisos de alambrado bajo la Ley de Cercas, con aberturas y reserva de nuevos caminos; el desvío de un camino general por Saturnino Unzué (1881-1882); la disputa de linderos entre Pedro Kenny y el municipal Duberty, resuelta con la mensura de 1861 (mayo de 1882); los caminos exigidos a Lorenzo Torres, que el Ministro manda informar; más adelante, tranqueras y caminos cerrados por los propietarios.",
+"Cercos y caminos: permisos de alambrado bajo la Ley de Cercas, con aberturas y reserva de nuevos caminos; el desvío de un camino general por Saturnino Unzué (1881-1882); la disputa de linderos entre Pedro Kenny y el municipal Duberty, resuelta con la mensura de 1861 (mayo de 1882); los caminos exigidos a Lorenzo Torres, que el Ministro manda informar y la Municipalidad acepta reunir en uno junto a la Estación Azcuénaga (junio de 1882); calles obstruidas por cercas y zanjas, y el ancho de cincuenta metros del camino a Carmen de Areco; más adelante, tranqueras y caminos cerrados por los propietarios.",
 "Salud y policía: la epidemia de viruela de diciembre de 1881 y su comisión de salubridad; la subvención que en enero de 1882 se quita al médico y en abril se asigna al doctor Carreras por asistir a los pobres; el Intendente Municipal separado en febrero y el Inspector Municipal nombrado en abril.",
 "El cementerio: nichos municipales, rebaja de su precio y demolición de los que levantaba un particular. Iglesia, escuelas, Hospital de Mercedes y fiestas de San Andrés.",
 "El ferrocarril: el ramal del Oeste desde la Estación Azcuénaga, con donación y expropiación de terrenos (1883-1884), y las gestiones por el Ferrocarril al Pacífico (1885).",
-"El ejido y las calles: la promesa ministerial de ejido si la Municipalidad presenta los planos (febrero de 1882); el proyecto de ordenanza de cercos de ladrillo y veredas, con subasta de los baldíos (mayo de 1882); deslinde, nuevo trazado, venta de sobrantes de terreno municipal, nomenclatura oficial (1884) y plano del pueblo.",
-"Elecciones: sorteo de las mesas receptoras de votos, mesas empadronadoras y juntas de reclamaciones. La Comisión Municipal se renueva por decreto y la preside el Juez de Paz.",
-"Recursos: el diez por ciento de Contribución Directa, retenido por un encargado al que se demanda (1880) y aplicado por la Dirección de Escuelas al quince por ciento de Educación (1881); patentes municipales que no se sacan en término; remate del abasto, de los peajes de puentes y del alumbrado; un crédito pedido al Banco de la Provincia."
+"El ejido y las calles: la promesa ministerial de ejido si la Municipalidad presenta los planos (febrero de 1882); el proyecto de ordenanza de cercos de ladrillo y veredas, con subasta de los baldíos (mayo de 1882), aprobado por el P. E. en octubre; el deslinde del ejido, al que la Municipalidad declara no poder contribuir (octubre de 1882); deslinde, nuevo trazado, venta de sobrantes de terreno municipal, nomenclatura oficial (1884) y plano del pueblo.",
+"Elecciones: lista de electores y sorteo de tres empadronadores por cuartel (agosto de 1882), mesas receptoras de votos y juntas de reclamaciones. La Comisión Municipal se renueva por decreto y la preside el Juez de Paz.",
+"Recursos: el diez por ciento de Contribución Directa, retenido por un encargado al que se demanda (1880) y aplicado por la Dirección de Escuelas al quince por ciento de Educación (1881); patentes municipales que no se sacan en término; remate del abasto, de los peajes de puentes y del alumbrado, con cesionarios morosos a los que se demanda (julio de 1882); las cuentas trimestrales, el Reglamento de Contabilidad y los sueldos que el P. E. manda suprimir; un empréstito de 250.000 pesos pedido al Gobierno (agosto de 1882) y un crédito pedido al Banco de la Provincia."
 ]
 },
 {
@@ -578,7 +578,7 @@
 "libro": "libro1881",
 "tipo": "foja",
 "foja": 50,
-"estado": "parcial"
+"estado": "transcripta"
 },
 {
 "id": "091356",
@@ -587,8 +587,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 51,
+"estado": "transcripta"
 },
 {
 "id": "091417",
@@ -597,8 +597,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 52,
+"estado": "transcripta"
 },
 {
 "id": "091430",
@@ -607,8 +607,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 53,
+"estado": "transcripta"
 },
 {
 "id": "091437",
@@ -617,8 +617,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 54,
+"estado": "transcripta"
 },
 {
 "id": "091447",
@@ -627,8 +627,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 55,
+"estado": "transcripta"
 },
 {
 "id": "091501",
@@ -637,8 +637,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 56,
+"estado": "transcripta"
 },
 {
 "id": "091512",
@@ -647,8 +647,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 57,
+"estado": "transcripta"
 },
 {
 "id": "091521",
@@ -657,8 +657,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 58,
+"estado": "transcripta"
 },
 {
 "id": "091532",
@@ -667,8 +667,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 59,
+"estado": "transcripta"
 },
 {
 "id": "091540",
@@ -677,8 +677,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 60,
+"estado": "transcripta"
 },
 {
 "id": "091547",
@@ -687,8 +687,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 61,
+"estado": "transcripta"
 },
 {
 "id": "091555",
@@ -697,8 +697,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 62,
+"estado": "transcripta"
 },
 {
 "id": "091603",
@@ -707,8 +707,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 63,
+"estado": "transcripta"
 },
 {
 "id": "091610",
@@ -717,8 +717,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 64,
+"estado": "transcripta"
 },
 {
 "id": "091618",
@@ -727,8 +727,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 65,
+"estado": "transcripta"
 },
 {
 "id": "091626",
@@ -737,8 +737,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 66,
+"estado": "transcripta"
 },
 {
 "id": "091633",
@@ -747,8 +747,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 67,
+"estado": "parcial"
 },
 {
 "id": "091639",
