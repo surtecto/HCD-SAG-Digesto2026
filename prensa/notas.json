@@ -1,17 +1,53 @@
 {
 "estado": {
 "ic": {
-"fecha": "2026-12-09T04:09",
+"fecha": "2026-12-09T21:53",
 "ok": true,
-"sumadas": 1
+"sumadas": 6
 },
 "ng": {
-"fecha": "2026-12-09T04:09",
+"fecha": "2026-12-09T21:53",
 "ok": true,
-"sumadas": 1
+"sumadas": 0
 }
 },
 "notas": [
+{
+"m": "ic",
+"f": "2026-12-09",
+"t": "Villa Ruiz encendió su espíritu navideño con un árbol de siete metros hecho entre vecinos",
+"u": "https://infociudad.com.ar/actualidad/villa-ruiz-encendio-su-espiritu-navideno-con-un-arbol-de-siete-metros-hecho-entre-vecinos/"
+},
+{
+"m": "ic",
+"f": "2026-12-09",
+"t": "Villa Manchi y Frontón celebraron en la Copa Coronación",
+"u": "https://infociudad.com.ar/deporte/villa-manchi-y-fronton-celebraron-en-la-copa-coronacion/"
+},
+{
+"m": "ic",
+"f": "2026-12-09",
+"t": "Una gilense obtuvo el segundo puesto en la Fiesta Nacional del Pastel de Gouin",
+"u": "https://infociudad.com.ar/actualidad/una-gilense-obtuvo-el-segundo-puesto-en-la-fiesta-nacional-del-pastel-de-gouin/"
+},
+{
+"m": "ic",
+"f": "2026-12-09",
+"t": "Running: buenos resultados locales en la región",
+"u": "https://infociudad.com.ar/deporte/running-buenos-resultados-locales-en-la-region/"
+},
+{
+"m": "ic",
+"f": "2026-12-09",
+"t": "Natación: gilenses compitieron en Zárate",
+"u": "https://infociudad.com.ar/deporte/natacion-gilenses-compitieron-en-zarate/"
+},
+{
+"m": "ic",
+"f": "2026-12-09",
+"t": "Insólito: se roban hasta los adornos de navidad",
+"u": "https://infociudad.com.ar/actualidad/insolito-se-roban-hasta-los-adornos-de-navidad/"
+},
 {
 "m": "ng",
 "f": "2026-12-08",
