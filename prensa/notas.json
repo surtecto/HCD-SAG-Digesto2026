@@ -1,17 +1,71 @@
 {
 "estado": {
 "ic": {
-"fecha": "2026-12-10T07:49",
+"fecha": "2026-12-11T00:23",
 "ok": true,
-"sumadas": 0
+"sumadas": 7
 },
 "ng": {
-"fecha": "2026-12-10T07:49",
+"fecha": "2026-12-11T00:23",
 "ok": true,
-"sumadas": 0
+"sumadas": 2
 }
 },
 "notas": [
+{
+"m": "ng",
+"f": "2026-12-10",
+"t": "Presupuesto municipal 2027: números que reflejan una crisis profunda",
+"u": "https://noticiasgilenses.com.ar/presupuesto-municipal-2027-numeros-que-reflejan-una-crisis-profunda/"
+},
+{
+"m": "ng",
+"f": "2026-12-10",
+"t": "El intendente Miguel Gesualdi aclaro que los radares de Solis son legales",
+"u": "https://noticiasgilenses.com.ar/el-intendente-miguel-gesualdi-aclaro-que-los-radares-de-solis-son-legales/"
+},
+{
+"m": "ic",
+"f": "2026-12-10",
+"t": "Una gilense en el Mundial de Dodgeball: Julieta Farola representa a la Argentina en Tailandia",
+"u": "https://infociudad.com.ar/deporte/una-gilense-en-el-mundial-de-dodgeball-julieta-farola-representa-a-la-argentina-en-tailandia/"
+},
+{
+"m": "ic",
+"f": "2026-12-10",
+"t": "Llega la lluvia de estrellas Gemínidas: cuándo y a qué hora ver el mayor espectáculo de meteoros del año desde Argentina",
+"u": "https://infociudad.com.ar/actualidad/llega-la-lluvia-de-estrellas-geminidas-cuando-y-a-que-hora-ver-el-mayor-espectaculo-de-meteoros-del-ano-desde-argentina/"
+},
+{
+"m": "ic",
+"f": "2026-12-10",
+"t": "Leonardo Skoliber: “Las chicas de Giles hoy tienen referentes deportivas en su propia ciudad”",
+"u": "https://infociudad.com.ar/deporte/leonardo-skoliber-las-chicas-de-giles-hoy-tienen-referentes-deportivas-en-su-propia-ciudad/"
+},
+{
+"m": "ic",
+"f": "2026-12-10",
+"t": "Juan Cantello cantó en el programa de Marcelo Tinelli",
+"u": "https://infociudad.com.ar/actualidad/juan-cantello-canto-en-el-programa-de-marcelo-tinelli/"
+},
+{
+"m": "ic",
+"f": "2026-12-10",
+"t": "Gimnasia artística: Star Gym brilló en el Nacional y cerró el año con múltiples títulos y podios",
+"u": "https://infociudad.com.ar/deporte/gimnasia-artistica-star-gym-brillo-en-el-nacional-y-cerro-el-ano-con-multiples-titulos-y-podios/"
+},
+{
+"m": "ic",
+"f": "2026-12-10",
+"t": "Gilenses completaron el Cruce Saucony 2026",
+"u": "https://infociudad.com.ar/deporte/gilenses-completaron-el-cruce-saucony-2026/"
+},
+{
+"m": "ic",
+"f": "2026-12-10",
+"t": "Gesualdi respondió sobre los radares de la AU. 8",
+"u": "https://infociudad.com.ar/actualidad/gesualdi-respondio-sobre-los-radares-de-la-au-8/"
+},
 {
 "m": "ic",
 "f": "2026-12-09",
