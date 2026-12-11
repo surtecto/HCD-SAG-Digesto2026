@@ -28,12 +28,12 @@
 "temas_fuente": "mixta",
 "temas": [
 "Cercos y caminos: permisos de alambrado bajo la Ley de Cercas, con aberturas y reserva de nuevos caminos; el desvío de un camino general por Saturnino Unzué (1881-1882); la disputa de linderos entre Pedro Kenny y el municipal Duberty, resuelta con la mensura de 1861 (mayo de 1882); los caminos exigidos a Lorenzo Torres, que el Ministro manda informar y la Municipalidad acepta reunir en uno junto a la Estación Azcuénaga (junio de 1882); calles obstruidas por cercas y zanjas, y el ancho de cincuenta metros del camino a Carmen de Areco; más adelante, tranqueras y caminos cerrados por los propietarios.",
-"Salud y policía: la epidemia de viruela de diciembre de 1881 y su comisión de salubridad; la subvención que en enero de 1882 se quita al médico y en abril se asigna al doctor Carreras por asistir a los pobres; el Intendente Municipal separado en febrero y el Inspector Municipal nombrado en abril.",
-"El cementerio: nichos municipales, rebaja de su precio y demolición de los que levantaba un particular. Iglesia, escuelas, Hospital de Mercedes y fiestas de San Andrés.",
-"El ferrocarril: el ramal del Oeste desde la Estación Azcuénaga, con donación y expropiación de terrenos (1883-1884), y las gestiones por el Ferrocarril al Pacífico (1885).",
-"El ejido y las calles: la promesa ministerial de ejido si la Municipalidad presenta los planos (febrero de 1882); el proyecto de ordenanza de cercos de ladrillo y veredas, con subasta de los baldíos (mayo de 1882), aprobado por el P. E. en octubre; el deslinde del ejido, al que la Municipalidad declara no poder contribuir (octubre de 1882); deslinde, nuevo trazado, venta de sobrantes de terreno municipal, nomenclatura oficial (1884) y plano del pueblo.",
-"Elecciones: lista de electores y sorteo de tres empadronadores por cuartel (agosto de 1882), mesas receptoras de votos y juntas de reclamaciones. La Comisión Municipal se renueva por decreto y la preside el Juez de Paz.",
-"Recursos: el diez por ciento de Contribución Directa, retenido por un encargado al que se demanda (1880) y aplicado por la Dirección de Escuelas al quince por ciento de Educación (1881); patentes municipales que no se sacan en término; remate del abasto, de los peajes de puentes y del alumbrado, con cesionarios morosos a los que se demanda (julio de 1882); las cuentas trimestrales, el Reglamento de Contabilidad y los sueldos que el P. E. manda suprimir; un empréstito de 250.000 pesos pedido al Gobierno (agosto de 1882) y un crédito pedido al Banco de la Provincia."
+"Salud y policía: la epidemia de viruela de diciembre de 1881 y su comisión de salubridad; la subvención que en enero de 1882 se quita al médico y en abril se asigna al doctor Carreras por asistir a los pobres; el Intendente Municipal separado en febrero y el Inspector Municipal nombrado en abril; el registro de huéspedes de posadas e inquilinatos pedido por el Jefe de Policía (diciembre de 1882) y el excedente del forraje policial pasado al Subcomisario (enero de 1883).",
+"El cementerio: nichos municipales, rebaja de su precio y demolición de los que levantaba un particular. El nicho donado al municipal Ignacio Casco (1883). Iglesia, escuelas —con medallas de oro para los maestros y los mejores alumnos (octubre de 1882)—, Hospital de Caridad de Mercedes y fiestas de San Andrés.",
+"El ferrocarril: el terreno pedido por el Ferrocarril del Oeste para la oficina del Telégrafo (abril de 1883); el ramal del Oeste desde la Estación Azcuénaga, con donación y expropiación de terrenos (1883-1884), y las gestiones por el Ferrocarril al Pacífico (1885).",
+"El ejido y las calles: la promesa ministerial de ejido si la Municipalidad presenta los planos (febrero de 1882); el proyecto de ordenanza de cercos de ladrillo y veredas, con subasta de los baldíos (mayo de 1882), aprobado por el P. E. en octubre; el deslinde del ejido, al que la Municipalidad declara no poder contribuir (octubre de 1882) ni reembolsar si el Gobierno lo adelanta (diciembre de 1882); deslinde, nuevo trazado, venta de sobrantes de terreno municipal, nomenclatura oficial (1884) y plano del pueblo.",
+"Elecciones: lista de electores y sorteo de tres empadronadores por cuartel (agosto de 1882), Junta de Reclamación (octubre de 1882) y sorteo de dos mesas receptoras de votos (enero de 1883). La Comisión Municipal se renueva por decreto y la preside el Juez de Paz.",
+"Recursos: el diez por ciento de Contribución Directa, retenido por un encargado al que se demanda (1880) y aplicado por la Dirección de Escuelas al quince por ciento de Educación (1881); patentes municipales que no se sacan en término; remate del abasto, de los peajes de puentes y del alumbrado, con cesionarios morosos a los que se demanda (julio de 1882) y el remate de 1883, que deja el abasto a Marcelino Villagra por 1.350 pesos mensuales; el presupuesto municipal votado en la Legislatura sin la partida del médico; las cuentas trimestrales, el Reglamento de Contabilidad y los sueldos que el P. E. manda suprimir; un empréstito de 250.000 pesos pedido al Gobierno (agosto de 1882) y un crédito pedido al Banco de la Provincia."
 ]
 },
 {
@@ -748,7 +748,7 @@
 "libro": "libro1881",
 "tipo": "foja",
 "foja": 67,
-"estado": "parcial"
+"estado": "transcripta"
 },
 {
 "id": "091639",
@@ -757,8 +757,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 68,
+"estado": "transcripta"
 },
 {
 "id": "091648",
@@ -767,8 +767,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 69,
+"estado": "transcripta"
 },
 {
 "id": "091655",
@@ -777,8 +777,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 70,
+"estado": "transcripta"
 },
 {
 "id": "091704",
@@ -787,8 +787,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 71,
+"estado": "transcripta"
 },
 {
 "id": "091712",
@@ -797,8 +797,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 72,
+"estado": "transcripta"
 },
 {
 "id": "091749",
@@ -807,8 +807,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 73,
+"estado": "transcripta"
 },
 {
 "id": "091756",
@@ -817,8 +817,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 74,
+"estado": "transcripta"
 },
 {
 "id": "091804",
@@ -827,8 +827,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 75,
+"estado": "transcripta"
 },
 {
 "id": "091817",
@@ -837,8 +837,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 76,
+"estado": "transcripta"
 },
 {
 "id": "091825",
@@ -847,8 +847,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 77,
+"estado": "transcripta"
 },
 {
 "id": "091833",
@@ -857,8 +857,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 78,
+"estado": "transcripta"
 },
 {
 "id": "091840",
@@ -867,8 +867,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 79,
+"estado": "transcripta"
 },
 {
 "id": "091847",
@@ -877,8 +877,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 80,
+"estado": "transcripta"
 },
 {
 "id": "091856",
@@ -887,8 +887,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 81,
+"estado": "transcripta"
 },
 {
 "id": "091903",
@@ -897,8 +897,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 82,
+"estado": "transcripta"
 },
 {
 "id": "091911",
@@ -907,8 +907,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 83,
+"estado": "transcripta"
 },
 {
 "id": "091918",
@@ -917,8 +917,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 84,
+"estado": "parcial"
 },
 {
 "id": "091927",
