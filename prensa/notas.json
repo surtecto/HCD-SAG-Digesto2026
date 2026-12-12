@@ -1,17 +1,59 @@
 {
 "estado": {
 "ic": {
-"fecha": "2026-12-11T08:48",
+"fecha": "2026-12-12T00:20",
 "ok": true,
-"sumadas": 0
+"sumadas": 6
 },
 "ng": {
-"fecha": "2026-12-11T08:48",
+"fecha": "2026-12-12T00:20",
 "ok": true,
-"sumadas": 0
+"sumadas": 1
 }
 },
 "notas": [
+{
+"m": "ng",
+"f": "2026-12-11",
+"t": "Pirotecnia: una discusión que debería estar resuelta hace rato",
+"u": "https://noticiasgilenses.com.ar/pirotecnia-una-discusion-que-deberia-estar-resuelta-hace-rato/"
+},
+{
+"m": "ic",
+"f": "2026-12-11",
+"t": "¿Autos voladores en Giles?",
+"u": "https://infociudad.com.ar/actualidad/autos-voladores-en-giles/"
+},
+{
+"m": "ic",
+"f": "2026-12-11",
+"t": "Un gran mural de Colapinto en Giles busca cumplir otro sueño: ayudar a los chicos de un merendero",
+"u": "https://infociudad.com.ar/actualidad/un-gran-mural-colapinto-en-giles-busca-cumplir-otro-sueno-ayudar-a-los-chicos-de-un-merendero/"
+},
+{
+"m": "ic",
+"f": "2026-12-11",
+"t": "Polideporte: todo sobre hockey, autos y ciclismo",
+"u": "https://infociudad.com.ar/deporte/polideporte-todo-sobre-hockey-autos-y-ciclismo/"
+},
+{
+"m": "ic",
+"f": "2026-12-11",
+"t": "Línea 276: Metropol difundió sus nuevos horarios de verano",
+"u": "https://infociudad.com.ar/actualidad/linea-276-metropol-difundio-sus-nuevos-horarios-de-verano/"
+},
+{
+"m": "ic",
+"f": "2026-12-11",
+"t": "Circulaba en una moto robada, embistió a un policía y fue detenido en Giles",
+"u": "https://infociudad.com.ar/actualidad/circulaba-en-una-moto-robada-embistio-a-un-policia-y-fue-detenido-en-giles/"
+},
+{
+"m": "ic",
+"f": "2026-12-11",
+"t": "Agenda cultural: tres propuestas gratuitas para disfrutar este fin de semana",
+"u": "https://infociudad.com.ar/actualidad/agenda-cultural-tres-propuestas-gratuitas-para-disfrutar-este-fin-de-semana/"
+},
 {
 "m": "ng",
 "f": "2026-12-10",
