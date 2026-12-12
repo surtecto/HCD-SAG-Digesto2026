@@ -27,10 +27,10 @@
 "pie": "Tapa y lomo: «Actas Sesiones. Tomo 4º».",
 "temas_fuente": "mixta",
 "temas": [
-"Cercos y caminos: permisos de alambrado bajo la Ley de Cercas, con aberturas y reserva de nuevos caminos; el desvío de un camino general por Saturnino Unzué (1881-1882); la disputa de linderos entre Pedro Kenny y el municipal Duberty, resuelta con la mensura de 1861 (mayo de 1882); los caminos exigidos a Lorenzo Torres, que el Ministro manda informar y la Municipalidad acepta reunir en uno junto a la Estación Azcuénaga (junio de 1882); calles obstruidas por cercas y zanjas, y el ancho de cincuenta metros del camino a Carmen de Areco; más adelante, tranqueras y caminos cerrados por los propietarios.",
+"Cercos y caminos: permisos de alambrado bajo la Ley de Cercas, con aberturas y reserva de nuevos caminos; el desvío de caminos por Saturnino Unzué (1881-1882), concedido en abril de 1883 tras oír a los vecinos reunidos en el campo; la disputa de linderos entre Pedro Kenny y el municipal Duberty, resuelta con la mensura de 1861 (mayo de 1882); los caminos exigidos a Lorenzo Torres, que el Ministro manda informar y la Municipalidad acepta reunir en uno junto a la Estación Azcuénaga (junio de 1882); calles obstruidas por cercas y zanjas, y el ancho de cincuenta metros del camino a Carmen de Areco; la compensación a José Pichetto por el camino al Cementerio de 1874 (abril de 1883); cinco permisos de cerco en una sola sesión (noviembre de 1883); más adelante, tranqueras y caminos cerrados por los propietarios.",
 "Salud y policía: la epidemia de viruela de diciembre de 1881 y su comisión de salubridad; la subvención que en enero de 1882 se quita al médico y en abril se asigna al doctor Carreras por asistir a los pobres; el Intendente Municipal separado en febrero y el Inspector Municipal nombrado en abril; el registro de huéspedes de posadas e inquilinatos pedido por el Jefe de Policía (diciembre de 1882) y el excedente del forraje policial pasado al Subcomisario (enero de 1883).",
-"El cementerio: nichos municipales, rebaja de su precio y demolición de los que levantaba un particular. El nicho donado al municipal Ignacio Casco (1883). Iglesia, escuelas —con medallas de oro para los maestros y los mejores alumnos (octubre de 1882)—, Hospital de Caridad de Mercedes y fiestas de San Andrés.",
-"El ferrocarril: el terreno pedido por el Ferrocarril del Oeste para la oficina del Telégrafo (abril de 1883); el ramal del Oeste desde la Estación Azcuénaga, con donación y expropiación de terrenos (1883-1884), y las gestiones por el Ferrocarril al Pacífico (1885).",
+"El cementerio: nichos municipales, rebaja de su precio y demolición de los que levantaba un particular. El nicho donado al municipal Ignacio Casco y la propuesta de levantar la pared que apartaba a «infieles ó Suicidas» y hacer una pieza para el sepulturero (abril de 1883). Iglesia, escuelas —con medallas de oro para los maestros y los mejores alumnos (octubre de 1882)—, Hospital de Caridad de Mercedes, fiestas julias con baile en el Salón Municipal (1883) y fiestas de San Andrés con rifas y el bazar de la Sociedad Italiana.",
+"El ferrocarril: el terreno pedido por el Ferrocarril del Oeste para la oficina del Telégrafo (abril de 1883); el ramal del Oeste desde la Estación Azcuénaga, prometido por el presidente del Directorio: la exigencia de terrenos escriturados, los propietarios que donan y los que se niegan, la compra de una cuadra a Sanguinetti por 15.000 pesos y el pedido de trocha ancha en lugar del sistema Decauville (1883), con donación y expropiación de terrenos (1883-1884), y las gestiones por el Ferrocarril al Pacífico (1885).",
 "El ejido y las calles: la promesa ministerial de ejido si la Municipalidad presenta los planos (febrero de 1882); el proyecto de ordenanza de cercos de ladrillo y veredas, con subasta de los baldíos (mayo de 1882), aprobado por el P. E. en octubre; el deslinde del ejido, al que la Municipalidad declara no poder contribuir (octubre de 1882) ni reembolsar si el Gobierno lo adelanta (diciembre de 1882); deslinde, nuevo trazado, venta de sobrantes de terreno municipal, nomenclatura oficial (1884) y plano del pueblo.",
 "Elecciones: lista de electores y sorteo de tres empadronadores por cuartel (agosto de 1882), Junta de Reclamación (octubre de 1882) y sorteo de dos mesas receptoras de votos (enero de 1883). La Comisión Municipal se renueva por decreto y la preside el Juez de Paz.",
 "Recursos: el diez por ciento de Contribución Directa, retenido por un encargado al que se demanda (1880) y aplicado por la Dirección de Escuelas al quince por ciento de Educación (1881); patentes municipales que no se sacan en término; remate del abasto, de los peajes de puentes y del alumbrado, con cesionarios morosos a los que se demanda (julio de 1882) y el remate de 1883, que deja el abasto a Marcelino Villagra por 1.350 pesos mensuales; el presupuesto municipal votado en la Legislatura sin la partida del médico; las cuentas trimestrales, el Reglamento de Contabilidad y los sueldos que el P. E. manda suprimir; un empréstito de 250.000 pesos pedido al Gobierno (agosto de 1882) y un crédito pedido al Banco de la Provincia."
@@ -918,7 +918,7 @@
 "libro": "libro1881",
 "tipo": "foja",
 "foja": 84,
-"estado": "parcial"
+"estado": "transcripta"
 },
 {
 "id": "091927",
@@ -927,8 +927,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 85,
+"estado": "transcripta"
 },
 {
 "id": "091934",
@@ -937,8 +937,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 86,
+"estado": "transcripta"
 },
 {
 "id": "091942",
@@ -947,8 +947,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 87,
+"estado": "transcripta"
 },
 {
 "id": "091948",
@@ -957,8 +957,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 88,
+"estado": "transcripta"
 },
 {
 "id": "091956",
@@ -967,8 +967,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 89,
+"estado": "transcripta"
 },
 {
 "id": "092003",
@@ -977,8 +977,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 90,
+"estado": "transcripta"
 },
 {
 "id": "092011",
@@ -987,8 +987,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 91,
+"estado": "transcripta"
 },
 {
 "id": "092019",
@@ -997,8 +997,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 92,
+"estado": "transcripta"
 },
 {
 "id": "092029",
@@ -1007,8 +1007,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 93,
+"estado": "transcripta"
 },
 {
 "id": "092036",
@@ -1017,8 +1017,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 94,
+"estado": "transcripta"
 },
 {
 "id": "092043",
@@ -1027,8 +1027,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 95,
+"estado": "transcripta"
 },
 {
 "id": "092049",
@@ -1037,8 +1037,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 96,
+"estado": "transcripta"
 },
 {
 "id": "092056",
@@ -1047,8 +1047,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 97,
+"estado": "transcripta"
 },
 {
 "id": "092103",
@@ -1057,8 +1057,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 98,
+"estado": "transcripta"
 },
 {
 "id": "092111",
@@ -1067,8 +1067,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 99,
+"estado": "transcripta"
 },
 {
 "id": "092118",
@@ -1077,8 +1077,8 @@
 "alto": 2667,
 "libro": "libro1881",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 100,
+"estado": "transcripta"
 },
 {
 "id": "092127",
