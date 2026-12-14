@@ -1,17 +1,29 @@
 {
 "estado": {
 "ic": {
-"fecha": "2026-12-13T06:47",
+"fecha": "2026-12-13T22:57",
 "ok": true,
 "sumadas": 0
 },
 "ng": {
-"fecha": "2026-12-13T06:47",
+"fecha": "2026-12-13T22:57",
 "ok": true,
-"sumadas": 0
+"sumadas": 2
 }
 },
 "notas": [
+{
+"m": "ng",
+"f": "2026-12-13",
+"t": "Histórico: el fútbol femenino de El Frontón ascendió a la Primera B",
+"u": "https://noticiasgilenses.com.ar/historico-el-futbol-femenino-de-el-fronton-ascendio-a-la-primera-b/"
+},
+{
+"m": "ng",
+"f": "2026-12-13",
+"t": "El artista Francisco Daverio expone en una importante muestra en Mar del Plata",
+"u": "https://noticiasgilenses.com.ar/el-artista-francisco-daverio-expone-en-una-importante-muestra-en-mar-del-plata/"
+},
 {
 "m": "ng",
 "f": "2026-12-11",
