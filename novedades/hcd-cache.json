@@ -69349,7 +69349,8 @@
 },
 "ultima_revision": "2026-12-15T07:38:08",
 "ultima_consulta": {
-"fecha": "2026-12-15T07:38",
-"ok": true
+"fecha": "2026-12-15T16:14",
+"ok": false,
+"error": "Expecting value: line 1 column 1 (char 0)"
 }
 }
