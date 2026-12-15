@@ -1,17 +1,65 @@
 {
 "estado": {
 "ic": {
-"fecha": "2026-12-14T07:13",
+"fecha": "2026-12-15T04:38",
 "ok": true,
-"sumadas": 0
+"sumadas": 8
 },
 "ng": {
-"fecha": "2026-12-14T07:13",
+"fecha": "2026-12-15T04:38",
 "ok": true,
 "sumadas": 0
 }
 },
 "notas": [
+{
+"m": "ic",
+"f": "2026-12-14",
+"t": "Una gilense clasificó a los Juegos Panamericanos de Lima 2027",
+"u": "https://infociudad.com.ar/deporte/una-gilense-clasifico-a-los-juegos-panamericanos-de-lima-2027/"
+},
+{
+"m": "ic",
+"f": "2026-12-14",
+"t": "HCD: Constantino aseguró que trabajan para que Giles tenga el mejor presupuesto posible",
+"u": "https://infociudad.com.ar/actualidad/presupuesto-2027-constantino-aseguro-que-trabajan-para-que-giles-tenga-el-mejor-presupuesto-posible/"
+},
+{
+"m": "ic",
+"f": "2026-12-14",
+"t": "Frontón hizo historia, logró ascender a la Primera B de AFA",
+"u": "https://infociudad.com.ar/deporte/fronton-hizo-historia-logro-ascender-a-la-primera-b-de-afa/"
+},
+{
+"m": "ic",
+"f": "2026-12-14",
+"t": "El ISFD N° 142 abrió la inscripción 2027: cinco carreras y una nueva tecnicatura en San Andrés de Giles",
+"u": "https://infociudad.com.ar/actualidad/el-isfd-n-142-abrio-la-inscripcion-2027-cinco-carreras-y-una-nueva-tecnicatura-en-san-andres-de-giles/"
+},
+{
+"m": "ic",
+"f": "2026-12-14",
+"t": "Criadero busca personal con experiencia en producción porcina",
+"u": "https://infociudad.com.ar/actualidad/criadero-busca-personal-con-experiencia-en-produccion-porcina/"
+},
+{
+"m": "ic",
+"f": "2026-12-14",
+"t": "Comenzó el Campeonato Nocturno de Motos en Giles",
+"u": "https://infociudad.com.ar/deporte/comenzo-el-campeonato-nocturno-de-motos-en-giles/"
+},
+{
+"m": "ic",
+"f": "2026-12-14",
+"t": "Bárbara Guerrieri y el arte de descubrir la flora y fauna que nos rodea",
+"u": "https://infociudad.com.ar/actualidad/barbara-guerrieri-y-el-arte-de-descubrir-la-flora-y-fauna-que-nos-rodea/"
+},
+{
+"m": "ic",
+"f": "2026-12-14",
+"t": "51 estudiantes terminaron la cursada de Enfermería de la UBA en Giles",
+"u": "https://infociudad.com.ar/actualidad/51-estudiantes-terminaron-la-cursada-de-enfermeria-de-la-uba-en-giles/"
+},
 {
 "m": "ng",
 "f": "2026-12-13",
