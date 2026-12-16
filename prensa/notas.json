@@ -1,17 +1,59 @@
 {
 "estado": {
 "ic": {
-"fecha": "2026-12-16T06:57",
+"fecha": "2026-12-16T17:05",
 "ok": true,
-"sumadas": 0
+"sumadas": 5
 },
 "ng": {
-"fecha": "2026-12-16T06:57",
+"fecha": "2026-12-16T17:05",
 "ok": true,
-"sumadas": 0
+"sumadas": 2
 }
 },
 "notas": [
+{
+"m": "ng",
+"f": "2026-12-16",
+"t": "Reconocimiento a Roberto Ferrari a 39 años de su nombramiento como Secretario General del Municipio",
+"u": "https://noticiasgilenses.com.ar/reconocimiento-a-roberto-ferrari-a-39-anos-de-su-nombramiento-como-secretario-general-del-municipio/"
+},
+{
+"m": "ng",
+"f": "2026-12-16",
+"t": "Mariano Pinedo: “Escribí este libro sobre Francisco buscando reflejar su legado”",
+"u": "https://noticiasgilenses.com.ar/mariano-pinedo-escribi-este-libro-sobre-francisco-buscando-reflejar-su-legado/"
+},
+{
+"m": "ic",
+"f": "2026-12-16",
+"t": "Natación: destacada tarea local en Escobar",
+"u": "https://infociudad.com.ar/deporte/natacion-destacada-tarea-local-en-escobar/"
+},
+{
+"m": "ic",
+"f": "2026-12-16",
+"t": "Después de varios días de sol ¿Cuándo vuelven las lluvias a Giles?",
+"u": "https://infociudad.com.ar/actualidad/despues-de-varios-dias-de-sol-cuando-vuelven-las-lluvias-a-giles/"
+},
+{
+"m": "ic",
+"f": "2026-12-16",
+"t": "Costanzo cerró la temporada en el Turismo 4000 argentino",
+"u": "https://infociudad.com.ar/deporte/costanzo-cerro-la-temporada-en-el-turismo-4000-argentino/"
+},
+{
+"m": "ic",
+"f": "2026-12-16",
+"t": "Ciclismo: gilenses corrieron la 66° Clásica Santa Fe",
+"u": "https://infociudad.com.ar/deporte/ciclismo-gilenses-corrieron-la-66-clasica-santa-fe/"
+},
+{
+"m": "ic",
+"f": "2026-12-16",
+"t": "Aumenta el peaje: subieron las tarifas dos veces desde el cambio de conseción",
+"u": "https://infociudad.com.ar/actualidad/aumenta-el-peaje-subieron-las-tarifas-dos-veces-desde-el-cambio-de-consecion/"
+},
 {
 "m": "ic",
 "f": "2026-12-15",

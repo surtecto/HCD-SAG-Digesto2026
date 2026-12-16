@@ -120,13 +120,63 @@
   "15231",
   "15330",
   "15652",
-  "15861"
+  "15861",
+  "16018"
  ],
- "ultimo_boletin": "120º de San Andrés de Giles · 21/10/2026",
+ "ultimo_boletin": "121º de San Andrés de Giles · 16/12/2026",
  "ultima_consulta": {
-  "fecha": "2026-12-16T09:57",
+  "fecha": "2026-12-16T19:55",
   "ok": true
  },
- "decretos": {},
- "decretos_hasta": "2026-06-29"
+ "decretos": {
+  "2817-2026": {
+   "estado": "vetada_total",
+   "decreto": "1128/26",
+   "fecha": "2026-07-02",
+   "boletin": "121º de San Andrés de Giles",
+   "publicado": "2026-12-16",
+   "url": "https://sibom.slyt.gba.gob.ar/bulletins/16018/contents/2467234"
+  },
+  "2818-2026": {
+   "estado": "vetada_total",
+   "decreto": "1129/26",
+   "fecha": "2026-07-02",
+   "boletin": "121º de San Andrés de Giles",
+   "publicado": "2026-12-16",
+   "url": "https://sibom.slyt.gba.gob.ar/bulletins/16018/contents/2469157"
+  },
+  "2815-2026": {
+   "estado": "vetada_total",
+   "decreto": "1130/26",
+   "fecha": "2026-07-02",
+   "boletin": "121º de San Andrés de Giles",
+   "publicado": "2026-12-16",
+   "url": "https://sibom.slyt.gba.gob.ar/bulletins/16018/contents/2469167"
+  },
+  "2821-2026": {
+   "estado": "vetada_total",
+   "decreto": "1297/26",
+   "fecha": "2026-07-20",
+   "boletin": "121º de San Andrés de Giles",
+   "publicado": "2026-12-16",
+   "url": "https://sibom.slyt.gba.gob.ar/bulletins/16018/contents/2483530"
+  },
+  "2819-2026": {
+   "estado": "promulgada",
+   "decreto": "1298/26",
+   "fecha": "2026-07-20",
+   "boletin": "121º de San Andrés de Giles",
+   "publicado": "2026-12-16",
+   "url": "https://sibom.slyt.gba.gob.ar/bulletins/16018/contents/2483533"
+  },
+  "2820-2026": {
+   "estado": "vetada_total",
+   "decreto": "1326/26",
+   "fecha": "2026-07-27",
+   "boletin": "121º de San Andrés de Giles",
+   "publicado": "2026-12-16",
+   "url": "https://sibom.slyt.gba.gob.ar/bulletins/16018/contents/2484494"
+  }
+ },
+ "decretos_hasta": "2026-07-31"
 }
