@@ -1,14 +1,14 @@
 {
 "estado": {
 "ic": {
-"fecha": "2026-12-16T17:05",
+"fecha": "2026-12-16T23:48",
 "ok": true,
-"sumadas": 5
+"sumadas": 1
 },
 "ng": {
-"fecha": "2026-12-16T17:05",
+"fecha": "2026-12-16T23:48",
 "ok": true,
-"sumadas": 2
+"sumadas": 0
 }
 },
 "notas": [
@@ -53,6 +53,12 @@
 "f": "2026-12-16",
 "t": "Aumenta el peaje: subieron las tarifas dos veces desde el cambio de conseción",
 "u": "https://infociudad.com.ar/actualidad/aumenta-el-peaje-subieron-las-tarifas-dos-veces-desde-el-cambio-de-consecion/"
+},
+{
+"m": "ic",
+"f": "2026-12-16",
+"t": "33 años de magia: Papá Noel ya prepara su llegada al campito de Giles",
+"u": "https://infociudad.com.ar/actualidad/33-anos-de-magia-papa-noel-ya-prepara-su-llegada-al-campito-de-giles/"
 },
 {
 "m": "ic",
