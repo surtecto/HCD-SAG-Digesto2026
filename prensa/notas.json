@@ -1,17 +1,53 @@
 {
 "estado": {
 "ic": {
-"fecha": "2026-12-16T23:48",
+"fecha": "2026-12-17T13:30",
 "ok": true,
-"sumadas": 1
+"sumadas": 5
 },
 "ng": {
-"fecha": "2026-12-16T23:48",
+"fecha": "2026-12-17T13:30",
 "ok": true,
-"sumadas": 0
+"sumadas": 1
 }
 },
 "notas": [
+{
+"m": "ng",
+"f": "2026-12-17",
+"t": "Kiciloff autorizo un nuevo aumento de la luz",
+"u": "https://noticiasgilenses.com.ar/kiciloff-autorizo-un-nuevo-aumento-de-la-luz/"
+},
+{
+"m": "ic",
+"f": "2026-12-17",
+"t": "Natación: Ulises Farías compitió en Uruguay",
+"u": "https://infociudad.com.ar/deporte/natacion-ulises-farias-compitio-en-uruguay/"
+},
+{
+"m": "ic",
+"f": "2026-12-17",
+"t": "Masterbus aumenta el boleto: cuánto cuesta viajar desde Giles a otras ciudades",
+"u": "https://infociudad.com.ar/actualidad/masterbus-aumenta-el-boleto-cuanto-cuesta-viajar-desde-giles-a-otras-ciudades/"
+},
+{
+"m": "ic",
+"f": "2026-12-17",
+"t": "Elecciones 2027: se eliminan las PASO y cambian las reglas para votar",
+"u": "https://infociudad.com.ar/actualidad/elecciones-2027-se-eliminan-las-paso-y-cambian-las-reglas-para-votar/"
+},
+{
+"m": "ic",
+"f": "2026-12-17",
+"t": "Cuatro detenidos en San Andrés de Giles por robos de motos y estafas virtuales",
+"u": "https://infociudad.com.ar/actualidad/cuatro-detenidos-en-san-andres-de-giles-por-robos-de-motos-y-estafas-virtuales/"
+},
+{
+"m": "ic",
+"f": "2026-12-17",
+"t": "Campo Austral S.A. busca enfermera/o",
+"u": "https://infociudad.com.ar/actualidad/campo-austral-s-a-busca-enfermera-o/"
+},
 {
 "m": "ng",
 "f": "2026-12-16",
