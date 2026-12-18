@@ -1,14 +1,15 @@
 {
 "estado": {
 "ic": {
-"fecha": "2026-12-17T13:30",
-"ok": true,
-"sumadas": 5
-},
-"ng": {
-"fecha": "2026-12-17T13:30",
+"fecha": "2026-12-17T22:45",
 "ok": true,
 "sumadas": 1
+},
+"ng": {
+"fecha": "2026-12-17T22:45",
+"ok": false,
+"sumadas": 0,
+"error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
 }
 },
 "notas": [
@@ -47,6 +48,12 @@
 "f": "2026-12-17",
 "t": "Campo Austral S.A. busca enfermera/o",
 "u": "https://infociudad.com.ar/actualidad/campo-austral-s-a-busca-enfermera-o/"
+},
+{
+"m": "ic",
+"f": "2026-12-17",
+"t": "Ayelén Pesce Viglietti: la científica gilense que investiga el cáncer de mama",
+"u": "https://infociudad.com.ar/actualidad/ayelen-pesce-viglietti-la-cientifica-gilense-que-investiga-el-cancer-de-mama/"
 },
 {
 "m": "ng",
