@@ -39,17 +39,18 @@
 {
 "id": "copiador",
 "titulo": "Copiador de notas 1883-1885",
-"detalle": "Copias de la correspondencia oficial de la Municipalidad, desde julio de 1883. Algunas hojas están escritas en cruz.",
+"detalle": "Copias de la correspondencia oficial de la Municipalidad, desde julio de 1883. Algunas hojas están escritas en cruz. Las tres primeras están fotografiadas giradas; las fojas 6 y 7 no se fotografiaron.",
 "orden": 3,
 "portada": "actas/portadas/copiador.jpg",
 "pie": "Primera hoja: nota del 26 de julio de 1883 al Directorio del Ferrocarril del Oeste.",
-"temas_fuente": "anterior",
+"temas_fuente": "mixta",
 "temas": [
-"Notas al Directorio del Ferrocarril del Oeste sobre el ramal, el telégrafo y los terrenos.",
-"Oficios a los ministerios de Gobierno y de Hacienda: presupuesto, y la parte municipal de la Contribución Directa y las Patentes.",
-"Notas a la Dirección General de Escuelas y depósitos para el Consejo Escolar.",
+"El ramal del Ferrocarril del Oeste desde Azcuénaga y el terreno donado para la casa de Telégrafo: donaciones de vecinos, negativa de cuatro propietarios, compromiso municipal de pagar la expropiación y discusión entre trocha ancha y Decauville.",
+"Reclamos al Ministerio de Hacienda por el 10 % de la Contribución Directa y las Patentes, con sueldos municipales impagos.",
+"Choque con la Dirección General de Escuelas por el 15 % de las rentas destinado a la educación y los depósitos en el Banco de la Provincia en Mercedes.",
 "Planos de campos cercados remitidos al Departamento de Ingenieros.",
-"Asuntos de menores ante el Defensor General.",
+"Asuntos de menores: inventario de bienes de huérfanos y reclamo de un niño llevado a Zárate.",
+"Fiestas del Patrono, bazar de la Sociedad Avvenire d'Italia, alarma por fiebre amarilla y visita del Arzobispo Aneiros (noviembre de 1883).",
 "Órdenes a los alcaldes de cuartel y al inspector municipal; entre ellas, la prohibición de bailes en los velorios de párvulos."
 ]
 },
@@ -2067,8 +2068,8 @@
 "alto": 1500,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 1,
+"estado": "transcripta"
 },
 {
 "id": "093519",
@@ -2077,8 +2078,8 @@
 "alto": 1500,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 2,
+"estado": "transcripta"
 },
 {
 "id": "093526",
@@ -2087,8 +2088,8 @@
 "alto": 1500,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 3,
+"estado": "transcripta"
 },
 {
 "id": "093552",
@@ -2097,8 +2098,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 4,
+"estado": "transcripta"
 },
 {
 "id": "093558",
@@ -2107,8 +2108,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 5,
+"estado": "transcripta"
 },
 {
 "id": "093605",
@@ -2117,8 +2118,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 8,
+"estado": "transcripta"
 },
 {
 "id": "093611",
@@ -2127,8 +2128,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 9,
+"estado": "transcripta"
 },
 {
 "id": "093618",
@@ -2137,8 +2138,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 10,
+"estado": "transcripta"
 },
 {
 "id": "093624",
@@ -2147,8 +2148,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 11,
+"estado": "transcripta"
 },
 {
 "id": "093632",
@@ -2157,8 +2158,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 12,
+"estado": "transcripta"
 },
 {
 "id": "093638",
@@ -2167,8 +2168,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 13,
+"estado": "transcripta"
 },
 {
 "id": "093644",
@@ -2177,8 +2178,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 14,
+"estado": "transcripta"
 },
 {
 "id": "093650",
@@ -2187,8 +2188,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 15,
+"estado": "transcripta"
 },
 {
 "id": "093657",
@@ -2197,8 +2198,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 16,
+"estado": "transcripta"
 },
 {
 "id": "093703",
@@ -2207,8 +2208,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 17,
+"estado": "transcripta"
 },
 {
 "id": "093710",
@@ -2217,8 +2218,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 18,
+"estado": "transcripta"
 },
 {
 "id": "093716",
