@@ -45,13 +45,13 @@
 "pie": "Primera hoja: nota del 26 de julio de 1883 al Directorio del Ferrocarril del Oeste.",
 "temas_fuente": "mixta",
 "temas": [
-"El ramal del Ferrocarril del Oeste desde Azcuénaga y el terreno donado para la casa de Telégrafo: donaciones de vecinos, negativa de cuatro propietarios, compromiso municipal de pagar la expropiación y discusión entre trocha ancha y Decauville.",
-"Reclamos al Ministerio de Hacienda por el 10 % de la Contribución Directa y las Patentes, con sueldos municipales impagos.",
-"Choque con la Dirección General de Escuelas por el 15 % de las rentas destinado a la educación y los depósitos en el Banco de la Provincia en Mercedes.",
-"Planos de campos cercados remitidos al Departamento de Ingenieros.",
-"Asuntos de menores: inventario de bienes de huérfanos y reclamo de un niño llevado a Zárate.",
-"Fiestas del Patrono, bazar de la Sociedad Avvenire d'Italia, alarma por fiebre amarilla y visita del Arzobispo Aneiros (noviembre de 1883).",
-"Órdenes a los alcaldes de cuartel y al inspector municipal; entre ellas, la prohibición de bailes en los velorios de párvulos."
+"El ramal del Ferrocarril del Oeste desde Azcuénaga y el terreno donado para la casa de Telégrafo: donaciones de vecinos, negativa de cuatro propietarios, compromiso municipal de pagar la expropiación y discusión entre trocha ancha y Decauville; pedido a la Legislatura para que la vía entre al pueblo por una calle (diciembre de 1883).",
+"Reclamos y cobro del 10 % de la Contribución Directa y las Patentes, con apoderados en la Capital (Matías Cardoso; desde mayo de 1884, Exequiel P. Avila), y la prórroga pedida para la Ley de Impuestos Municipales de 1884.",
+"Choque con la Dirección General de Escuelas por el 15 % de las rentas destinado a la educación, y depósitos trimestrales en el Banco de la Provincia en Mercedes (1883-1884).",
+"Planos de campos cercados remitidos al Departamento de Ingenieros, la portada que se intima abrir a Pedro Kenny y la comisión de vecinos para examinar el campo de José Alfonsin.",
+"Elecciones de electores de Gobernador (diciembre de 1883) y sorteo de mesas receptoras; instalación de la Comisión Municipal de 1884 y cuentas trimestrales elevadas al Ministro de Gobierno.",
+"Fiestas del Patrono, alarma por fiebre amarilla, visita del Arzobispo Aneiros que la corporación no pudo recibir (noviembre de 1883), Semana Santa de 1884 y la comisión para una banda de música.",
+"Órdenes a los alcaldes de cuartel, al inspector y a la policía; entre ellas, la prohibición de bailes en los velorios de párvulos (febrero de 1884)."
 ]
 },
 {
@@ -2228,8 +2228,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 19,
+"estado": "transcripta"
 },
 {
 "id": "093724",
@@ -2238,8 +2238,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 20,
+"estado": "transcripta"
 },
 {
 "id": "093731",
@@ -2248,8 +2248,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 21,
+"estado": "transcripta"
 },
 {
 "id": "093737",
@@ -2258,8 +2258,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 22,
+"estado": "transcripta"
 },
 {
 "id": "093743",
@@ -2268,8 +2268,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 23,
+"estado": "transcripta"
 },
 {
 "id": "093750",
@@ -2278,8 +2278,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 24,
+"estado": "transcripta"
 },
 {
 "id": "093756",
@@ -2288,8 +2288,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 25,
+"estado": "transcripta"
 },
 {
 "id": "093803",
@@ -2298,8 +2298,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 26,
+"estado": "transcripta"
 },
 {
 "id": "093809",
@@ -2308,8 +2308,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 27,
+"estado": "transcripta"
 },
 {
 "id": "093818",
@@ -2318,8 +2318,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 28,
+"estado": "transcripta"
 },
 {
 "id": "093824",
@@ -2328,8 +2328,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 29,
+"estado": "transcripta"
 },
 {
 "id": "093831",
@@ -2338,8 +2338,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 30,
+"estado": "transcripta"
 },
 {
 "id": "093837",
@@ -2348,8 +2348,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 31,
+"estado": "transcripta"
 },
 {
 "id": "093843",
@@ -2358,8 +2358,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 32,
+"estado": "transcripta"
 },
 {
 "id": "093850",
@@ -2368,8 +2368,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 33,
+"estado": "transcripta"
 },
 {
 "id": "093856",
@@ -2378,8 +2378,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 34,
+"estado": "transcripta"
 },
 {
 "id": "093903",
@@ -2388,8 +2388,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 35,
+"estado": "parcial"
 },
 {
 "id": "093910",
