@@ -1,14 +1,15 @@
 {
 "estado": {
 "ic": {
-"fecha": "2026-12-19T12:28",
+"fecha": "2026-12-19T22:25",
 "ok": true,
 "sumadas": 0
 },
 "ng": {
-"fecha": "2026-12-19T12:28",
-"ok": true,
-"sumadas": 0
+"fecha": "2026-12-19T22:25",
+"ok": false,
+"sumadas": 0,
+"error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
 }
 },
 "notas": [
