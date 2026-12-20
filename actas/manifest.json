@@ -45,13 +45,13 @@
 "pie": "Primera hoja: nota del 26 de julio de 1883 al Directorio del Ferrocarril del Oeste.",
 "temas_fuente": "mixta",
 "temas": [
-"El ramal del Ferrocarril del Oeste desde Azcuénaga y el terreno donado para la casa de Telégrafo: donaciones de vecinos, negativa de cuatro propietarios, compromiso municipal de pagar la expropiación y discusión entre trocha ancha y Decauville; pedido a la Legislatura para que la vía entre al pueblo por una calle (diciembre de 1883).",
-"Reclamos y cobro del 10 % de la Contribución Directa y las Patentes, con apoderados en la Capital (Matías Cardoso; desde mayo de 1884, Exequiel P. Avila), y la prórroga pedida para la Ley de Impuestos Municipales de 1884.",
-"Choque con la Dirección General de Escuelas por el 15 % de las rentas destinado a la educación, y depósitos trimestrales en el Banco de la Provincia en Mercedes (1883-1884).",
-"Planos de campos cercados remitidos al Departamento de Ingenieros, la portada que se intima abrir a Pedro Kenny y la comisión de vecinos para examinar el campo de José Alfonsin.",
+"El ramal del Ferrocarril del Oeste desde Azcuénaga y el terreno donado para la casa de Telégrafo: donaciones de vecinos, negativa de cuatro propietarios, compromiso municipal de pagar la expropiación y discusión entre trocha ancha y Decauville; pedido a la Legislatura para que la vía entre al pueblo por una calle (diciembre de 1883); estado de los terrenos escriturados y expropiación de las cuadras de Lorenzo M. Torres (junio de 1884), la promesa verbal del gobernador Dardo Rocha y el nuevo estudio del ingeniero Revora, que lleva la estación a otro punto (setiembre de 1884).",
+"Reclamos y cobro del 10 % de la Contribución Directa y las Patentes, con apoderados en la Capital (Matías Cardoso; desde mayo de 1884, Exequiel P. Avila), reclamado al Ministro de Hacienda porque sin él no se pagan ni los sueldos; la prórroga pedida para la Ley de Impuestos Municipales de 1884 y el descuento de cinco mil pesos en el Banco de la Provincia para comprar los terrenos del ferrocarril, caminos y edificios (junio de 1884).",
+"Choque con la Dirección General de Escuelas por el 15 % de las rentas destinado a la educación, y depósitos trimestrales en la sucursal del Banco de la Provincia (1883-1884); movimiento de la Caja Municipal elevado al Ministro de Gobierno.",
+"Planos de campos cercados remitidos al Departamento de Ingenieros, la portada que se intima abrir a Pedro Kenny, la comisión de vecinos para examinar el campo de José Alfonsin, la tranquera de María Maldonado en el camino a Exaltación de la Cruz y el camino general a las Provincias cortado por una laguna (1884).",
 "Elecciones de electores de Gobernador (diciembre de 1883) y sorteo de mesas receptoras; instalación de la Comisión Municipal de 1884 y cuentas trimestrales elevadas al Ministro de Gobierno.",
-"Fiestas del Patrono, alarma por fiebre amarilla, visita del Arzobispo Aneiros que la corporación no pudo recibir (noviembre de 1883), Semana Santa de 1884 y la comisión para una banda de música.",
-"Órdenes a los alcaldes de cuartel, al inspector y a la policía; entre ellas, la prohibición de bailes en los velorios de párvulos (febrero de 1884)."
+"Fiestas del Patrono, alarma por fiebre amarilla, visita del Arzobispo Aneiros que la corporación no pudo recibir (noviembre de 1883), Semana Santa de 1884 y la comisión para una banda de música; en noviembre de 1884, la suscripción vecinal por cuarteles para la fiesta de San Andrés, el bazar negado a las señoras del Templo para no competir con el de la Sociedad Musical Progreso de Giles, las sillas prestadas al Cura Generoso Blanco y veinte pesos oro para la fiesta religiosa.",
+"Órdenes a los alcaldes de cuartel, al inspector y a la policía; entre ellas, la prohibición de bailes en los velorios de párvulos (febrero de 1884). Notas de la Defensoría de Menores sobre niños colocados en casas ajenas y una huérfana embarazada remitida al Defensor General (1884), y la denuncia del Médico de Policía contra el farmacéutico ausente, elevada al Consejo de Higiene."
 ]
 },
 {
@@ -2389,7 +2389,7 @@
 "libro": "copiador",
 "tipo": "foja",
 "foja": 35,
-"estado": "parcial"
+"estado": "transcripta"
 },
 {
 "id": "093910",
@@ -2398,8 +2398,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 36,
+"estado": "transcripta"
 },
 {
 "id": "093916",
@@ -2408,8 +2408,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 37,
+"estado": "transcripta"
 },
 {
 "id": "093925",
@@ -2418,8 +2418,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 38,
+"estado": "transcripta"
 },
 {
 "id": "093931",
@@ -2428,8 +2428,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 39,
+"estado": "transcripta"
 },
 {
 "id": "093937",
@@ -2438,8 +2438,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 40,
+"estado": "transcripta"
 },
 {
 "id": "093943",
@@ -2448,8 +2448,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 41,
+"estado": "transcripta"
 },
 {
 "id": "093950",
@@ -2458,8 +2458,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 42,
+"estado": "transcripta"
 },
 {
 "id": "093956",
@@ -2468,8 +2468,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 43,
+"estado": "transcripta"
 },
 {
 "id": "094002",
@@ -2478,8 +2478,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 44,
+"estado": "transcripta"
 },
 {
 "id": "094008",
@@ -2488,8 +2488,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 45,
+"estado": "transcripta"
 },
 {
 "id": "094014",
@@ -2498,8 +2498,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 46,
+"estado": "transcripta"
 },
 {
 "id": "094020",
@@ -2508,8 +2508,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 47,
+"estado": "transcripta"
 },
 {
 "id": "094027",
@@ -2518,8 +2518,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 48,
+"estado": "transcripta"
 },
 {
 "id": "094033",
@@ -2528,8 +2528,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 49,
+"estado": "transcripta"
 },
 {
 "id": "094039",
@@ -2538,8 +2538,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 50,
+"estado": "transcripta"
 },
 {
 "id": "094045",
@@ -2548,8 +2548,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 51,
+"estado": "parcial"
 },
 {
 "id": "094051",

@@ -15004,5 +15004,1285 @@
     ]
    }
   ]
+ },
+ {
+  "id": "1884-06-04",
+  "libro": "copiador",
+  "titulo": "Nota de la Defensoría al Procurador Municipal de San Antonio de Areco: el menor Luis Nasso, 4 de junio de 1884",
+  "fecha": "4 de junio de 1884",
+  "anio": 1884,
+  "clase": "Correspondencia oficial",
+  "autoridad": "Juan Silva",
+  "asistentes": "Firma: Juan Silva.",
+  "reemplaza": null,
+  "completa": true,
+  "regesto": "A solicitud de Angela P. de Nasso se pide al Procurador Municipal del Partido de San Antonio de Areco que haga saber a Domingo Raccio (lectura dudosa), vecino de ese partido, que debe atender al menor Luis Nasso que tiene en su poder y no entregarlo a nadie sin permiso de la Defensoría, medida tomada por la separación en que viven los esposos Nasso. Se ofrece reciprocidad en casos análogos.",
+  "critica": "<p>La Defensoría actúa a pedido de una madre separada y fija dónde queda el hijo: con un vecino de otro partido, que no debe entregarlo sin permiso. La tutela de los menores se resuelve entre autoridades locales de pueblos vecinos.</p><p>La nota deja ver la familia de campaña fuera de la escena oficial: una separación conyugal, un niño confiado a un tercero y la intervención pública para evitar que el padre o la madre lo retire por su cuenta.</p><p class=\"contra\">El documento no dice quién tenía derecho al niño ni por qué estaba con Raccio. La medida pudo proteger a la madre tanto como al menor; la nota sola no permite saberlo.</p>",
+  "tramos": [
+   {
+    "foto": "093903",
+    "foja": 35,
+    "y0": 0.25,
+    "y1": 0.61,
+    "margen": [
+     "Junio 4"
+    ],
+    "lineas": [
+     "Al Señor Procurador Municipal del",
+     "Partido de San Antonio de Areco.—",
+     "A solicitud de Doña Angela P. de Nasso",
+     "se dirije á Vd el presente, para que haga",
+     "saber á Dn Domingo ⟦Raccio|¿Rascio?⟧ vecino de ese",
+     "Partido, que el menor Luis Nasso que tiene",
+     "en su poder debe atenderlo y no entregar-",
+     "lo á ninguna persona sin permiso de",
+     "esta Defensoria.— Esta medida es tomada",
+     "en virtud de la separacion en que viven",
+     "los esposos Nasso.— Ofreciéndole á Vd",
+     "reciprocidad en casos análogos lo",
+     "saludo á Vd atentte",
+     "Juan Silva"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1884-06-06",
+  "libro": "copiador",
+  "titulo": "Nota al Departamento de Ingenieros: copias de dos campos que se cercarán con permiso municipal, 6 de junio de 1884",
+  "fecha": "6 de junio de 1884",
+  "anio": 1884,
+  "clase": "Correspondencia oficial",
+  "autoridad": "Pres. Pedro S. Lorea",
+  "asistentes": "Firman: Pedro S. Lorea, presidente; Cornelio Gamel, secretario.",
+  "reemplaza": null,
+  "completa": true,
+  "regesto": "Se remiten al Presidente del Departamento de Ingenieros de la Provincia dos copias de planos de campos del partido que serán cercados con el permiso otorgado por la Municipalidad en la sesión del 1 de junio, pertenecientes a Manuel Leal (lectura dudosa) y a Antonio y Nicolás Garibotte.",
+  "critica": "<p>Cada permiso de cerco termina en un plano que viaja al Departamento de Ingenieros: la Provincia registra cómo se cierra la campaña. El alambrado de los campos, que transforma el paisaje y los caminos, se tramita como un expediente técnico.</p><p>Los nombres muestran a propietarios de distinto origen cercando en el partido; el cerco consolida la propiedad y desplaza los usos comunes de la tierra abierta.</p><p class=\"contra\">El envío de planos también permitía al Estado controlar que los cercos respetaran caminos y aberturas, en favor de los vecinos. La nota no informa sobre conflictos.</p>",
+  "tramos": [
+   {
+    "foto": "093903",
+    "foja": 35,
+    "y0": 0.63,
+    "y1": 0.96,
+    "margen": [
+     "Junio 6"
+    ],
+    "lineas": [
+     "Al Señor Presidente de [tachado: la Municipa]",
+     "Departamento de Ingenieros de la Provincia",
+     "Tengo el honor de remitir á ese Departa-",
+     "mento, dos cópias de campos ubicados en este",
+     "Partido, y que serán cercados con permiso",
+     "que ha otorgado ésta Municipalidad, en",
+     "sesion de fecha 1º del mes actual, los",
+     "mismos que pertenecen á Dn Manuel",
+     "⟦Lean|¿Leal?⟧ y Dn Antonio y Nicolás Ga-",
+     "ribotte",
+     "Saludo á Vd atentte",
+     "Pedro S. Lorea",
+     "Cornelio Gamel",
+     "Secrº"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1884-06-30",
+  "libro": "copiador",
+  "titulo": "Nota al Presidente del Directorio del Ferro Carril del Oeste: estado de los terrenos para el ramal de Azcuénaga, 30 de junio de 1884",
+  "fecha": "30 de junio de 1884",
+  "anio": 1884,
+  "clase": "Correspondencia oficial",
+  "autoridad": "Pres. Pedro S. Lorea",
+  "asistentes": "Firman: Pedro S. Lorea, presidente; Cornelio Gamel, secretario.",
+  "reemplaza": "ACTA-047",
+  "completa": true,
+  "regesto": "Reunida en sesión especial, la Municipalidad contesta la nota del Directorio del 28 de junio sobre el estado de la adquisición de terrenos para el ramal entre la Estación Azcuénaga y el pueblo. Según el estudio del ingeniero Felipe S. de Arana, obtuvo las cuatro manzanas para estación y el terreno de la vía, salvo dos cuadras y media de Lorenzo M. Torres, cuyo valor y gastos de expropiación se obliga a pagar. Están escrituradas a favor del Directorio las cuatro manzanas y parte de la vía; no se siguió escriturando el resto por pedido del Directorio del 2 de noviembre de 1883. La corporación promete terminar pronto la escrituración y pagar los gastos hasta entregar los terrenos en propiedad, y expresa el deseo del vecindario de que la línea se construya pronto.",
+  "critica": "<p>Para tener ferrocarril, el municipio compra, escritura y entrega tierra a una empresa, y paga la expropiación del vecino que no cede. La corporación se convierte en gestora de los intereses de la línea ante sus propios vecinos.</p><p>El Directorio pide cuentas y suspende escrituraciones según su conveniencia; la Municipalidad responde «gustosa». La relación es desigual: el pueblo pone la tierra y espera los «inmensos beneficios» prometidos.</p><p class=\"contra\">La nota habla en nombre del vecindario, que desea la línea. Puede leerse como una apuesta compartida por el pueblo y no como una imposición. El documento no informa cuánto costaba la expropiación de Torres.</p>",
+  "tramos": [
+   {
+    "foto": "093910",
+    "foja": 36,
+    "y0": 0.03,
+    "y1": 1.0,
+    "margen": [
+     "Junio 30"
+    ],
+    "lineas": [
+     "Al Señor Presidente del Directorio",
+     "del F. C. del Oeste.—",
+     "Reunida en sesion especial en este mo-",
+     "mento la Municipalidad que presido, ha",
+     "tomado en consideracion la nota de ese Di-",
+     "rectorio fecha veinte y ocho del presente,",
+     "en la que solicita conocer en que estado",
+     "se halla la adquisicion de los terrenos ne-",
+     "cesarios para el ramal entre la \"Estacion",
+     "Azcuénaga y este Pueblo\", y me encarga mani-",
+     "festar que segun el estudio practicado por",
+     "el Ingeniero Dn Felipe S. de Arana, la Mu-",
+     "nicipalidad consiguió los terrenos necesa-",
+     "rios, es decir, cuatro manzanas para estacion",
+     "y el terreno que ocupará la via, con escep-",
+     "cion de dos y media cuadra que ésta to-",
+     "mará en toda su estension pertenecientes",
+     "á Dn Lorenzo M. Torres, y por las que ésta",
+     "Municipalidad se obliga á pagar en opor-",
+     "tunidad lo que ellas resulten valer, y los",
+     "gastos que se originen á fin de obtener su",
+     "espropiacion.— De los terrenos mas antes",
+     "espresados se encuentran escriturados á fa-",
+     "vor del [tachado: ⟦Dn Benito N en|palabras tachadas, lectura dudosa⟧] Directorio, las",
+     "cuatro manzanas para estacion, y parte",
+     "de los que ocupará la via: no se ha [tachado: ⟦escritura|palabra tachada⟧]",
+     "continuado escriturando los demas obte-",
+     "nidos en virtud de la nota de ese Direc-",
+     "torio fecha 2 de Noviembre de 1883 en la",
+     "que así lo solicitaba.—",
+     "Esta corporacion consecuente con lo",
+     "mas antes acordado, me encarga tam-",
+     "bien participar al Señor Presidente y Se-",
+     "ñores Directores, que terminará gustosa",
+     "y en breve con la escrituracion de los de-",
+     "mas terrenos y pagará los gastos has-"
+    ]
+   },
+   {
+    "foto": "093916",
+    "foja": 37,
+    "y0": 0.0,
+    "y1": 0.3,
+    "margen": [],
+    "lineas": [
+     "ta entregarlos en propiedad al Di-",
+     "rectorio, pero desea tambien y así lo",
+     "desea el vecindario la pronta construc-",
+     "cion de la linea acordada la que vendrá",
+     "á proporcionar inmensos beneficios.—",
+     "Dejándo asi contestada, me es honroso",
+     "saludar al Señor Presidente.— á",
+     "quien Dios gue.",
+     "Pedro S. Lorea",
+     "Cornelio Gamel"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1884-06-30-b",
+  "libro": "copiador",
+  "titulo": "Nota al Ministro de Gobierno: autorización para descontar cinco mil pesos en el Banco de la Provincia, 30 de junio de 1884",
+  "fecha": "30 de junio de 1884",
+  "anio": 1884,
+  "clase": "Correspondencia oficial",
+  "autoridad": "Pres. Pedro S. Lorea",
+  "asistentes": "Firman: P. S. Lorea, presidente; C. Gamel, secretario.",
+  "reemplaza": null,
+  "completa": true,
+  "regesto": "Por resolución de la sesión de ese día se pide al Ministro de Gobierno, doctor Nicolás Achával, y por su intermedio al Poder Ejecutivo, autorización para obtener en descuento del Banco de la Provincia cinco mil pesos m/n al interés corriente y cinco por ciento de amortización, afectando las rentas anuales de la Municipalidad y la partida de obras públicas del presupuesto. Con esos fondos se comprarían los terrenos para la línea del ferrocarril proyectada al pueblo, se compondrían los caminos municipales y se refaccionarían los edificios públicos.",
+  "critica": "<p>El ferrocarril se paga con deuda: el municipio pide un préstamo al Banco de la Provincia y compromete sus rentas para comprar la tierra de la línea. Para endeudarse necesita además la autorización del Poder Ejecutivo.</p><p>Caminos y edificios públicos quedan en la misma partida que los terrenos del riel. La obra local se ata al crédito del banco oficial, en los años en que la Provincia y la Nación se endeudaban para tender vías.</p><p class=\"contra\">El préstamo era una forma razonable de financiar obras que la renta corriente no alcanzaba. El documento no dice si se otorgó; otras actas indican que la cifra se rebajó después.</p>",
+  "tramos": [
+   {
+    "foto": "093916",
+    "foja": 37,
+    "y0": 0.32,
+    "y1": 0.84,
+    "margen": [
+     "Junio 30"
+    ],
+    "lineas": [
+     "Al Señor Ministro de Gobierno de la",
+     "Provincia Doctor Dn Nicolás Achával.—",
+     "La Municipalidad que presido en sesion de",
+     "ésta fecha me encarga dirijirme á Vs, y por",
+     "su intermedio al P. E. solicitando autorizacion para",
+     "obtener en descuento del Banco de la Provincia",
+     "la cantidad de cinco mil pesos m/n con el in-",
+     "terés corriente y el cinco por ciento de amortiza-",
+     "cion,— afectando para ello las rentas anuales de",
+     "la misma que ascienden á la suma de ⟦nue|así al final del renglón; ¿nueve?⟧",
+     "mil nacionales proximamente, y disponer para",
+     "la amortizacion de la partida de obras públicas",
+     "que destina el presupuesto.— Con estos fondos",
+     "se propone la Municipalidad comprar los ter-",
+     "renos para la linea del F. C. que se proyecta á",
+     "este pueblo, compostura de caminos Municipales",
+     "y refaccion de los edificios publicos,— Confia la",
+     "Municipalidad que el P. E. interpretando los pro-",
+     "pósitos de ésta Comision concederá lo solicitado.",
+     "Saluda á Vs atentte",
+     "C. Gamel Secretario",
+     "P. S. Lorea"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1884-07-07",
+  "libro": "copiador",
+  "titulo": "Nota al Presidente del Directorio del Ferro Carril del Oeste: el paso de la vía por una calle, 7 de julio de 1884",
+  "fecha": "7 de julio de 1884",
+  "anio": 1884,
+  "clase": "Correspondencia oficial",
+  "autoridad": "Pres. Pedro S. Lorea",
+  "asistentes": "Firman: P. S. Lorea, presidente; C. Gamel, secretario.",
+  "reemplaza": null,
+  "completa": true,
+  "regesto": "Se completa la nota del 30 de junio al Directorio del Ferro Carril del Oeste: según los estudios del agrimensor Arana, la vía cruza una de las calles del pueblo, de las más solitarias. Ese inconveniente fue salvado por resolución del entonces Gobernador Dardo Rocha, que por medio del Ministro Vicente Villamayor ordenó al Presidente del Directorio construir la vía según ese estudio aunque pasara por una calle, por estar muy despoblada y porque los linderos podían dejar el ancho necesario al edificar. Todo fue verbal; se recuerda que el Presidente manifestó que, concluido el ferrocarril al Saladillo, se construiría esta vía.",
+  "critica": "<p>La nota apela a una promesa verbal del Gobernador Dardo Rocha y del presidente del Directorio: la suerte del ramal depende de la palabra de los hombres del gobierno provincial y de la empresa, no de un derecho del pueblo.</p><p>La línea a Giles espera detrás de otra, la del Saladillo. Las prioridades de la red se fijan lejos, y el municipio sólo puede recordar lo prometido.</p><p class=\"contra\">El recurso a la memoria del Presidente puede leerse como una muestra de la capacidad de gestión local: la corporación conoce a los interlocutores y los compromete. El documento no informa la respuesta.</p>",
+  "tramos": [
+   {
+    "foto": "093916",
+    "foja": 37,
+    "y0": 0.86,
+    "y1": 1.0,
+    "margen": [
+     "Julio 7"
+    ],
+    "lineas": [
+     "Al Señor Presidente del Directorio del",
+     "F. C. del O.",
+     "En mi ultima de fecha 30 de Junio, ob-"
+    ]
+   },
+   {
+    "foto": "093925",
+    "foja": 38,
+    "y0": 0.0,
+    "y1": 0.63,
+    "margen": [],
+    "lineas": [
+     "miti un dato que creo oportuno hacer pre-",
+     "sente al H. Directorio, y es el siguiente, segun los",
+     "estudios practicados por el Agrimensor Señor",
+     "Arana la via cruza por una de las calles de este",
+     "Pueblo aunque es una de las mas solitarias",
+     "se chocaba con ese inconveniente; pero este",
+     "inconveniente fué salvado por resolucion del",
+     "Señor Gobernador en aquella época Doctor Dn",
+     "Dardo Rocha, que por intermedio del Señor Mi-",
+     "nistro Doctor Dn Vicente Villamayor ordenó al",
+     "Señor Presidente que tengo el honor de dirijirme,",
+     "que procediese á la construccion de esta via se-",
+     "gun el estudio hecho, aunque pasase por una",
+     "calle, en virtud de ser ésta sumamente despobla-",
+     "da y que los propietarios linderos á ella podian",
+     "cuando edificasen dejar el ancho necesario pa-",
+     "ra la via; todo esto fué verbal y creo que el",
+     "Señor Presidente recordará, que me manifestó",
+     "que esto era cierto, y que inmediatamente de",
+     "concluir el F. C. al Saladillo se procederia á la",
+     "construccion de ésta via, por cuya razon creo no",
+     "habrá inconveniente para su construccion segun",
+     "aquel estudio.— Saluda á Vd atentte",
+     "C. Gamel",
+     "Secrº",
+     "P. S. Lorea"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1884-07-11",
+  "libro": "copiador",
+  "titulo": "Nota de la Defensoría al Defensor General de Menores: consulta sobre la menor Juana Smith, 11 de julio de 1884",
+  "fecha": "11 de julio de 1884",
+  "anio": 1884,
+  "clase": "Correspondencia oficial",
+  "autoridad": "Juan Silva",
+  "asistentes": "Firma: Juan Silva.",
+  "reemplaza": null,
+  "completa": true,
+  "regesto": "Se consulta al Defensor General de Menores de la Provincia sobre el caso de la menor Juana Smith, huérfana de madre y separada de su padre por estar éste en la cárcel, que colocada en una casa de familia quedó embarazada; ni las personas que la tienen ni otras quieren admitirla en su casa. Se pide que el Defensor indique la línea de conducta a seguir con la brevedad que el caso requiere.",
+  "critica": "<p>La Defensoría local no tiene a dónde llevar a una menor sin familia y debe consultar a la autoridad provincial. La tutela de los menores pobres, antes resuelta entre vecinos y parroquia, se vuelve un expediente que espera instrucciones de la Capital.</p><p>La «colocacion» de una huérfana en casa ajena, bajo la «vigilancia de sus patrones», muestra a la niña como sirvienta más que como pupila; cuando queda embarazada, la casa la rechaza y nadie la recibe.</p><p class=\"contra\">El texto culpa a la menor de «dejarse seducir» y calla sobre el hombre y sobre la responsabilidad de los patrones. Más que una ruptura con un orden anterior, puede leerse como la continuidad de una moral que dejaba solas a estas jóvenes. El documento no informa la respuesta.</p>",
+  "tramos": [
+   {
+    "foto": "093925",
+    "foja": 38,
+    "y0": 0.69,
+    "y1": 1.0,
+    "margen": [
+     "Julio 11."
+    ],
+    "lineas": [
+     "Al Sr Defensor General",
+     "de Menores de la Provincia",
+     "Me permito molestar",
+     "la atencion del Sr Defensor",
+     "á efecto de conocer su",
+     "ilustrada opinion á cer-",
+     "ca del caso siguiente.",
+     "La menor Juana Smith",
+     "huerfana de madre y separa-",
+     "da del padre por encon-",
+     "trase este en la Carcel"
+    ]
+   },
+   {
+    "foto": "093931",
+    "foja": 39,
+    "y0": 0.0,
+    "y1": 0.49,
+    "margen": [],
+    "lineas": [
+     "existe colocada en una",
+     "casa de familia, donde bur-",
+     "lando la vijilancia de sus",
+     "patrones, se ha dejado sedu-",
+     "cir, dando por resultado en-",
+     "contrarse hoy en cinta",
+     "En este estado, ni las per-",
+     "sonas que le tienen, ni otras",
+     "le quieren admitir en su",
+     "casa.",
+     "Espero que el Sr Defensor",
+     "se digne trazarme la linea",
+     "de conducta que debo obser-",
+     "var en este caso, con la",
+     "brevedad que el mismo re-",
+     "quiere.",
+     "Saludo á Vd atentamente",
+     "Juan Silva"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1884-07-30",
+  "libro": "copiador",
+  "titulo": "Nota al Alcalde del Cuartel 2º Cecilio Rodriguez: compostura del camino a Exaltación de la Cruz en la tranquera de María Maldonado, 30 de julio de 1884",
+  "fecha": "30 de julio de 1884",
+  "anio": 1884,
+  "clase": "Correspondencia oficial",
+  "autoridad": "Pres. Pedro S. Lorea",
+  "asistentes": "Firman: Pedro S. Lorea, presidente; Cornelio Gamel, secretario.",
+  "reemplaza": "ACTA-049",
+  "completa": true,
+  "regesto": "Por el mal estado del camino del pueblo a Exaltación de la Cruz donde hay una tranquera en el campo de María Maldonado, se ordena al Alcalde del Cuartel 2º, Cecilio Rodriguez, que intime al encargado del campo a componer en tres días el camino en la tranquera de la parte Norte o, en su defecto, a mudarla hacia el Este para facilitar el tránsito. Si no cumple, el alcalde dará cuenta para aplicar la pena de la Ley de Cercas, y devolverá la nota cumplida la diligencia.",
+  "critica": "<p>El alcalde de cuartel, vecino con funciones de autoridad, es el brazo de la Municipalidad en la campaña: intima, vigila y da cuenta. El tránsito de los «viajeros» depende de que el dueño del campo arregle el paso por su tranquera.</p><p>La Ley de Cercas otorga a la corporación un instrumento de sanción sobre los propietarios que cierran o descuidan los caminos. El cerco privado y el camino público conviven en tensión permanente.</p><p class=\"contra\">El plazo de tres días y la alternativa de mudar la tranquera muestran una autoridad que negocia más que castiga. El documento no dice si la intimación se cumplió.</p>",
+  "tramos": [
+   {
+    "foto": "093931",
+    "foja": 39,
+    "y0": 0.51,
+    "y1": 1.0,
+    "margen": [
+     "Julio 30."
+    ],
+    "lineas": [
+     "Al Alcalde del Cuartel 2º Don",
+     "Cecilio Rodriguez",
+     "La Municipalidad que",
+     "presido, atendiendo el mal",
+     "estado en que se encuentra",
+     "el camino que conduce de",
+     "este pueblo á la Exaltacion de",
+     "la Cruz, en la parte que exis-",
+     "te una tranquera en el campo",
+     "de Dª Maria Maldonado, se ha",
+     "dispuesto dirijir á Vd el pre-",
+     "sente á efecto de que intime",
+     "al encargado del referido campo",
+     "que en el termino de tres",
+     "dias proceda á componer",
+     "ese camino en la tranquera",
+     "que existe en la parte Norte",
+     "ó en defecto de compos-"
+    ]
+   },
+   {
+    "foto": "093937",
+    "foja": 40,
+    "y0": 0.0,
+    "y1": 0.42,
+    "margen": [],
+    "lineas": [
+     "tura, mude la tranquera hacia",
+     "el Este, á fin de facilitar el",
+     "transito á los viajeros.",
+     "En caso de no dar cumpli-",
+     "miento á esta disposicion en",
+     "el termino acordado, dará Vd",
+     "cuenta al infrascrito para",
+     "aplicarle la pena que en",
+     "estos casos debe aplicarse se-",
+     "gun la Ley de Cercas.",
+     "Una vez cumplida esta",
+     "diligencia lo debolverá",
+     "Dios gue á Vd.",
+     "Pedro S. Lorea",
+     "Cornelio Gamel",
+     "Secrº"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1884-08-01",
+  "libro": "copiador",
+  "titulo": "Nota de la Defensoría al Defensor General de Menores: remisión de la menor Juana Smith, 1 de agosto de 1884",
+  "fecha": "1 de agosto de 1884",
+  "anio": 1884,
+  "clase": "Correspondencia oficial",
+  "autoridad": "Juan Silva",
+  "asistentes": "Firma: Juan Silva.",
+  "reemplaza": null,
+  "completa": true,
+  "regesto": "Conforme a lo dispuesto por el Defensor General de Menores en su nota del 29 de julio, se le remite a la menor Juana Smith, con la ropa de su uso, acompañada por Raymunda Laprida (lectura dudosa).",
+  "critica": "<p>El caso de la menor se resuelve con su traslado a la Capital provincial: la comunidad local no la retiene y la autoridad central dispone de ella. La tutela pasa del vecindario a la Defensoría General.</p><p>La nota es mínima —la menor, su ropa y una acompañante—, y en esa brevedad se ve el lugar que ocupaban estas jóvenes pobres en la administración: un traslado de expediente.</p><p class=\"contra\">El envío pudo ser la única protección posible para una menor rechazada por todos en el pueblo. El documento no dice adónde fue ni qué destino tuvo.</p>",
+  "tramos": [
+   {
+    "foto": "093937",
+    "foja": 40,
+    "y0": 0.45,
+    "y1": 0.8,
+    "margen": [
+     "Agosto 1º"
+    ],
+    "lineas": [
+     "Al Señor Defensor General",
+     "de Menores de la Provincia",
+     "De conformidad",
+     "con lo dispuesto por el Sr",
+     "Defensor en su nota",
+     "fecha 29 de Julio ppdo y",
+     "acompañada de Dª ⟦Raymun-|lectura dudosa del nombre⟧",
+     "da ⟦Laprida|¿Lapuente?⟧ remito á esa",
+     "Defensoria á la menor",
+     "Juana Smith con la ropa",
+     "de su uso.",
+     "Saludo al Sr Defensor Atentate",
+     "Juan Silva"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1884-08-27-b",
+  "libro": "copiador",
+  "titulo": "Nota al Presidente del Consejo de Higiene Pública: denuncia del Médico de Policía contra el farmacéutico Luis Robert, 27 de agosto de 1884",
+  "fecha": "27 de agosto de 1884",
+  "anio": 1884,
+  "clase": "Correspondencia oficial",
+  "autoridad": "Pres. Pedro S. Lorea",
+  "asistentes": "Firman: Pedro S. Lorea, presidente; Cornelio Gamel, secretario.",
+  "reemplaza": null,
+  "completa": true,
+  "regesto": "Se transcribe al Presidente del Consejo de Higiene Pública de la Provincia la nota del Médico de Policía José Mª Carrera, recibida en sesión de ese día, que denuncia al farmacéutico Luis Robert por faltar al artículo 18 de la ley de la materia, que obliga a los farmacéuticos a dirigir personalmente su establecimiento y vigilar el despacho de medicamentos y recetas, pues de los treinta días del mes apenas permanece tres en el pueblo; el médico considera ese proceder atentatorio contra la vida de los vecinos. La Municipalidad, que considera su deber velar por la higiene, eleva el informe para conocer el modo de proceder.",
+  "critica": "<p>La salud del pueblo se discute en términos de ley provincial y de control profesional: el médico denuncia, la Municipalidad eleva y el Consejo de Higiene decide. La corporación local no tiene facultad para sancionar a la botica y espera instrucciones.</p><p>El farmacéutico que vive la mayor parte del mes fuera del pueblo revela la escasez de profesionales en la campaña; el saber médico se instala como autoridad nueva sobre la vida cotidiana de los vecinos.</p><p class=\"contra\">La denuncia también puede leerse como un conflicto entre dos profesionales del pueblo. El documento sólo trae la versión del médico y no informa qué resolvió el Consejo.</p>",
+  "tramos": [
+   {
+    "foto": "093937",
+    "foja": 40,
+    "y0": 0.82,
+    "y1": 1.0,
+    "margen": [
+     "Agosto 27",
+     "\""
+    ],
+    "lineas": [
+     "Al Señor Presidente del Consejo de Hi-",
+     "giene Pública de la Provincia",
+     "La Municipalidad que presido en se-",
+     "sion de ésta fecha ha recibido la nota",
+     "que me permito transcribir, cuyo te-",
+     "nor literal dice así: Giles Agosto 27 de"
+    ]
+   },
+   {
+    "foto": "093943",
+    "foja": 41,
+    "y0": 0.0,
+    "y1": 0.93,
+    "margen": [],
+    "lineas": [
+     "1884 = Al Señor Presidente de la Muni-",
+     "cipalidad Dn Pedro S. Lorea.— Siendo de",
+     "mi deber como Médico de Policia dar cuen-",
+     "ta á esa H. Corporacion de todos aquellos asun-",
+     "tos que [tachado: ⟦ha|letras tachadas⟧] la higiene hacen referencia, ven-",
+     "go á denunciar ante esa Corporacion al Far-",
+     "macéutico Dn Luis Robert, quien faltan-",
+     "do abiertamente á lo dispuesto en Artº 18",
+     "de la Ley de la materia que dice así.— Los",
+     "farmacéuticos éstan obligados á dirijir per-",
+     "sonalmente su establecimiento y á vigilar",
+     "el despacho de los medicamentos y las recetas;",
+     "pues como consta á esa Municipalidad ápe-",
+     "nas de los 30 dias que tiene el mes perma-",
+     "nece tres en este Pueblo.— No se escapará",
+     "al recto criterio de los Señores Consejales que",
+     "este proceder del Señor Robert es atentato-",
+     "rio contra la vida de los vecinos, quiénes",
+     "en sus enfermedades no pueden tener ga-",
+     "rantia alguna de que las prescripciones",
+     "médicas sean bien despachadas.— Por tanto",
+     "siendo el deber principal de toda Muni-",
+     "cipalidad atender preferentemente á la",
+     "salud del Municipio espero elevarán la que-",
+     "ja necesaria á quien corresponda.— Dios",
+     "gue al Señor Presidente.— José Mª Carrera.—",
+     "La Municipalidad considera de su deber",
+     "velar por la higiene en ésta localidad;",
+     "por lo cual ha resuelto elevar á conoci-",
+     "miento de ese Tribunal el informe",
+     "del Médico de Policia, á efecto de cono-",
+     "cer el modo de proceder en este",
+     "caso.—",
+     "Saluda á Vd atentte",
+     "Pedro S. Lorea",
+     "Cornelio Gamel",
+     "Secrº"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1884-09-03",
+  "libro": "copiador",
+  "titulo": "Nota al Presidente del Directorio del Ferro Carril del Oeste con el informe sobre el nuevo estudio de la vía férrea, 3 de setiembre de 1884",
+  "fecha": "3 de setiembre de 1884",
+  "anio": 1884,
+  "clase": "Correspondencia oficial",
+  "autoridad": "Pres. Pedro S. Lorea",
+  "asistentes": "Firman: Pedro S. Lorea, presidente; Cornelio Gamel, secretario.",
+  "reemplaza": "ACTA-051",
+  "completa": true,
+  "regesto": "Se devuelve al Presidente del Directorio del Ferro Carril del Oeste el expediente sobre construcción de una vía férrea al pueblo, con la vista que la Municipalidad expidió el 14 de agosto. En el informe se expone que el ingeniero J. Revora practicó el nuevo estudio ordenado por el Directorio el 18 de julio para un ferrocarril de vía normal desde la Estación Azcuénaga, que fija la estación en otro punto y evita pasar por una calle; la Municipalidad se obliga a entregar en propiedad los terrenos de estación y vía, pide la aprobación del estudio y la pronta construcción, y espera la resolución para escriturar los terrenos.",
+  "critica": "<p>El pueblo ofrece la tierra para que el riel llegue: la Municipalidad se obliga a entregar en propiedad los terrenos de vía y estación, y deja la decisión final al Directorio de la empresa. El trazado se discute en la Capital; la localidad sólo puede pedir «la pronta construccion».</p><p>El argumento es el de la producción: la necesidad de la vía crece «en razon del impulso que toma aqui la agricultura». El ramal es la salida de las cosechas hacia el puerto, y el municipio asume el costo de la tierra para no quedar al margen de esa red.</p><p class=\"contra\">El nuevo trazado resolvía un conflicto local —el paso por una calle— y la nota lo presenta como un logro acordado con el ingeniero. Puede leerse como una negociación en la que la corporación obtuvo algo. El documento no dice cuánto costaron los terrenos ni quién los cedía.</p>",
+  "tramos": [
+   {
+    "foto": "093950",
+    "foja": 42,
+    "y0": 0.05,
+    "y1": 1.0,
+    "margen": [
+     "Setiembre 3"
+    ],
+    "lineas": [
+     "Al Señor Presidente del Di-",
+     "rectorio del Ferro Carril del Oeste.",
+     "Tengo el honor de debol-",
+     "ver á Vd el espediente sobre",
+     "construccion de una via",
+     "ferrea á este pueblo, despues",
+     "de haberse espedido esta Mu-",
+     "nicipalidad á continuacion",
+     "de la vista conferida con",
+     "fecha catorce del mes de",
+     "Agosto ppdo. Saludo",
+     "al Sr Presidente atentate",
+     "Pedro S. Lorea",
+     "Cornelio Gamel",
+     "Secrº",
+     "Informe",
+     "Sr Presidente. El Ingeniero",
+     "Sr J. Revora de acuerdo con",
+     "esta Municipalidad ha",
+     "practicado el nuevo estudio",
+     "ordenado por el Directorio",
+     "en su resolucion de fecha",
+     "18 de Julio ppdo para el",
+     "establecimiento de un Ferro Ca-",
+     "rril de via normal de la",
+     "Estacion Azcuenaga á este",
+     "pueblo. Por Este nuevo",
+     "trazado se ha determina-",
+     "do que la estacion que-",
+     "de en otro punto distin-",
+     "to que al antes designado",
+     "desapareciendo por con-",
+     "siguiente las dificultades",
+     "que ofrecía de pasar por",
+     "una calle. Los terrenos que"
+    ]
+   },
+   {
+    "foto": "093956",
+    "foja": 43,
+    "y0": 0.0,
+    "y1": 0.64,
+    "margen": [],
+    "lineas": [
+     "la estacion y la via ocupe en",
+     "toda su estension, se obliga la",
+     "Municipalidad á entregarlos",
+     "en propiedad al Directorio.",
+     "Por tanto la Corporacion que",
+     "presido en sesion de esta",
+     "fecha, ha resuelto solicitar del",
+     "Directorio, la aprobacion del",
+     "estudio referido practicado",
+     "por el Sr Revora, y la pron-",
+     "ta construccion de esta",
+     "via cuya necesidad es sen-",
+     "tida cada vez mas, en",
+     "razon del impulso que",
+     "toma aqui la agricultura.",
+     "Espero que en breve se",
+     "hará conocer á esta Muni-",
+     "cipalidad la resolucion del",
+     "Directorio para proceder",
+     "en seguida á la escritu-",
+     "racion de los terrenos.",
+     "Pedro S. Lorea",
+     "Cornelio Gamel",
+     "Secrº"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1884-09-17",
+  "libro": "copiador",
+  "titulo": "Nota de la Defensoría al Procurador Municipal de Exaltación de la Cruz: entrega del menor Crisanto Balmaseda, 17 de setiembre de 1884",
+  "fecha": "17 de setiembre de 1884",
+  "anio": 1884,
+  "clase": "Correspondencia oficial",
+  "autoridad": "Juan Silva",
+  "asistentes": "Firma: Juan Silva.",
+  "reemplaza": null,
+  "completa": true,
+  "regesto": "Se comunica al Procurador Municipal del Partido de Exaltación de la Cruz que Apolinaria Balmaseda se presentó a la Defensoría manifestando que su hijo menor Crisanto Balmaseda huyó de la persona que lo tenía a su cargo y se encuentra en ese pueblo en poder del Subcomisario de Policía. Se pide que el menor sea entregado al portador Pedro Peralta para que lo presente a la Defensoría, y se ofrece reciprocidad en casos análogos.",
+  "critica": "<p>La nota no es de la corporación sino de la Defensoría, copiada en el mismo libro: en el pueblo, unas pocas personas reúnen funciones municipales, judiciales y de tutela. La madre acude a la autoridad cercana, y esa autoridad se entiende directamente con la del partido vecino.</p><p>El menor «á su cargo» de otra persona remite a la colocación de niños pobres en casas ajenas, práctica corriente en la campaña. La huida del chico y el reclamo de la madre dejan ver, por un momento, la vida de las familias que no aparecen en las sesiones.</p><p class=\"contra\">El documento no dice por qué el menor estaba con otra persona ni si la madre pedía recuperarlo para sí o devolverlo a quien lo tenía. La «reciprocidad en casos análogos» sugiere que estos reclamos eran frecuentes, pero la nota sola no lo prueba.</p>",
+  "tramos": [
+   {
+    "foto": "093956",
+    "foja": 43,
+    "y0": 0.65,
+    "y1": 1.0,
+    "margen": [
+     "Sbre 17"
+    ],
+    "lineas": [
+     "Al Señor Procurador Municipal del",
+     "Partido de la Exaltacion de la Cruz",
+     "Se ha presentado á ésta Defensoria, Doña",
+     "Apolinaria Balmaseda, manifestando que",
+     "su hijo menor Crisanto Balmaseda ha hui-",
+     "do del lado de la persona que lo tenia á su",
+     "cárgo y que hoy se encuentra en ese Pueblo",
+     "en poder del Sub-Comisario de Policia.—",
+     "En tal virtud espero que Vd dispondrá",
+     "lo necesario para que el citado menor",
+     "sea entregado al portador Pedro Peral-"
+    ]
+   },
+   {
+    "foto": "094002",
+    "foja": 44,
+    "y0": 0.0,
+    "y1": 0.17,
+    "margen": [],
+    "lineas": [
+     "ta, para que este lo presente á ésta",
+     "Defensoria.— Ofrezco á Vd reciproci-",
+     "dad en casos análogos.—",
+     "Saludo á Vd atentte",
+     "Juan Silva"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1884-09-25",
+  "libro": "copiador",
+  "titulo": "Nota al Director General de Escuelas: depósito del 15 % de las rentas del primer trimestre, 25 de setiembre de 1884",
+  "fecha": "25 de setiembre de 1884",
+  "anio": 1884,
+  "clase": "Correspondencia oficial",
+  "autoridad": "Juan Silva",
+  "asistentes": "Firman: Juan Silva; Cornelio Gamel.",
+  "reemplaza": null,
+  "completa": true,
+  "regesto": "Se comunica al Director General de Escuelas de la Provincia que el 22 de setiembre se depositó en la sucursal del Banco de la Provincia en el pueblo, a la orden de esa Dirección y a nombre del Consejo Escolar del distrito, la cantidad de 473 $ 6/100 oro, producido del 15 % de las rentas e ingresos de la Municipalidad durante el primer trimestre del año.",
+  "critica": "<p>Una parte fija de la renta local sale hacia la Dirección General de Escuelas: el municipio recauda y deposita, y la educación del distrito se administra desde La Plata por medio del Consejo Escolar. La escuela deja de ser asunto de la corporación vecinal.</p><p>El depósito llega a fines de setiembre por el primer trimestre: la demora habla de una caja municipal estrecha que entrega con atraso lo que la ley le obliga a ceder.</p><p class=\"contra\">El 15 % garantizaba a la escuela un recurso que la Municipalidad podía haber destinado a otros fines. La nota no informa si el atraso se debió a la caja local o a la liquidación de las rentas.</p>",
+  "tramos": [
+   {
+    "foto": "094002",
+    "foja": 44,
+    "y0": 0.175,
+    "y1": 0.565,
+    "margen": [
+     "Sbre 25"
+    ],
+    "lineas": [
+     "Al Señor Director General de Escue-",
+     "las de la Provincia.—",
+     "Comunico á Vd que con fecha 22 del",
+     "presente mes, se ha depositado en la Sucur-",
+     "sal del Banco de la Provincia en este Pue-",
+     "blo, á la orden de esa Direccion y á nombre",
+     "del Consejo Escolar de este Distrito, la can-",
+     "tidad de 473 $ 6/100 m/n oro, producido del",
+     "15 % de las rentas é ingresos de ésta Mu-",
+     "nicipalidad durante el primer trimes-",
+     "tre del año actual.—",
+     "Saluda á Vd atentte",
+     "Juan Silva",
+     "Cornelio Gamel"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1884-09-25-b",
+  "libro": "copiador",
+  "titulo": "Nota al Ministro de Gobierno: remisión del movimiento de la Caja Municipal del segundo trimestre, 25 de setiembre de 1884",
+  "fecha": "25 de setiembre de 1884",
+  "anio": 1884,
+  "clase": "Correspondencia oficial",
+  "autoridad": "Pres. Pedro S. Lorea",
+  "asistentes": "Firman: Pedro S. Lorea, presidente; Cornelio Gamel, secretario.",
+  "reemplaza": null,
+  "completa": true,
+  "regesto": "Se remite al Ministro de Gobierno de la Provincia, doctor Nicolás Achával, en sesenta y cuatro fojas útiles y para su aprobación, el movimiento de la Caja Municipal del partido durante el segundo trimestre del año.",
+  "critica": "<p>Las cuentas del municipio viajan a la Capital para su «superior aprobacion». La corporación administra, pero el Ministerio de Gobierno juzga: la autonomía local queda sujeta al control trimestral del Poder Ejecutivo.</p><p>Sesenta y cuatro fojas para un trimestre muestran el peso del trámite contable que la Provincia exige a un pueblo de campaña.</p><p class=\"contra\">El control de las cuentas protegía también a los contribuyentes frente al manejo discrecional de la caja local. El documento no informa si hubo observaciones.</p>",
+  "tramos": [
+   {
+    "foto": "094002",
+    "foja": 44,
+    "y0": 0.575,
+    "y1": 0.85,
+    "margen": [
+     "\" \""
+    ],
+    "lineas": [
+     "Al Señor Ministro de Gobierno",
+     "de la Provincia Doctor Dn Nicolás Achával",
+     "En sesenta y cuatro fojas útiles tengo",
+     "el honor de remitir á Vs para su supe-",
+     "rior aprobacion, el movimiento de la Caja",
+     "Municipal de este Partido durante el",
+     "2º Trimestre del año actual.—",
+     "Saluda á Vd atentte",
+     "Pedro S. Lorea",
+     "Cornelio Gamel"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1884-10-10",
+  "libro": "copiador",
+  "titulo": "Nota al Ministro de Gobierno: reparación del camino general a las Provincias junto al pueblo, 10 de octubre de 1884",
+  "fecha": "10 de octubre de 1884",
+  "anio": 1884,
+  "clase": "Correspondencia oficial",
+  "autoridad": "Pres. Pedro S. Lorea",
+  "asistentes": "Firman: Pedro S. Lorea, presidente; Cornelio Gamel, secretario.",
+  "reemplaza": null,
+  "completa": true,
+  "regesto": "Se informa al Ministro de Gobierno, doctor Nicolás Achával, que el camino general que parte de la Capital de la República hacia las Provincias está totalmente descompuesto, en las inmediaciones del pueblo, en unos cien metros donde se formó una gran laguna que lo hace intransitable. Por tratarse de una obra de consideración y conforme al artículo 9 de la Ley de Cercas, se pide que ordene su reparación, pues cercado de ambos costados no permite desviación.",
+  "critica": "<p>El camino real que une la Capital con las Provincias pasa por el pueblo y se corta en una laguna; el municipio no puede repararlo y debe pedirlo al Poder Ejecutivo. La vieja ruta de carretas queda librada a la atención del Gobierno, mientras los recursos se vuelcan al ferrocarril.</p><p>El cerco de ambos costados impide el desvío: el alambrado de los campos, que la Ley de Cercas ordena, encierra el camino y lo vuelve dependiente de obras que el vecindario ya no puede improvisar.</p><p class=\"contra\">La nota apela a la «rectitud» del P. E. y espera ser atendida; no expresa queja contra la Provincia. El documento no informa si la reparación se hizo.</p>",
+  "tramos": [
+   {
+    "foto": "094002",
+    "foja": 44,
+    "y0": 0.855,
+    "y1": 1.0,
+    "margen": [
+     "Octubre 10"
+    ],
+    "lineas": [
+     "Al Señor Ministro de Gobierno",
+     "de la Provincia Doctor Dn Nicolás Achával",
+     "El camino general que parte de la",
+     "Capital de la República y llega has-"
+    ]
+   },
+   {
+    "foto": "094008",
+    "foja": 45,
+    "y0": 0.0,
+    "y1": 0.62,
+    "margen": [],
+    "lineas": [
+     "ta las Provincias, en la parte que pasa",
+     "á inmediaciones de este Pueblo, se encuen-",
+     "tra totalmente descompuesto en una esten-",
+     "sion de cien metros próximamente don-",
+     "de se ha formado una gran laguna",
+     "que lo hace del todo intransitable.— Se tra-",
+     "ta de una obra de consideracion, que re-",
+     "clama ser atendida con urgencia: por es-",
+     "to y atendiendo lo dispuesto en el Artº 9",
+     "del la Ley de Cercas me dirijo á Vs, en",
+     "nombre de la Municipalidad que pre-",
+     "sido, solicitando se digne ordenar la re-",
+     "paracion del espresado camino en la",
+     "parte que dejo referida, pues como se",
+     "encuentra cercado los dos costados, no per-",
+     "mite ni desviacion.— Espera ésta Cor-",
+     "poracion que el P. E. con la rectitud que",
+     "ha demostrado en todos sus actos, le pres-",
+     "tará tambien á la presente una pre-",
+     "ferente atencion.—",
+     "Saludo á Vs atentamente",
+     "Pedro S. Lorea",
+     "Cornelio Gamel"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1884-10-15-b",
+  "libro": "copiador",
+  "titulo": "Nota a los ciudadanos sorteados para la Junta de Reclamación del Registro Electoral, 15 de octubre de 1884",
+  "fecha": "15 de octubre de 1884",
+  "anio": 1884,
+  "clase": "Correspondencia oficial",
+  "autoridad": "Pres. Pedro S. Lorea",
+  "asistentes": "Firman: Pedro S. Lorea, presidente; Cornelio Gamel, secretario.",
+  "reemplaza": null,
+  "completa": true,
+  "regesto": "Se comunica a Roberto Paterson, Gregorio Ataide, Braulio Barco, Antonio Bravo y Martín Arévalo que la Municipalidad, en sesión de ese día y conforme al artículo 17 de la Ley Electoral de la Provincia, procedió a la insaculación de los cinco ciudadanos que deben componer la Junta de Reclamación para la formación del Registro Electoral, y que resultaron electos. La Junta debe instalarse en la Casa Municipal del 20 al 30 de octubre para comenzar sus sesiones el 1 de noviembre.",
+  "critica": "<p>El padrón se arma por sorteo y la Junta de Reclamación queda en manos de vecinos conocidos. La ley provincial fija el procedimiento; la Municipalidad lo ejecuta en la Casa Municipal, sin decidir quién vota.</p><p>En los años del unicato, la formación del registro era la llave de los comicios. El formulario con los nombres en blanco («Dn, Dn y Dn») muestra un trámite repetido, cumplido en serie.</p><p class=\"contra\">La insaculación es un mecanismo pensado para evitar la designación arbitraria de la Junta. El documento no permite saber cómo actuó luego ni si hubo reclamos.</p>",
+  "tramos": [
+   {
+    "foto": "094008",
+    "foja": 45,
+    "y0": 0.63,
+    "y1": 1.0,
+    "margen": [
+     "Octubre 15"
+    ],
+    "lineas": [
+     "A los Ciudadanos Don Roberto Pa-",
+     "terson, Don Gregorio Ataide, Dn Braulio Bar-",
+     "co, Don Antonio Bravo y Dn Martin Aré-",
+     "valo,—",
+     "Para su conocimiento y demas efectos parti-",
+     "cipo á Vd, que la Municipalidad que presido",
+     "en sesion de ésta fecha y en cumplimiento",
+     "á lo dispuesto en el Artº 17 de la Ley Electoral",
+     "de la Provincia ha procedido á la insaculacion",
+     "de los cinco ciudadanos que deben componer",
+     "la Junta de Reclamacion para la formacion",
+     "del Registro Electoral, resultando electos, Vd, Dn"
+    ]
+   },
+   {
+    "foto": "094014",
+    "foja": 46,
+    "y0": 0.0,
+    "y1": 0.255,
+    "margen": [],
+    "lineas": [
+     "Dn, Dn y Dn.— Debo hacer presente",
+     "á Vd que ésta Comision debe instalarse",
+     "en la Casa Municipal del 20 al 30 del pre-",
+     "sente mes para comenzar sus sesio-",
+     "nes el primero de Noviembre próximo.—",
+     "Saluda á Vd atentamente.",
+     "Pedro S. Lorea",
+     "Cornelio Gamel"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1884-10-15-c",
+  "libro": "copiador",
+  "titulo": "Nota a los vecinos designados para recolectar fondos para la fiesta de San Andrés, 15 de octubre de 1884",
+  "fecha": "15 de octubre de 1884",
+  "anio": 1884,
+  "clase": "Correspondencia oficial",
+  "autoridad": "Pres. Pedro S. Lorea",
+  "asistentes": "Firman: Pedro S. Lorea, presidente; C. Gamel.",
+  "reemplaza": null,
+  "completa": true,
+  "regesto": "Modelo de nota a vecinos, con los nombres en blanco: la Municipalidad acordó solemnizar el día del patrono San Andrés el 30 de noviembre y, por contar con pocos recursos, solicita la cooperación del vecindario. Designa a cada destinatario para que, con otros vecinos o por sí, recolecte fondos en su cuartel y los remita a la Secretaría antes del 10 de noviembre, para conocer el total y determinar según él el programa de las fiestas.",
+  "critica": "<p>La fiesta del patrono sigue siendo asunto de la corporación: la Municipalidad la acuerda y la organiza, aunque sin fondos propios. Se apoya en la red de vecinos de cada cuartel, como en una comunidad que se costea a sí misma sus celebraciones religiosas.</p><p>La suscripción por cuarteles combina la iniciativa municipal con la tradición católica y criolla del pueblo. La renta que se va a la Provincia y al ferrocarril deja la fiesta en manos de la generosidad vecinal.</p><p class=\"contra\">Que la Municipalidad pida dinero para una fiesta religiosa también puede leerse como una forma de control de la celebración por parte de la autoridad civil. La nota no dice cuánto se reunió.</p>",
+  "tramos": [
+   {
+    "foto": "094014",
+    "foja": 46,
+    "y0": 0.27,
+    "y1": 0.825,
+    "margen": [
+     "Octubre 15"
+    ],
+    "lineas": [
+     "A los Vecinos Don y Don.",
+     "La Municipalidad que presido en sesion de",
+     "ésta fecha, ha acordado solemnizar el dia de nues-",
+     "tro patrono \"San Andrés\" el 30 de Noviembre próximo, y",
+     "como para ello cuenta con tan pocos recursos, ha",
+     "resuelto solicitar la cooperacion del vecindario.—",
+     "En tal virtud, teniendo en cuenta los buenos deseos",
+     "que animan á Vd por todo aquello que importe un",
+     "beneficio para ésta localidad, se ha designado á",
+     "Vd para que en union á los Don Dn y Dn, ó bien",
+     "cada uno por si, traten de recolectar fondos entre el",
+     "vecindario de ese Cuartel, para el objeto indicado.—",
+     "Espero que [tachado: ⟦tanto|palabra tachada, lectura dudosa⟧] Vd como los demas vecinos nom-",
+     "brados tomarán interés por que ésta suscricion res-",
+     "ponda al objeto que se proyecta, y que una vez",
+     "recolectado el dinero, se sirvan remitirlo á ésta",
+     "Secretaria, si es posible antes del dia diez del pró-",
+     "ximo Noviembre, para conocer con tiempo el to-",
+     "tal de fondos recolectados, y segun estos determi-",
+     "nar el programa de las fiestas.— Con tal",
+     "motivo saludan á Vd atentte",
+     "C. Gamel",
+     "Pedro S. Lorea"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1884-11-13-b",
+  "libro": "copiador",
+  "titulo": "Nota a Guadalupe de Vazquez, presidenta del bazar proyectado a beneficio del Templo: se niega el permiso, 13 de noviembre de 1884",
+  "fecha": "13 de noviembre de 1884",
+  "anio": 1884,
+  "clase": "Correspondencia oficial",
+  "autoridad": "Pres. Pedro S. Lorea",
+  "asistentes": "Firman: Pedro S. Lorea, presidente; Cornelio Gamel, secretario.",
+  "reemplaza": null,
+  "completa": true,
+  "regesto": "Se contesta a la presidenta del bazar proyectado a beneficio del Templo que la Municipalidad no concede el permiso pedido para establecerlo el 29 y 30 de noviembre y el 1 de diciembre, con cuyo producto se repararía el Templo, se mejoraría su adorno interior y se compraría un órgano. Las causas: el acuerdo del 15 de octubre que autorizó a la Sociedad Musical Progreso de Giles un bazar en los mismos días, con el compromiso de no permitir otras rifas o bazares, y que dos bazares en un pueblo pequeño llevarían la división a las familias. Se asegura a las firmantes que se las atenderá en otra fiesta. En nota al pie se informa que la refacción del Templo incumbe a la Municipalidad, que ese día ordenó sacarla a licitación y empezar la obra.",
+  "critica": "<p>La corporación arbitra entre dos iniciativas vecinales y antepone la unidad del pueblo: «que todos los vecinos formen en una misma fila y sea una sola familia». La idea de comunidad orgánica, con el Templo en el centro, guía la decisión.</p><p>La nota final es reveladora: la refacción del Templo «incumbe á la Municipalidad». En 1884, mientras el Estado nacional avanzaba con leyes laicas, un municipio de campaña asumía como propia la obra de la iglesia del pueblo.</p><p class=\"contra\">La negativa también protege un compromiso ya tomado con la Sociedad Musical y deja sin lugar a una comisión de señoras. Puede leerse como una preferencia por una asociación de varones sobre la iniciativa de las mujeres. El documento no transcribe la nota de ellas.</p>",
+  "tramos": [
+   {
+    "foto": "094014",
+    "foja": 46,
+    "y0": 0.835,
+    "y1": 1.0,
+    "margen": [
+     "Nobre 13-"
+    ],
+    "lineas": [
+     "A la Señora Presidenta del Bazar pro-",
+     "yectado á beneficio del Templo, Dª Guadalu-",
+     "pe ⟦J.|¿S.?⟧ de Vazquez.",
+     "La Municipalidad que presido"
+    ]
+   },
+   {
+    "foto": "094020",
+    "foja": 47,
+    "y0": 0.0,
+    "y1": 1.0,
+    "margen": [],
+    "lineas": [
+     "en sesion de esta fecha, ha toma-",
+     "do en consideracion la nota que Vd",
+     "se ha dignado dirijirle solicitando per-",
+     "miso para establecer un bazar en",
+     "los dias de la fiesta del patrono de",
+     "este pueblo, 29 y 30 del mes actual y",
+     "el 1º del proximo Diciembre, con cuyo",
+     "producto se atenderá á reparar el",
+     "edificio del Templo, mejorar su",
+     "adorno interior, y proveerla",
+     "de un órgano y otros utiles.",
+     "Me encarga la Corporacion",
+     "participar á Vd, que le es sen-",
+     "sible en el presente caso, no",
+     "conseder el permiso que Vd soli-",
+     "cita, por las causas que me per-",
+     "mito espresar.",
+     "1º Existe un acuerdo en sesion",
+     "de 15 de Octubre ppdo por el cual",
+     "se concede permiso á la sociedad",
+     "Musical Progreso de Giles para",
+     "establecer un bazar en los mis-",
+     "mos dias, con el compromiso",
+     "de no permitir la instalacion",
+     "de otras rifas ó bazares, por",
+     "cuanto el que se formará con",
+     "su producto atenderá, no solo",
+     "al sosten y perfeccionamiento de",
+     "la Banda de Musica, sino tam-",
+     "bien á otras obras y adelantos",
+     "de necesidad en la localidad,",
+     "entre las que puede contarse",
+     "alguna mejora para el Templo.",
+     "2º Que dos bazares en un",
+     "un pueblo como este, no",
+     "tienen razon de ser, por"
+    ]
+   },
+   {
+    "foto": "094027",
+    "foja": 48,
+    "y0": 0.0,
+    "y1": 1.0,
+    "margen": [],
+    "lineas": [
+     "que, lejos de traer el adelanto",
+     "conducirian á la division",
+     "hasta las familias, lo que debe-",
+     "mos evitar y procurar en",
+     "poblaciones pequeñas co-",
+     "mo esta, que todos los veci-",
+     "nos formen en una mis-",
+     "ma fila y sea una sola",
+     "familia, maximun cuan-",
+     "do no es dificil compren-",
+     "der que el primer bazar",
+     "proyectado, ofrece y dará",
+     "beneficios á la comunidad.",
+     "Estas son las causas que",
+     "ha tenido en vista la Muni-",
+     "cipalidad para no acceder",
+     "por hoy á el pedido de Vd",
+     "no obstante, puedo asegurar",
+     "á la Señora y Señorita que",
+     "suscriben la nota que con-",
+     "testo, que la Corporacion",
+     "atenderá á Vds como mere-",
+     "cen en caso, que en otra",
+     "fiesta quisieran llevar",
+     "á cabo su pensamiento.—",
+     "Saludo á Vds atentamente",
+     "Pedro S. Lorea",
+     "Cornelio Gamel",
+     "Secrº",
+     "Nota: Considero justo partici-",
+     "par á Vd, que el objeto",
+     "primordial por que se",
+     "proyectaba el Bazar, para que",
+     "Vd fue designada como Pre-",
+     "sidenta, cual es la refaccion",
+     "del Templo, esta incumbe á la"
+    ]
+   },
+   {
+    "foto": "094033",
+    "foja": 49,
+    "y0": 0.0,
+    "y1": 0.215,
+    "margen": [],
+    "lineas": [
+     "Municipalidad, y en la sesion",
+     "de esta misma fecha, ha orde-",
+     "nado sacar á licitacion el tra-",
+     "bajo y dar en seguida prin-",
+     "cipio á la obra",
+     "Vale"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1884-11-12",
+  "libro": "copiador",
+  "titulo": "Nota al Cura Párroco Generoso Blanco sobre la fiesta religiosa del patrono, 12 de noviembre de 1884",
+  "fecha": "12 de noviembre de 1884",
+  "anio": 1884,
+  "clase": "Correspondencia oficial",
+  "autoridad": "Pres. Pedro S. Lorea",
+  "asistentes": "Firman: Pedro S. Lorea, presidente; C. Gamel, secretario.",
+  "reemplaza": null,
+  "completa": true,
+  "regesto": "Se contesta al Cura Párroco Generoso Blanco su nota del 10 de noviembre sobre la fiesta religiosa de la víspera y el día del patrono: la Municipalidad acepta su invitación, le presta las sillas municipales siempre que las devuelva el 30 a la tarde, después de la fiesta, y le hará saber con cuánto contribuye cuando se conozca el resultado de la suscripción que se recolecta para las fiestas.",
+  "critica": "<p>Cura y Municipalidad organizan juntos la fiesta del patrono: la corporación presta sus sillas y promete una contribución. La celebración religiosa es todavía una fiesta del pueblo y de sus autoridades.</p><p>La contribución depende de la suscripción vecinal: el municipio no tiene renta propia para la fiesta y reparte lo que los vecinos juntan.</p><p class=\"contra\">La condición de devolver las sillas «el mismo dia 30 á la tarde» marca también un límite: los bienes municipales se prestan, no se ceden. La nota no muestra tensión, pero tampoco una dependencia de la parroquia respecto del municipio.</p>",
+  "tramos": [
+   {
+    "foto": "094033",
+    "foja": 49,
+    "y0": 0.225,
+    "y1": 1.0,
+    "margen": [
+     "Nobre 12"
+    ],
+    "lineas": [
+     "Al Señor Cura Parroco",
+     "Don Generoso Blanco.",
+     "En sesion de esta fecha",
+     "la Municipalidad, ha tomado",
+     "en consideracion su nota",
+     "de diez del que corre, refe-",
+     "rente á la fiesta religiosa",
+     "que proyecta la víspera",
+     "y dia del patrono de este",
+     "pueblo y me encarga con-",
+     "testarla en los terminos si-",
+     "guientes",
+     "1º Que acepta la invita-",
+     "cion que Vd dirije.",
+     "2º Que puede disponer",
+     "de las sillas de la Munici-",
+     "palidad, siempre que el",
+     "Sr Cura se digne debolver-",
+     "las el mismo dia 30 á la tarde",
+     "despues de la fiesta religiosa",
+     "3º Que asi que se conozca",
+     "el resultado de la suscricion",
+     "que se recolecta por dispo-",
+     "sicion de la Municipali-",
+     "dad para las fiestas que esta",
+     "tiene proyectadas, se le hará",
+     "saber á Vd la cantidad con",
+     "que contribuye la corpo-"
+    ]
+   },
+   {
+    "foto": "094039",
+    "foja": 50,
+    "y0": 0.0,
+    "y1": 0.18,
+    "margen": [],
+    "lineas": [
+     "racion",
+     "Con tal motivo saluda",
+     "á Vd atentamente",
+     "Pedro S. Lorea",
+     "C. Gamel",
+     "Secrº"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1884-11-29",
+  "libro": "copiador",
+  "titulo": "Nota al Cura Párroco Generoso Blanco: contribución de veinte pesos para la fiesta de San Andrés, 29 de noviembre de 1884",
+  "fecha": "29 de noviembre de 1884",
+  "anio": 1884,
+  "clase": "Correspondencia oficial",
+  "autoridad": "Pres. Pedro S. Lorea",
+  "asistentes": "Firma: Pedro S. Lorea.",
+  "reemplaza": null,
+  "completa": true,
+  "regesto": "Se participa al Cura Párroco Generoso Blanco que la Municipalidad contribuye con 20 $ m/n oro para los gastos de la fiesta religiosa del patrono San Andrés de ese año; la suma le será entregada por Tesorería cuando la solicite.",
+  "critica": "<p>Veinte pesos oro para la fiesta del patrono: la corporación sostiene, aunque con poco, el culto del pueblo. La fiesta de San Andrés sigue siendo un acto público, sostenido con fondos municipales.</p><p>La modestia de la suma, frente a lo que se compromete para el ferrocarril, muestra cómo se ordenaban las prioridades de la caja local.</p><p class=\"contra\">La comparación con el ferrocarril no surge del documento, que no da otras cifras. La suma pudo ser un complemento de lo recolectado entre los vecinos, que la nota no informa.</p>",
+  "tramos": [
+   {
+    "foto": "094039",
+    "foja": 50,
+    "y0": 0.19,
+    "y1": 0.7,
+    "margen": [
+     "Nobre 29"
+    ],
+    "lineas": [
+     "Al Señor Cura Parroco",
+     "Don Generoso Blanco",
+     "Tengo encargo de",
+     "la Municipalidad que pre-",
+     "sido de participar á Vd que",
+     "esta ⟦Corpocion|así, por Corporacion⟧, contribuye",
+     "con la suma de 20 $ m/n",
+     "oro para ayudar á los gas-",
+     "tos que ocacione la fies-",
+     "ta religiosa de nuestro patro-",
+     "no San Andres el pre-",
+     "sente año.—",
+     "Esta cantidad le será",
+     "á Vd entregada por Tesore-",
+     "ria en el acto que Vd",
+     "la solicitare.—",
+     "Dios gue á Vd",
+     "Pedro S. Lorea"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1884-11-09",
+  "libro": "copiador",
+  "titulo": "Nota al Ministro de Hacienda: pago al apoderado Exequiel P. Avila del 10 % de Contribución Directa y Patentes, noviembre de 1884",
+  "fecha": "9 de noviembre de 1884",
+  "anio": 1884,
+  "clase": "Correspondencia oficial",
+  "autoridad": "Pres. Pedro S. Lorea",
+  "asistentes": "Firman: P. S. Lorea, presidente; C. Gamel, secretario.",
+  "reemplaza": null,
+  "completa": true,
+  "regesto": "Se pide al Ministro de Hacienda de la Provincia que ordene pagar al apoderado de la corporación, Exequiel P. Avila, las cantidades que corresponden a la Municipalidad por el 10 % de lo recaudado en el partido por Contribución Directa y Patentes Fiscales en 1884. Se reclaman esas sumas porque sin ellas no puede cubrirse el presupuesto vigente ni atender las necesidades más apremiantes, y hasta los empleados quedarían sin cobrar sus haberes. El margen da sólo el día 9 bajo una comilla que repite el mes de la nota anterior, de noviembre; la nota siguiente es de diciembre.",
+  "critica": "<p>El dinero recaudado en el partido va primero a la Provincia, y el municipio debe reclamar su parte por medio de un apoderado en la Capital. Sin esa devolución, admite la nota, ni siquiera puede pagar a sus empleados.</p><p>La dependencia es completa: la corporación local no controla la percepción de su renta principal y vive de las liquidaciones del Ministerio de Hacienda.</p><p class=\"contra\">El sistema permitía a un municipio pequeño recibir una parte de impuestos que no podía cobrar por sí mismo. La nota no dice si el atraso era de la Provincia o del trámite del apoderado.</p>",
+  "tramos": [
+   {
+    "foto": "094039",
+    "foja": 50,
+    "y0": 0.705,
+    "y1": 1.0,
+    "margen": [
+     "\" 9"
+    ],
+    "lineas": [
+     "Al Señor Ministro de Hacienda",
+     "de la Provincia",
+     "Me encarga la Municipalidad",
+     "que presido dirijirme á Vs solici-",
+     "tando se digne ordenar el págo",
+     "al Apoderado de la Corporacion",
+     "Dn Exequiel P. Avila de las",
+     "cantidades que corresponden á la",
+     "Municipalidad por el 10 % de",
+     "lo recaudado en este Partido"
+    ]
+   },
+   {
+    "foto": "094045",
+    "foja": 51,
+    "y0": 0.0,
+    "y1": 0.37,
+    "margen": [],
+    "lineas": [
+     "por C. Directa y Patentes Fiscales el",
+     "presente año 1884.— La Municipali-",
+     "dad se permite reclamar esas sumas",
+     "por necesitarlas para llenar su presu-",
+     "puesto vijente pues sin éstas no podria",
+     "atender á sus necesidades mas",
+     "apremiantes, y hasta los mismos",
+     "empleados quedarian en descubierto",
+     "de sus haberes —",
+     "Dios gue á Vs",
+     "P. S. Lorea",
+     "C. Gamel",
+     "Secrº"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "1884-12-12",
+  "libro": "copiador",
+  "titulo": "Nota al Director General de Escuelas: depósito del 15 % de las rentas del segundo trimestre, 12 de diciembre de 1884",
+  "fecha": "12 de diciembre de 1884",
+  "anio": 1884,
+  "clase": "Correspondencia oficial",
+  "autoridad": "Juan Silva",
+  "asistentes": "Firman: Juan Silva, presidente (abreviatura dudosa); C. Gamel, secretario.",
+  "reemplaza": null,
+  "completa": true,
+  "regesto": "Se comunica al Director General de Escuelas de la Provincia que ese día se depositó en la sucursal del Banco de la Provincia en el pueblo, a la orden de esa Dirección y a nombre del Consejo Escolar del distrito, la cantidad de 117 $ 18/100 oro, producido del 15 % de las rentas e ingresos de la Municipalidad durante el segundo trimestre del año.",
+  "critica": "<p>Otra vez el 15 % de las rentas sale hacia la Dirección General de Escuelas, ahora por el segundo trimestre y con meses de atraso. La educación del distrito se financia con la caja municipal pero se gobierna desde fuera.</p><p>La suma, mucho menor que la del primer trimestre, deja ver la fragilidad de los ingresos locales en un mismo año.</p><p class=\"contra\">La diferencia entre trimestres puede deberse al calendario de cobro de patentes y no a una caída de la renta. El documento no da el detalle.</p>",
+  "tramos": [
+   {
+    "foto": "094045",
+    "foja": 51,
+    "y0": 0.37,
+    "y1": 0.72,
+    "margen": [
+     "Dbre \" 12"
+    ],
+    "lineas": [
+     "Al Señor Director General de Escuelas",
+     "de la Provincia",
+     "Comunico á Vd, que con ésta misma",
+     "fecha, se ha depositado en la Sucursal del",
+     "Banco de la Provincia en este pueblo, á la",
+     "orden de esa Direccion y á nombre del Con-",
+     "sejo Escolar de este Distrito, la ⟦cantidad|final de la palabra sobrescrito⟧",
+     "de 117 $ 18/100 ⟦m/n|¿m/c?⟧ oro, producido del 15 % de las",
+     "rentas é ingresos de ésta Municipalidad",
+     "durante el segundo trimestre del año",
+     "actual.— Saluda al Señor Director con",
+     "toda consideracion",
+     "C. Gamel",
+     "Secrº",
+     "Juan Silva",
+     "⟦Presidte|abreviatura dudosa bajo la firma⟧"
+    ]
+   }
+  ]
  }
 ]
