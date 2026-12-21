@@ -43,13 +43,13 @@
 "orden": 3,
 "portada": "actas/portadas/copiador.jpg",
 "pie": "Primera hoja: nota del 26 de julio de 1883 al Directorio del Ferrocarril del Oeste.",
-"temas_fuente": "mixta",
+"temas_fuente": "cotejada",
 "temas": [
-"El ramal del Ferrocarril del Oeste desde Azcuénaga y el terreno donado para la casa de Telégrafo: donaciones de vecinos, negativa de cuatro propietarios, compromiso municipal de pagar la expropiación y discusión entre trocha ancha y Decauville; pedido a la Legislatura para que la vía entre al pueblo por una calle (diciembre de 1883); estado de los terrenos escriturados y expropiación de las cuadras de Lorenzo M. Torres (junio de 1884), la promesa verbal del gobernador Dardo Rocha y el nuevo estudio del ingeniero Revora, que lleva la estación a otro punto (setiembre de 1884).",
-"Reclamos y cobro del 10 % de la Contribución Directa y las Patentes, con apoderados en la Capital (Matías Cardoso; desde mayo de 1884, Exequiel P. Avila), reclamado al Ministro de Hacienda porque sin él no se pagan ni los sueldos; la prórroga pedida para la Ley de Impuestos Municipales de 1884 y el descuento de cinco mil pesos en el Banco de la Provincia para comprar los terrenos del ferrocarril, caminos y edificios (junio de 1884).",
-"Choque con la Dirección General de Escuelas por el 15 % de las rentas destinado a la educación, y depósitos trimestrales en la sucursal del Banco de la Provincia (1883-1884); movimiento de la Caja Municipal elevado al Ministro de Gobierno.",
+"El ramal del Ferrocarril del Oeste desde Azcuénaga y el terreno donado para la casa de Telégrafo: donaciones de vecinos, negativa de cuatro propietarios, compromiso municipal de pagar la expropiación y discusión entre trocha ancha y Decauville; pedido a la Legislatura para que la vía entre al pueblo por una calle (diciembre de 1883); estado de los terrenos escriturados y expropiación de las cuadras de Lorenzo M. Torres (junio de 1884), la promesa verbal del gobernador Dardo Rocha y el nuevo estudio del ingeniero Revora, que lleva la estación a otro punto (setiembre de 1884).; en enero de 1885, el pedido al Director General de Ferro Carriles de que la oficina del Telégrafo, instalada desde 1877, desocupe las dos piezas de la casa municipal.",
+"Reclamos y cobro del 10 % de la Contribución Directa y las Patentes, con apoderados en la Capital (Matías Cardoso; desde mayo de 1884, Exequiel P. Avila), reclamado al Ministro de Hacienda porque sin él no se pagan ni los sueldos; la prórroga pedida para la Ley de Impuestos Municipales de 1884 y el descuento de cinco mil pesos en el Banco de la Provincia para comprar los terrenos del ferrocarril, caminos y edificios (junio de 1884). Tras la separación del Juzgado de Paz (enero de 1885), la consulta al Ministro de Gobierno sobre quién lleva el registro de marcas y señales y despacha las guías, y la primera transferencia de marca comunicada a la Dirección de Rentas.",
+"Choque con la Dirección General de Escuelas por el 15 % de las rentas destinado a la educación, y depósitos trimestrales en la sucursal del Banco de la Provincia (1883-1884); movimiento de la Caja Municipal elevado al Ministro de Gobierno. En diciembre de 1884, la propuesta de cinco vecinos para el nuevo Consejo Escolar.",
 "Planos de campos cercados remitidos al Departamento de Ingenieros, la portada que se intima abrir a Pedro Kenny, la comisión de vecinos para examinar el campo de José Alfonsin, la tranquera de María Maldonado en el camino a Exaltación de la Cruz y el camino general a las Provincias cortado por una laguna (1884).",
-"Elecciones de electores de Gobernador (diciembre de 1883) y sorteo de mesas receptoras; instalación de la Comisión Municipal de 1884 y cuentas trimestrales elevadas al Ministro de Gobierno.",
+"Elecciones de electores de Gobernador (diciembre de 1883) y sorteo de mesas receptoras; instalación de la Comisión Municipal de 1884 y cuentas trimestrales elevadas al Ministro de Gobierno. A fines de 1884, el sorteo de las mesas receptoras de 1885 comunicado a las Cámaras y a los sorteados, la continuación del Registro Cívico remitida al Juez Federal y el nombramiento de Pedro S. Lorea como presidente de la Municipalidad para 1885.",
 "Fiestas del Patrono, alarma por fiebre amarilla, visita del Arzobispo Aneiros que la corporación no pudo recibir (noviembre de 1883), Semana Santa de 1884 y la comisión para una banda de música; en noviembre de 1884, la suscripción vecinal por cuarteles para la fiesta de San Andrés, el bazar negado a las señoras del Templo para no competir con el de la Sociedad Musical Progreso de Giles, las sillas prestadas al Cura Generoso Blanco y veinte pesos oro para la fiesta religiosa.",
 "Órdenes a los alcaldes de cuartel, al inspector y a la policía; entre ellas, la prohibición de bailes en los velorios de párvulos (febrero de 1884). Notas de la Defensoría de Menores sobre niños colocados en casas ajenas y una huérfana embarazada remitida al Defensor General (1884), y la denuncia del Médico de Policía contra el farmacéutico ausente, elevada al Consejo de Higiene."
 ]
@@ -57,15 +57,17 @@
 {
 "id": "libro-posterior",
 "titulo": "Libro del Concejo Deliberante, 1895",
-"detalle": "Ocho fotografías de un libro posterior a la creación del Concejo Deliberante: una sesión de febrero de 1895 y hojas con ordenanzas.",
+"detalle": "Ocho fotografías de un libro posterior a la creación del Concejo Deliberante: la foja 689 y las fojas 696 a 702, con la sesión del 21 de febrero de 1895 y las ordenanzas que sancionó, y el comienzo de la del 14 de marzo. La foja 702 está fotografiada girada.",
 "orden": 4,
 "portada": "actas/portadas/libro-posterior.jpg",
 "pie": "Sesión ordinaria del Concejo Deliberante, 21 de febrero de 1895.",
-"temas_fuente": "anterior",
+"temas_fuente": "cotejada",
 "temas": [
-"Sesión del Concejo Deliberante del 21 de febrero de 1895: ordenanza impositiva y presupuesto del año.",
-"Ordenanzas sobre galope en las calles céntricas, letrinas, animales sueltos, patentes de perros, cercos y veredas.",
-"Ordenanzas de faltas: cerdos en el radio urbano, yuyos en los frentes y tarifa de multas."
+"Sesión ordinaria del 21 de febrero de 1895, presidida por Rafaél Garralda con asistencia del intendente Morgan: presupuesto y cálculo de recursos del ejercicio 1895 (patentes, 11.000 $; abasto, 3.500 $) y sanción de un cuerpo de ordenanzas.",
+"Policía urbana: prohibición de galopar en las calles centrales de octubre a marzo, letrinas obligatorias en el radio del pueblo, animales sueltos llevados al corralón y rematados, patente, collar y bozal para los perros y aviso de hidrofobia.",
+"Cercos de pared y veredas en torno de la plaza; construcción y refacción de veredas, de piedra o baldosa frente a la plaza, con obra por cuenta del propietario y multa del 50 %.",
+"Prohibición de tener cerdos en el radio del pueblo, corte mensual de yuyos y tarifa de multas o trabajos públicos por armas, desorden, ebriedad, juegos, faroles rotos, juegos de menores en la calle y carros cargados frente a la plaza.",
+"Fragmentos: el juramento del Juez de Paz titular y suplente al final de una sesión anterior, y el comienzo de la sesión del 14 de marzo de 1895, con un pedido de excepción a la ordenanza de blanqueo."
 ]
 }
 ],
@@ -2549,7 +2551,7 @@
 "libro": "copiador",
 "tipo": "foja",
 "foja": 51,
-"estado": "parcial"
+"estado": "transcripta"
 },
 {
 "id": "094051",
@@ -2558,8 +2560,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 52,
+"estado": "transcripta"
 },
 {
 "id": "094057",
@@ -2568,8 +2570,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 53,
+"estado": "transcripta"
 },
 {
 "id": "094103",
@@ -2578,8 +2580,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 54,
+"estado": "transcripta"
 },
 {
 "id": "094109",
@@ -2588,8 +2590,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 55,
+"estado": "transcripta"
 },
 {
 "id": "094115",
@@ -2598,8 +2600,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 56,
+"estado": "transcripta"
 },
 {
 "id": "094122",
@@ -2608,8 +2610,8 @@
 "alto": 2667,
 "libro": "copiador",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 57,
+"estado": "transcripta"
 },
 {
 "id": "094423",
@@ -2618,8 +2620,8 @@
 "alto": 2667,
 "libro": "libro-posterior",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 696,
+"estado": "transcripta"
 },
 {
 "id": "094433",
@@ -2628,8 +2630,8 @@
 "alto": 2667,
 "libro": "libro-posterior",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 689,
+"estado": "transcripta"
 },
 {
 "id": "094442",
@@ -2638,8 +2640,8 @@
 "alto": 2667,
 "libro": "libro-posterior",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 697,
+"estado": "transcripta"
 },
 {
 "id": "094446",
@@ -2648,8 +2650,8 @@
 "alto": 2667,
 "libro": "libro-posterior",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 698,
+"estado": "transcripta"
 },
 {
 "id": "094502",
@@ -2658,8 +2660,8 @@
 "alto": 2667,
 "libro": "libro-posterior",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 699,
+"estado": "transcripta"
 },
 {
 "id": "094509",
@@ -2668,8 +2670,8 @@
 "alto": 2667,
 "libro": "libro-posterior",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 700,
+"estado": "transcripta"
 },
 {
 "id": "094519",
@@ -2678,8 +2680,8 @@
 "alto": 2667,
 "libro": "libro-posterior",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 701,
+"estado": "transcripta"
 },
 {
 "id": "094525",
@@ -2688,8 +2690,8 @@
 "alto": 1500,
 "libro": "libro-posterior",
 "tipo": "foja",
-"foja": null,
-"estado": "pendiente"
+"foja": 702,
+"estado": "transcripta"
 }
 ]
 }
