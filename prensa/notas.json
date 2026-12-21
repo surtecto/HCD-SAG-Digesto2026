@@ -1,18 +1,71 @@
 {
 "estado": {
 "ic": {
-"fecha": "2026-12-20T22:33",
+"fecha": "2026-12-21T16:48",
 "ok": true,
-"sumadas": 0
+"sumadas": 5
 },
 "ng": {
-"fecha": "2026-12-20T22:33",
-"ok": false,
-"sumadas": 0,
-"error": "URLError: <urlopen error [Errno 101] Network is unreachable>"
+"fecha": "2026-12-21T16:48",
+"ok": true,
+"sumadas": 4
 }
 },
 "notas": [
+{
+"m": "ng",
+"f": "2026-12-21",
+"t": "La repavimentación del camino Giles-Azcuénaga fue incluida en el presupuesto provincial",
+"u": "https://noticiasgilenses.com.ar/la-repavimentacion-del-camino-giles-azcuenaga-fue-incluida-en-el-presupuesto-provincial/"
+},
+{
+"m": "ng",
+"f": "2026-12-21",
+"t": "El Gobierno deroga la histórica Ley de Padrinazgo Presidencial",
+"u": "https://noticiasgilenses.com.ar/el-gobierno-deroga-la-historica-ley-de-padrinazgo-presidencial/"
+},
+{
+"m": "ic",
+"f": "2026-12-21",
+"t": "Una camioneta alquilada y una madrugada de robos en Giles",
+"u": "https://infociudad.com.ar/actualidad/una-camioneta-alquilada-y-una-madrugada-de-robos-en-giles/"
+},
+{
+"m": "ic",
+"f": "2026-12-21",
+"t": "Se conocieron los ganadores del XIX Certamen Literario Alejandro Vignati",
+"u": "https://infociudad.com.ar/actualidad/se-conocieron-los-ganadores-del-xix-certamen-literario-alejandro-vignati/"
+},
+{
+"m": "ic",
+"f": "2026-12-21",
+"t": "La Orquesta Arroyos y Sembraderos despidió el año con canciones locales",
+"u": "https://infociudad.com.ar/actualidad/la-orquesta-arroyos-y-sembraderos-despidio-el-ano-con-canciones-locales/"
+},
+{
+"m": "ic",
+"f": "2026-12-21",
+"t": "Gesualdi anunció que la repavimentación de la RP. 193 se incluyó en el presupuesto",
+"u": "https://infociudad.com.ar/actualidad/gesualdi-anuncio-que-la-repavimentacion-de-la-rp-193-se-incluyo-en-el-presupuesto/"
+},
+{
+"m": "ic",
+"f": "2026-12-21",
+"t": "Franco Colapinto volvió a Giles: salió a pedalear, se fotografió con vecinos y disfrutó de su segunda casa",
+"u": "https://infociudad.com.ar/actualidad/franco-colapinto-volvio-a-giles-salio-a-pedalear-se-fotografio-con-vecinos-y-disfruto-de-su-segunda-casa/"
+},
+{
+"m": "ng",
+"f": "2026-12-20",
+"t": "El CEPT N.º 2 inauguró su sala de extracción de miel",
+"u": "https://noticiasgilenses.com.ar/el-cept-n-o-2-inauguro-su-sala-de-extraccion-de-miel/"
+},
+{
+"m": "ng",
+"f": "2026-12-19",
+"t": "Roban en una inmobiliaria e intentan hacerlo en otras dos",
+"u": "https://noticiasgilenses.com.ar/roban-en-una-inmobiliaria-e-intentan-ingresar-en-otras-dos/"
+},
 {
 "m": "ic",
 "f": "2026-12-18",
