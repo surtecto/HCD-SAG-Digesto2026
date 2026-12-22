@@ -1,14 +1,14 @@
 {
 "estado": {
 "ic": {
-"fecha": "2026-12-21T16:48",
+"fecha": "2026-12-22T00:30",
 "ok": true,
-"sumadas": 5
+"sumadas": 1
 },
 "ng": {
-"fecha": "2026-12-21T16:48",
+"fecha": "2026-12-22T00:30",
 "ok": true,
-"sumadas": 4
+"sumadas": 0
 }
 },
 "notas": [
@@ -53,6 +53,12 @@
 "f": "2026-12-21",
 "t": "Franco Colapinto volvió a Giles: salió a pedalear, se fotografió con vecinos y disfrutó de su segunda casa",
 "u": "https://infociudad.com.ar/actualidad/franco-colapinto-volvio-a-giles-salio-a-pedalear-se-fotografio-con-vecinos-y-disfruto-de-su-segunda-casa/"
+},
+{
+"m": "ic",
+"f": "2026-12-21",
+"t": "Atención: así será la recolección de residuos durante las fiestas en Giles",
+"u": "https://infociudad.com.ar/actualidad/atencion-asi-sera-la-recoleccion-de-residuos-durante-las-fiestas-en-giles/"
 },
 {
 "m": "ng",
