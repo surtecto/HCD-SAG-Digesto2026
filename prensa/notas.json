@@ -1,14 +1,14 @@
 {
 "estado": {
 "ic": {
-"fecha": "2026-12-22T14:32",
-"ok": true,
-"sumadas": 5
-},
-"ng": {
-"fecha": "2026-12-22T14:32",
+"fecha": "2026-12-22T23:55",
 "ok": true,
 "sumadas": 1
+},
+"ng": {
+"fecha": "2026-12-22T23:55",
+"ok": true,
+"sumadas": 0
 }
 },
 "notas": [
@@ -47,6 +47,12 @@
 "f": "2026-12-22",
 "t": "El HCD aprobaría hoy el presupuesto de $26.700 millones que envió Gesualdi",
 "u": "https://infociudad.com.ar/actualidad/el-hcd-aprobaria-hoy-el-presupuesto-de-26-700-millones-que-envio-gesualdi/"
+},
+{
+"m": "ic",
+"f": "2026-12-22",
+"t": "Colectivos: los últimos servicios de Nochebuena",
+"u": "https://infociudad.com.ar/actualidad/colectivos-los-ultimos-servicios-de-nochebuena/"
 },
 {
 "m": "ng",
