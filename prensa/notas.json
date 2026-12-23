@@ -1,17 +1,53 @@
 {
 "estado": {
 "ic": {
-"fecha": "2026-12-22T23:55",
+"fecha": "2026-12-23T14:14",
 "ok": true,
-"sumadas": 1
+"sumadas": 5
 },
 "ng": {
-"fecha": "2026-12-22T23:55",
+"fecha": "2026-12-23T14:14",
 "ok": true,
-"sumadas": 0
+"sumadas": 1
 }
 },
 "notas": [
+{
+"m": "ng",
+"f": "2026-12-23",
+"t": "Tiroteo en el peaje de Solís tras un operativo antidrogas",
+"u": "https://noticiasgilenses.com.ar/tiroteo-en-el-peaje-de-solis-tras-un-operativo-antidrogas/"
+},
+{
+"m": "ic",
+"f": "2026-12-23",
+"t": "Tiros en el peaje de Solís: detuvieron a cinco hombres tras un procedimiento de Gendarmería",
+"u": "https://infociudad.com.ar/actualidad/tiros-en-el-peaje-de-solis-detuvieron-a-cinco-hombres-tras-un-procedimiento-de-gendarmeria/"
+},
+{
+"m": "ic",
+"f": "2026-12-23",
+"t": "Se inaugurará el mural de Franco Colapinto con música, automovilismo y una gran jornada solidaria",
+"u": "https://infociudad.com.ar/actualidad/se-inaugurara-el-mural-de-franco-colapinto-con-musica-automovilismo-y-una-gran-jornada-solidaria/"
+},
+{
+"m": "ic",
+"f": "2026-12-23",
+"t": "HCD: quedó aprobado el Presupuesto 2027",
+"u": "https://infociudad.com.ar/actualidad/hcd-quedo-aprobado-el-presupuesto-2027/"
+},
+{
+"m": "ic",
+"f": "2026-12-23",
+"t": "Gladys, la kiosquera gilense que no reconoció a Colapinto y recibió una sorpresa del piloto de Fórmula 1",
+"u": "https://infociudad.com.ar/actualidad/gladys-la-kiosquera-gilense-que-no-reconocio-a-colapinto-y-recibio-una-sorpresa-del-piloto-de-formula-1/"
+},
+{
+"m": "ic",
+"f": "2026-12-23",
+"t": "Gilenses fueron parte de la Bomberos Corre de Mercedes",
+"u": "https://infociudad.com.ar/deporte/gilenses-fueron-parte-de-la-bomberos-corre-de-mercedes/"
+},
 {
 "m": "ng",
 "f": "2026-12-22",
