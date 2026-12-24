@@ -1,17 +1,59 @@
 {
 "estado": {
 "ic": {
-"fecha": "2026-12-23T23:55",
+"fecha": "2026-12-24T14:14",
 "ok": true,
-"sumadas": 1
+"sumadas": 6
 },
 "ng": {
-"fecha": "2026-12-23T23:55",
+"fecha": "2026-12-24T14:14",
 "ok": true,
-"sumadas": 0
+"sumadas": 1
 }
 },
 "notas": [
+{
+"m": "ng",
+"f": "2026-12-24",
+"t": "Franco Colapinto tendrá su mural en San Andrés de Giles",
+"u": "https://noticiasgilenses.com.ar/franco-colapinto-tendra-su-mural-en-san-andres-de-giles/"
+},
+{
+"m": "ic",
+"f": "2026-12-24",
+"t": "Tiroteo en el peaje de Solís: detenidos, muchos kilos de cocaína y nuevos detalles de la investigación",
+"u": "https://infociudad.com.ar/actualidad/tiroteo-en-el-peaje-de-solis-detenidos-muchos-kilos-de-cocaina-y-nuevos-detalles-de-la-investigacion/"
+},
+{
+"m": "ic",
+"f": "2026-12-24",
+"t": "Pirotecnia sonora: lo que para algunos es un festejo, para otros puede convertirse en una pesadilla",
+"u": "https://infociudad.com.ar/actualidad/pirotecnia-sonora-lo-que-para-algunos-es-un-festejo-para-otros-puede-convertirse-en-una-pesadilla/"
+},
+{
+"m": "ic",
+"f": "2026-12-24",
+"t": "Nochebuena: ¿por qué celebramos la Navidad y cuál es el verdadero significado de esta fecha?",
+"u": "https://infociudad.com.ar/actualidad/nochebuena-por-que-celebramos-la-navidad-y-cual-es-el-verdadero-significado-de-esta-fecha/"
+},
+{
+"m": "ic",
+"f": "2026-12-24",
+"t": "Navidad con calor y posibles tormentas: así estará el tiempo este viernes",
+"u": "https://infociudad.com.ar/actualidad/navidad-con-calor-y-posibles-tormentas-asi-estara-el-tiempo-este-viernes/"
+},
+{
+"m": "ic",
+"f": "2026-12-24",
+"t": "El Municipio entregó fondos para obras en escuelas",
+"u": "https://infociudad.com.ar/actualidad/el-municipio-entrego-fondos-para-obras-en-escuelas/"
+},
+{
+"m": "ic",
+"f": "2026-12-24",
+"t": "Donación de aparatología al Hospital Municipal San Andrés",
+"u": "https://infociudad.com.ar/actualidad/donacion-de-aparatologia-al-hospital-municipal-san-andres/"
+},
 {
 "m": "ng",
 "f": "2026-12-23",
