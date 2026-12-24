@@ -1,14 +1,14 @@
 {
 "estado": {
 "ic": {
-"fecha": "2026-12-23T14:14",
-"ok": true,
-"sumadas": 5
-},
-"ng": {
-"fecha": "2026-12-23T14:14",
+"fecha": "2026-12-23T23:55",
 "ok": true,
 "sumadas": 1
+},
+"ng": {
+"fecha": "2026-12-23T23:55",
+"ok": true,
+"sumadas": 0
 }
 },
 "notas": [
@@ -17,6 +17,12 @@
 "f": "2026-12-23",
 "t": "Tiroteo en el peaje de Solís tras un operativo antidrogas",
 "u": "https://noticiasgilenses.com.ar/tiroteo-en-el-peaje-de-solis-tras-un-operativo-antidrogas/"
+},
+{
+"m": "ic",
+"f": "2026-12-23",
+"t": "¿Mesa adentro o afuera? Así estará el tiempo en Nochebuena y Navidad en San Andrés de Giles",
+"u": "https://infociudad.com.ar/actualidad/mesa-adentro-o-afuera-asi-estara-el-tiempo-en-nochebuena-y-navidad-en-san-andres-de-giles/"
 },
 {
 "m": "ic",
