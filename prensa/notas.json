@@ -1,17 +1,35 @@
 {
 "estado": {
 "ic": {
-"fecha": "2026-12-25T14:14",
+"fecha": "2026-12-25T23:38",
 "ok": true,
-"sumadas": 0
+"sumadas": 3
 },
 "ng": {
-"fecha": "2026-12-25T14:14",
+"fecha": "2026-12-25T23:38",
 "ok": true,
 "sumadas": 0
 }
 },
 "notas": [
+{
+"m": "ic",
+"f": "2026-12-25",
+"t": "Robots que ayudan a salvar vidas",
+"u": "https://infociudad.com.ar/actualidad/robots-que-ayudan-a-salvar-vidas/"
+},
+{
+"m": "ic",
+"f": "2026-12-25",
+"t": "El Bohemio grabó el especial de Navidad de La Kuppé junto a grandes artistas",
+"u": "https://infociudad.com.ar/actualidad/el-bohemio-grabo-el-especial-de-navidad-de-la-kuppe-junto-a-grandes-artistas/"
+},
+{
+"m": "ic",
+"f": "2026-12-25",
+"t": "Ante las altas temperaturas, crece la preocupación por la presencia de alacranes",
+"u": "https://infociudad.com.ar/actualidad/ante-las-altas-temperaturas-crece-la-preocupacion-por-la-presencia-de-alacranes/"
+},
 {
 "m": "ng",
 "f": "2026-12-24",
