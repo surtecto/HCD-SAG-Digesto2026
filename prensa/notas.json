@@ -1,17 +1,23 @@
 {
 "estado": {
 "ic": {
-"fecha": "2026-12-27T13:57",
+"fecha": "2026-12-27T23:23",
 "ok": true,
 "sumadas": 0
 },
 "ng": {
-"fecha": "2026-12-27T13:57",
+"fecha": "2026-12-27T23:23",
 "ok": true,
-"sumadas": 0
+"sumadas": 1
 }
 },
 "notas": [
+{
+"m": "ng",
+"f": "2026-12-27",
+"t": "Donación de aparatología al Hospital Municipal San Andrés",
+"u": "https://noticiasgilenses.com.ar/donacion-de-aparatologia-al-hospital-municipal-san-andres/"
+},
 {
 "m": "ic",
 "f": "2026-12-25",
