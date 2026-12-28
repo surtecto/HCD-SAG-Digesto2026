@@ -1,17 +1,53 @@
 {
 "estado": {
 "ic": {
-"fecha": "2026-12-27T23:23",
+"fecha": "2026-12-28T17:48",
 "ok": true,
-"sumadas": 0
+"sumadas": 5
 },
 "ng": {
-"fecha": "2026-12-27T23:23",
+"fecha": "2026-12-28T17:48",
 "ok": true,
 "sumadas": 1
 }
 },
 "notas": [
+{
+"m": "ng",
+"f": "2026-12-28",
+"t": "Graves hechos de violencia en el Hospital Municipal San Andrés",
+"u": "https://noticiasgilenses.com.ar/graves-hechos-de-violencia-en-el-hospital-municipal-san-andres/"
+},
+{
+"m": "ic",
+"f": "2026-12-28",
+"t": "Sin casco, haciendo willy y tomando cerveza: una escena que preocupa en pleno centro de Giles",
+"u": "https://infociudad.com.ar/actualidad/sin-casco-haciendo-willy-y-tomando-cerveza-una-escena-que-preocupa-en-pleno-centro-de-giles/"
+},
+{
+"m": "ic",
+"f": "2026-12-28",
+"t": "Se realizó la 2° Vuelta a Villa Espil",
+"u": "https://infociudad.com.ar/deporte/se-realizo-la-2-vuelta-a-villa-espil/"
+},
+{
+"m": "ic",
+"f": "2026-12-28",
+"t": "Pádel: La Reserva despidió el año con dos torneos",
+"u": "https://infociudad.com.ar/deporte/padel-la-reserva-despidio-el-ano-con-dos-torneos/"
+},
+{
+"m": "ic",
+"f": "2026-12-28",
+"t": "Giles vivió una fiesta con la inauguración del mural de Franco Colapinto",
+"u": "https://infociudad.com.ar/actualidad/giles-vivio-una-fiesta-con-la-inauguracion-del-mural-de-franco-colapinto/"
+},
+{
+"m": "ic",
+"f": "2026-12-28",
+"t": "Amenaza con cuchillo y agresiones: reclaman más seguridad en el Hospital San Andrés",
+"u": "https://infociudad.com.ar/actualidad/88857/"
+},
 {
 "m": "ng",
 "f": "2026-12-27",
