@@ -126,8 +126,9 @@
  ],
  "ultimo_boletin": "122º de San Andrés de Giles · 18/12/2026",
  "ultima_consulta": {
-  "fecha": "2026-12-29T04:25",
-  "ok": true
+  "fecha": "2026-12-29T17:56",
+  "ok": false,
+  "error": "The read operation timed out"
  },
  "decretos": {
   "2817-2026": {

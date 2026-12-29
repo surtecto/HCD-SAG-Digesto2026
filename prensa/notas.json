@@ -1,17 +1,41 @@
 {
 "estado": {
 "ic": {
-"fecha": "2026-12-29T01:25",
+"fecha": "2026-12-29T15:01",
 "ok": true,
-"sumadas": 1
+"sumadas": 4
 },
 "ng": {
-"fecha": "2026-12-29T01:25",
+"fecha": "2026-12-29T15:01",
 "ok": true,
 "sumadas": 0
 }
 },
 "notas": [
+{
+"m": "ic",
+"f": "2026-12-29",
+"t": "“¿Cuántas agresiones más debemos sufrir?”: el reclamo de una enfermera del Hospital",
+"u": "https://infociudad.com.ar/actualidad/cuantas-agresiones-mas-debemos-sufrir-el-reclamo-de-una-enfermera-del-hospital/"
+},
+{
+"m": "ic",
+"f": "2026-12-29",
+"t": "La trama narco detrás del tiroteo en Solís",
+"u": "https://infociudad.com.ar/actualidad/la-trama-narco-detras-del-tiroteo-en-solis/"
+},
+{
+"m": "ic",
+"f": "2026-12-29",
+"t": "La ciudadanía argentina a la venta: cuánto pide el Gobierno de Milei para acceder a ella",
+"u": "https://infociudad.com.ar/actualidad/la-ciudadania-argentina-a-la-venta-cuanto-pide-el-gobierno-de-milei-para-acceder-a-ella/"
+},
+{
+"m": "ic",
+"f": "2026-12-29",
+"t": "Después de años de abandono, la Capilla de San Alberto volverá a celebrar una misa",
+"u": "https://infociudad.com.ar/actualidad/despues-de-anos-de-abandono-la-capilla-de-san-alberto-volvera-a-celebrar-una-misa/"
+},
 {
 "m": "ng",
 "f": "2026-12-28",
