@@ -1,14 +1,14 @@
 {
 "estado": {
 "ic": {
-"fecha": "2026-12-28T17:48",
-"ok": true,
-"sumadas": 5
-},
-"ng": {
-"fecha": "2026-12-28T17:48",
+"fecha": "2026-12-29T01:25",
 "ok": true,
 "sumadas": 1
+},
+"ng": {
+"fecha": "2026-12-29T01:25",
+"ok": true,
+"sumadas": 0
 }
 },
 "notas": [
@@ -29,6 +29,12 @@
 "f": "2026-12-28",
 "t": "Se realizó la 2° Vuelta a Villa Espil",
 "u": "https://infociudad.com.ar/deporte/se-realizo-la-2-vuelta-a-villa-espil/"
+},
+{
+"m": "ic",
+"f": "2026-12-28",
+"t": "Ruta 193: vecinos de Azcuénaga y Solís se movilizan a la Municipalidad para reclamar",
+"u": "https://infociudad.com.ar/actualidad/ruta-193-vecinos-de-azcuenaga-y-solis-se-movilizan-a-la-municipalidad-para-reclamar/"
 },
 {
 "m": "ic",
