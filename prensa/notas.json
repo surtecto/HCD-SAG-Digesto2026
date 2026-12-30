@@ -1,17 +1,41 @@
 {
 "estado": {
 "ic": {
-"fecha": "2026-12-30T00:00",
+"fecha": "2026-12-30T14:39",
 "ok": true,
-"sumadas": 2
+"sumadas": 4
 },
 "ng": {
-"fecha": "2026-12-30T00:00",
+"fecha": "2026-12-30T14:39",
 "ok": true,
-"sumadas": 1
+"sumadas": 0
 }
 },
 "notas": [
+{
+"m": "ic",
+"f": "2026-12-30",
+"t": "¿Vuelven los repitentes a las secundarias bonaerenses? La Provincia aprobó cambios para los alumnos con materias desaprobadas",
+"u": "https://infociudad.com.ar/actualidad/vuelven-los-repitentes-a-las-secundarias-bonaerenses-la-provincia-aprobo-cambios-para-los-alumnos-con-materias-desaprobadas/"
+},
+{
+"m": "ic",
+"f": "2026-12-30",
+"t": "Villa Manchi jugará el Federación Norte 2027: será el único representante de la Liga Mercedina",
+"u": "https://infociudad.com.ar/deporte/villa-manchi-jugara-el-federacion-norte-2027-sera-el-unico-representante-de-la-liga-mercedina/"
+},
+{
+"m": "ic",
+"f": "2026-12-30",
+"t": "Colectivos: cómo funcionarán el 31 y el 1°",
+"u": "https://infociudad.com.ar/actualidad/colectivos-como-funcionaran-el-31-y-el-1/"
+},
+{
+"m": "ic",
+"f": "2026-12-30",
+"t": "Así estará el clima en Giles para despedir el 2026 y recibir el 2027",
+"u": "https://infociudad.com.ar/actualidad/asi-estara-el-clima-en-giles-para-despedir-el-2026-y-recibir-el-2027/"
+},
 {
 "m": "ng",
 "f": "2026-12-29",
