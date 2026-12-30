@@ -1,22 +1,40 @@
 {
 "estado": {
 "ic": {
-"fecha": "2026-12-29T15:01",
+"fecha": "2026-12-30T00:00",
 "ok": true,
-"sumadas": 4
+"sumadas": 2
 },
 "ng": {
-"fecha": "2026-12-29T15:01",
+"fecha": "2026-12-30T00:00",
 "ok": true,
-"sumadas": 0
+"sumadas": 1
 }
 },
 "notas": [
+{
+"m": "ng",
+"f": "2026-12-29",
+"t": "La Provincia incluyó la reparación del camino a Azcuénaga en el Presupuesto, pero aún no le asignó recursos",
+"u": "https://noticiasgilenses.com.ar/la-provincia-incluyo-la-reparacion-del-camino-a-azcuenaga-en-el-presupuesto-pero-aun-no-le-asigno-recursos/"
+},
 {
 "m": "ic",
 "f": "2026-12-29",
 "t": "“¿Cuántas agresiones más debemos sufrir?”: el reclamo de una enfermera del Hospital",
 "u": "https://infociudad.com.ar/actualidad/cuantas-agresiones-mas-debemos-sufrir-el-reclamo-de-una-enfermera-del-hospital/"
+},
+{
+"m": "ic",
+"f": "2026-12-29",
+"t": "Vecinos de Azcuénaga se reunieron con Gesualdi por la Ruta 193",
+"u": "https://infociudad.com.ar/actualidad/vecinos-de-azcuenaga-se-reunieron-con-gesualdi-por-la-ruta-193/"
+},
+{
+"m": "ic",
+"f": "2026-12-29",
+"t": "San Andrés de Giles tendrá un corte general de agua",
+"u": "https://infociudad.com.ar/actualidad/san-andres-de-giles-tendra-un-corte-general-de-agua/"
 },
 {
 "m": "ic",
