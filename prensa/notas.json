@@ -1,17 +1,53 @@
 {
 "estado": {
 "ic": {
-"fecha": "2026-12-31T00:03",
+"fecha": "2026-12-31T14:52",
 "ok": true,
-"sumadas": 2
+"sumadas": 6
 },
 "ng": {
-"fecha": "2026-12-31T00:03",
+"fecha": "2026-12-31T14:52",
 "ok": true,
 "sumadas": 0
 }
 },
 "notas": [
+{
+"m": "ic",
+"f": "2026-12-31",
+"t": "Se viene el 13° Triatlón “Ciudad de San Andrés de Giles”",
+"u": "https://infociudad.com.ar/deporte/se-viene-el-13-triatlon-ciudad-de-san-andres-de-giles/"
+},
+{
+"m": "ic",
+"f": "2026-12-31",
+"t": "Luz y gas en 2027: cambios en las tarifas y los subsidios, ¿cómo impactará en Giles?",
+"u": "https://infociudad.com.ar/actualidad/luz-y-gas-en-2027-cambios-en-las-tarifas-y-los-subsidios-como-impactara-en-giles/"
+},
+{
+"m": "ic",
+"f": "2026-12-31",
+"t": "Hoy también levantamos la copa por ustedes",
+"u": "https://infociudad.com.ar/actualidad/hoy-tambien-levantamos-la-copa-por-ustedes/"
+},
+{
+"m": "ic",
+"f": "2026-12-31",
+"t": "Bruta Festa: la gran fiesta de Año Nuevo entró en la cuenta regresiva",
+"u": "https://infociudad.com.ar/actualidad/bruta-festa-la-gran-fiesta-de-ano-nuevo-entro-en-la-cuenta-regresiva/"
+},
+{
+"m": "ic",
+"f": "2026-12-31",
+"t": "Año Nuevo 2027: los argentinos deberíamos brindar una hora más tarde según los científicos del CONICET",
+"u": "https://infociudad.com.ar/actualidad/ano-nuevo-2027-los-argentinos-deberiamos-brindar-una-hora-mas-tarde-segun-los-cientificos-del-conicet/"
+},
+{
+"m": "ic",
+"f": "2026-12-31",
+"t": "Año Nuevo 2027: el ritual de los siete granos de arroz para atraer dinero y abundancia",
+"u": "https://infociudad.com.ar/actualidad/ano-nuevo-2027-el-ritual-de-los-siete-granos-de-arroz-para-atraer-dinero-y-abundancia/"
+},
 {
 "m": "ic",
 "f": "2026-12-30",
