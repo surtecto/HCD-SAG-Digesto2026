@@ -184,6 +184,10 @@ for l in LIBROS:
 CSS = open('herramientas/actas/pagina.css', encoding='utf-8').read()
 JS = open('herramientas/actas/pagina.js', encoding='utf-8').read()
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import institucion
+CAL_HTML, INST_HTML = institucion.secciones(DATOS)
+
 doc = f'''<!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Actas históricas 1870-1895 · Digesto Gilense</title>
@@ -223,6 +227,8 @@ doc = f'''<!DOCTYPE html>
 <script id="bq-vjd" type="application/json">{json.dumps([dict(tk=v["tk"], t=v["titulo"], y=v["anio"]) for v in pend_viejas], ensure_ascii=False)}</script>
 <script id="bq-lib" type="application/json">{json.dumps({l["id"]: l["titulo"] for l in LIBROS}, ensure_ascii=False)}</script>
 </section>
+
+{CAL_HTML}
 
 <section class="sec" id="intro"><h2>Qué es esta sección</h2>
 <div class="dos"><div>
@@ -269,6 +275,8 @@ doc = f'''<!DOCTYPE html>
 <p>Hasta entonces rige la ley de 1854: la corporación propone una terna y el gobierno elige de ella al Juez de Paz, que la preside. El acta del 30 de octubre de 1870 muestra ese mecanismo en funcionamiento. En esos años la palabra «intendente» nombra a un empleado que recauda, no a la autoridad del pueblo.</p>
 </div></div>
 </section>
+
+{INST_HTML}
 
 {secciones}
 
