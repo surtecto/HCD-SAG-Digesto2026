@@ -41,7 +41,7 @@ def _fecha(a):
 
 
 def _hora(t):
-    m = re.search(r'siendo las? (\w+)(?: y (media|cuarto))? (p\. ?m|a\. ?m|de la tarde|de la mañana|de la noche)', t[:1400], re.I)
+    m = re.search(r'siendo las? (\w+)(?: y (media|cuarto|treinta)(?: m\w*)?)? (p\. ?m|a\. ?m|de la tarde|de la mañana|de la noche)', t[:1400], re.I)
     if not m or m.group(1).lower() not in NUM: return None
     h = NUM[m.group(1).lower()]
     if re.match(r'p|de la tarde|de la noche', m.group(3), re.I) and h < 12: h += 12
