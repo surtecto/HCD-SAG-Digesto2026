@@ -1,17 +1,23 @@
 {
 "estado": {
 "ic": {
-"fecha": "2027-01-01T00:14",
+"fecha": "2027-01-01T15:10",
 "ok": true,
 "sumadas": 0
 },
 "ng": {
-"fecha": "2027-01-01T00:14",
+"fecha": "2027-01-01T15:10",
 "ok": true,
-"sumadas": 0
+"sumadas": 1
 }
 },
 "notas": [
+{
+"m": "ng",
+"f": "2027-01-01",
+"t": "Pirotecnia: una sociedad que atrasa",
+"u": "https://noticiasgilenses.com.ar/pirotecnia-una-sociedad-que-atrasa/"
+},
 {
 "m": "ic",
 "f": "2026-12-31",
