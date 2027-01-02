@@ -1,17 +1,29 @@
 {
 "estado": {
 "ic": {
-"fecha": "2027-01-01T23:55",
+"fecha": "2027-01-02T13:54",
 "ok": true,
-"sumadas": 0
+"sumadas": 1
 },
 "ng": {
-"fecha": "2027-01-01T23:55",
+"fecha": "2027-01-02T13:54",
 "ok": true,
-"sumadas": 0
+"sumadas": 1
 }
 },
 "notas": [
+{
+"m": "ng",
+"f": "2027-01-02",
+"t": "Cuenta regresiva para la obra del nuevo puente sobre el arroyo",
+"u": "https://noticiasgilenses.com.ar/cuenta-regresiva-para-la-obra-del-nuevo-puente-sobre-el-arroyo/"
+},
+{
+"m": "ic",
+"f": "2027-01-02",
+"t": "2027: el futuro ya llegó, ¿y nosotros?",
+"u": "https://infociudad.com.ar/actualidad/2027-el-futuro-ya-llego-y-nosotros/"
+},
 {
 "m": "ng",
 "f": "2027-01-01",
