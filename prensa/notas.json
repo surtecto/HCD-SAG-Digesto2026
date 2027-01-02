@@ -1,14 +1,14 @@
 {
 "estado": {
 "ic": {
-"fecha": "2027-01-01T15:10",
+"fecha": "2027-01-01T23:55",
 "ok": true,
 "sumadas": 0
 },
 "ng": {
-"fecha": "2027-01-01T15:10",
+"fecha": "2027-01-01T23:55",
 "ok": true,
-"sumadas": 1
+"sumadas": 0
 }
 },
 "notas": [
